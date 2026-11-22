@@ -1,0 +1,10 @@
+# Owner Role: Semua Role
+# Purpose: Folder dataset evaluasi D1_baseline: 10 klip audio kondisi hening normal (kecepatan bicara 130-150 WPM) beserta file transkrip referensi (_ref.txt) dan metadata (_meta.json).
+#
+# Input / Output Contract:
+# Input: Rekaman audio WAV 16kHz mono + _ref.txt + _meta.json.
+Output: Dibaca oleh evaluation/run_benchmark.py untuk uji baseline.
+#
+# TODO Checklist:
+# - [ ] Rekam dan kumpulkan 10 klip audio kondisi baseline (130-150 WPM).
+# - [ ] Sertakan file _ref.txt (transkrip verbatim) dan _meta.json untuk setiap klip.

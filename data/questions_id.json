@@ -1,0 +1,13 @@
+{
+  "_meta": {
+    "owner_role": "Semua Role",
+    "purpose": "Bank 40 soal simulasi interview bahasa Indonesia (20 HR Behavioral dan 20 Tech Interview).",
+    "input_output_contract": "Input: Dibaca oleh Frontend SetupPanel / Backend; Output: Array objek soal per kategori (id, category, question_text, tips).",
+    "todo_checklist": [
+      "TODO: Lengkapi 20 soal kategori hr_behavioral dalam bahasa Indonesia",
+      "TODO: Lengkapi 20 soal kategori tech_interview dalam bahasa Indonesia"
+    ]
+  },
+  "hr_behavioral": [],
+  "tech_interview": []
+}

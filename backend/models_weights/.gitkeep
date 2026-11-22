@@ -1,0 +1,10 @@
+# Owner Role: Semua Role
+# Purpose: Direktori lokal untuk menyimpan bobot model ASR/VAD berukuran besar (Vosk vosk-model-id, Silero VAD ONNX, cache HuggingFace/Faster-Whisper). File bobot di-ignore oleh Git.
+#
+# Input / Output Contract:
+# Input: File bobot model yang diunduh secara lokal.
+Output: Dibaca oleh Stream A (acoustic_analyzer.py) dan Stream B (vosk_engine.py, dll).
+#
+# TODO Checklist:
+# - [ ] Unduh vosk-model-id dan letakkan di folder ini sesuai path pada .env.
+# - [ ] Pastikan seluruh file bobot di dalam folder ini tetap ter-ignore di .gitignore.
