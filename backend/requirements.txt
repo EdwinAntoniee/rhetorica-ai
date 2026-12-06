@@ -1,12 +1,20 @@
-# Owner Role: Semua Role
-# Purpose: Daftar dependensi Python backend Rhetorica AI (FastAPI, Uvicorn, Pydantic, Faster-Whisper, Transformers/Wav2Vec2, Vosk, ONNXRuntime, Parselmouth, NumPy, Jiwer, Pytest).
-#
-# Input / Output Contract:
-# Input: Digunakan oleh pip install -r requirements.txt.
-Output: Lingkungan virtual Python siap menjalankan backend dan skrip evaluasi.
-#
-# TODO Checklist:
-# - [ ] Tambahkan fastapi, uvicorn[standard], websockets, pydantic, python-dotenv.
-# - [ ] Tambahkan numpy, praat-parselmouth, onnxruntime.
-# - [ ] Tambahkan faster-whisper, vosk, transformers, torch.
-# - [ ] Tambahkan jiwer, scikit-learn, pytest untuk evaluasi & unit testing.
+# Role 1 (Backend Core)
+fastapi>=0.110.0
+uvicorn[standard]>=0.27.0
+websockets>=12.0
+pydantic>=2.6.0
+python-dotenv>=1.0.0
+numpy>=1.24.0
+
+# Role 3 (Stream A) - dari "Stream A/requirements.txt"
+scipy>=1.10.0
+onnxruntime>=1.17.0
+silero-vad>=5.1
+praat-parselmouth>=0.4.3
+soundfile>=0.12.1
+
+# Role 4/5 (Stream B): faster-whisper, vosk, transformers, torch, jiwer - tambahkan saat engine dibuat
+
+# Testing
+pytest>=8.0.0
+httpx>=0.27.0
