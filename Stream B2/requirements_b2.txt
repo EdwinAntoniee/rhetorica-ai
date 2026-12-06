@@ -1,0 +1,14 @@
+# Dependensi Stream B2 (Wav2Vec2 + Sherpa-ONNX + benchmark)
+# Dipasang di Colab lewat: !pip install -q -r requirements_b2.txt
+numpy
+pandas
+torch
+torchaudio
+transformers
+sherpa-onnx
+huggingface_hub
+jiwer
+librosa
+soundfile
+# Hanya untuk membuat data dummy (opsional):
+# gTTS
