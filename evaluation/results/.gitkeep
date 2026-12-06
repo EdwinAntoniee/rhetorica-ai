@@ -1,0 +1,9 @@
+# Owner Role: Role 5 (Stream B Alternative ASR & Eval)
+# Purpose: Folder output untuk menyimpan tabel/CSV/JSON hasil benchmark otomatis dari run_benchmark.py.
+#
+# Input / Output Contract:
+# Input: Hasil eksekusi evaluation/run_benchmark.py.
+Output: File CSV/JSON metrik WER, Filler F1-Score, Latency (ms), dan RTF per model ASR.
+#
+# TODO Checklist:
+# - [ ] Pastikan run_benchmark.py menyimpan laporan komparasi 3 model ke folder ini.

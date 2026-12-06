@@ -1,0 +1,10 @@
+# Owner Role: Semua Role
+# Purpose: Folder dataset evaluasi D3_noisy: 10 klip audio dengan background noise kipas/kafe (SNR ~10-15 dB) beserta _ref.txt dan _meta.json.
+#
+# Input / Output Contract:
+# Input: Rekaman audio WAV 16kHz mono + _ref.txt + _meta.json.
+Output: Dibaca oleh evaluation/run_benchmark.py untuk uji ketahanan VAD dan ASR terhadap noise.
+#
+# TODO Checklist:
+# - [ ] Rekam/campurkan 10 klip audio dengan noise kipas/kafe pada SNR ~10-15 dB.
+# - [ ] Sertakan file _ref.txt dan _meta.json untuk setiap klip.

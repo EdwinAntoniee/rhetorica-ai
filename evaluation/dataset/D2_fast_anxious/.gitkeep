@@ -1,0 +1,10 @@
+# Owner Role: Semua Role
+# Purpose: Folder dataset evaluasi D2_fast_anxious: 10 klip audio bicara cepat (>170 WPM), banyak filler, dan jeda gugup beserta _ref.txt dan _meta.json.
+#
+# Input / Output Contract:
+# Input: Rekaman audio WAV 16kHz mono + _ref.txt + _meta.json.
+Output: Dibaca oleh evaluation/run_benchmark.py untuk uji deteksi filler, WPM tinggi, dan jeda gugup.
+#
+# TODO Checklist:
+# - [ ] Rekam dan kumpulkan 10 klip audio skenario cepat & gugup (>170 WPM).
+# - [ ] Anotasi filler dan jeda secara akurat pada _ref.txt dan _meta.json.

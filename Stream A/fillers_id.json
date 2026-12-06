@@ -1,0 +1,360 @@
+{
+  "version": "1.1.0",
+  "language": "id",
+  "description": "Kamus filler non-lexical dan lexical bahasa Indonesia, aturan normalisasi regex, dan konfigurasi context-aware filtering untuk Rhetorica AI.",
+  "normalization": {
+    "lowercase": true,
+    "strip_punctuation_for_matching": true,
+    "elongated_vocal_collapse": {
+      "enabled": true,
+      "description": "Menciutkan vokal/gumaman berulang >= 3 kali menjadi 2 huruf (mis. 'aaaaaaaaaa' -> 'aa', 'eeeeeeee' -> 'ee') agar tetap terbedakan dari kata 1 huruf.",
+      "pattern": "([aeiouhm])\\1{2,}",
+      "replacement": "\\1\\1"
+    },
+    "general_repeated_chars": {
+      "enabled": true,
+      "description": "Menciutkan huruf konsonan/umum berulang >= 3 kali di tengah kata (mis. 'kayaaaaak' -> 'kayak', 'teruuuus' -> 'terus').",
+      "pattern": "([b-df-gj-ln-tv-z])\\1{2,}",
+      "replacement": "\\1"
+    },
+    "canonical_variants": {
+      "umm": "umm",
+      "um": "um",
+      "emm": "em",
+      "em": "em",
+      "ehm": "ehm",
+      "eh": "eh",
+      "ah": "ah",
+      "hmm": "hmm",
+      "hm": "hm",
+      "aa": "aa",
+      "ee": "ee",
+      "uu": "uu",
+      "mm": "mm",
+      "kayaknya": "kayak",
+      "kayak": "kayak",
+      "gitunya": "gitu",
+      "gituan": "gitu",
+      "gitu": "gitu",
+      "tuh": "tuh",
+      "terus": "terus",
+      "apaan tuh": "apa namanya",
+      "apa tuh": "apa namanya",
+      "apa namanya": "apa namanya",
+      "semacamnya": "semacam",
+      "semacam": "semacam",
+      "jadinya": "jadi",
+      "jadi": "jadi",
+      "kayaak": "kayak",
+      "teruus": "terus",
+      "gituu": "gitu"
+    }
+  },
+  "context_rules_defaults": {
+    "pause_before_threshold_sec": 0.25,
+    "pause_after_threshold_sec": 0.25,
+    "stumble_pause_threshold_sec": 0.6,
+    "adjacent_filler_window_sec": 1.2
+  },
+  "non_lexical_fillers": [
+    {
+      "id": "nl_um",
+      "canonical": "um",
+      "variants": ["um", "umm"],
+      "category": "non_lexical",
+      "severity": "medium",
+      "context_mode": "always_unless_in_word",
+      "regex_patterns": [
+        "\\bu+m+\\b"
+      ],
+      "notes": "Gumaman ragu 'um'/'umm'."
+    },
+    {
+      "id": "nl_em",
+      "canonical": "em",
+      "variants": ["em", "emm"],
+      "category": "non_lexical",
+      "severity": "medium",
+      "context_mode": "always_unless_in_word",
+      "regex_patterns": [
+        "\\be+m+\\b"
+      ],
+      "notes": "Gumaman ragu 'em'/'emm'."
+    },
+    {
+      "id": "nl_ehm",
+      "canonical": "ehm",
+      "variants": ["ehm"],
+      "category": "non_lexical",
+      "severity": "medium",
+      "context_mode": "always_unless_in_word",
+      "regex_patterns": [
+        "\\beh+m+\\b"
+      ],
+      "notes": "Gumaman jeda berpikir 'ehm'."
+    },
+    {
+      "id": "nl_eh",
+      "canonical": "eh",
+      "variants": ["eh"],
+      "category": "non_lexical",
+      "severity": "low",
+      "context_mode": "pause_or_mid_clause",
+      "regex_patterns": [
+        "\\beh+\\b"
+      ],
+      "notes": "Gumaman/koreksi spontan singkat 'eh'."
+    },
+    {
+      "id": "nl_ah",
+      "canonical": "ah",
+      "variants": ["ah"],
+      "category": "non_lexical",
+      "severity": "low",
+      "context_mode": "pause_or_adjacent_filler",
+      "regex_patterns": [
+        "\\bah+\\b"
+      ],
+      "notes": "Deteksi terutama jika disertai jeda atau berdekatan dengan filler lain."
+    },
+    {
+      "id": "nl_hm",
+      "canonical": "hm",
+      "variants": ["hm", "hmm"],
+      "category": "non_lexical",
+      "severity": "medium",
+      "context_mode": "always_unless_in_word",
+      "regex_patterns": [
+        "\\bh+m+\\b"
+      ],
+      "notes": "Gumaman berpikir 'hm'/'hmm'."
+    },
+    {
+      "id": "nl_elongated_aa",
+      "canonical": "aa",
+      "variants": ["aa"],
+      "category": "non_lexical",
+      "severity": "medium",
+      "context_mode": "always_unless_in_word",
+      "regex_patterns": [
+        "\\ba{3,}\\b",
+        "\\baa\\b"
+      ],
+      "notes": "Gumaman vokal panjang 'aaaa...' hasil normalisasi."
+    },
+    {
+      "id": "nl_elongated_ee",
+      "canonical": "ee",
+      "variants": ["ee"],
+      "category": "non_lexical",
+      "severity": "medium",
+      "context_mode": "always_unless_in_word",
+      "regex_patterns": [
+        "\\be{3,}\\b",
+        "\\bee\\b"
+      ],
+      "notes": "Gumaman vokal panjang 'eeee...' hasil normalisasi."
+    },
+    {
+      "id": "nl_elongated_uu",
+      "canonical": "uu",
+      "variants": ["uu"],
+      "category": "non_lexical",
+      "severity": "medium",
+      "context_mode": "always_unless_in_word",
+      "regex_patterns": [
+        "\\bu{3,}\\b",
+        "\\buu\\b"
+      ],
+      "notes": "Gumaman vokal panjang 'uuuu...' hasil normalisasi."
+    },
+    {
+      "id": "nl_elongated_mm",
+      "canonical": "mm",
+      "variants": ["mm"],
+      "category": "non_lexical",
+      "severity": "medium",
+      "context_mode": "always_unless_in_word",
+      "regex_patterns": [
+        "\\bm{3,}\\b",
+        "\\bmm\\b"
+      ],
+      "notes": "Gumaman dengung panjang 'mmmm...' hasil normalisasi."
+    }
+  ],
+  "lexical_fillers": [
+    {
+      "id": "lex_kayak",
+      "canonical": "kayak",
+      "variants": ["kayak", "kayaknya"],
+      "category": "lexical",
+      "severity": "medium",
+      "context_mode": "context_aware",
+      "regex_patterns": [
+        "\\bkaya+k(?:nya)?\\b"
+      ],
+      "filler_signals": {
+        "pause_before_sec": 0.25,
+        "pause_after_sec": 0.25,
+        "adjacent_to_other_filler": true,
+        "repeated_in_window_sec": 4.0
+      },
+      "safe_patterns": [
+        "\\bkayak\\s+biasanya\\b"
+      ],
+      "notes": "Tidak menyamakan kata 'kaya' secara paksa agar makna 'kaya pengalaman/inovasi' aman."
+    },
+    {
+      "id": "lex_anu",
+      "canonical": "anu",
+      "variants": ["anu"],
+      "category": "lexical",
+      "severity": "high",
+      "context_mode": "high_likelihood_filler",
+      "regex_patterns": [
+        "\\banu+\\b"
+      ],
+      "filler_signals": {
+        "pause_before_sec": 0.15,
+        "pause_after_sec": 0.15,
+        "adjacent_to_other_filler": true
+      },
+      "safe_patterns": [],
+      "notes": "Kata pengisi saat lupa istilah atau nama."
+    },
+    {
+      "id": "lex_gitu",
+      "canonical": "gitu",
+      "variants": ["gitu", "gitunya", "gituan"],
+      "category": "lexical",
+      "severity": "medium",
+      "context_mode": "context_aware",
+      "regex_patterns": [
+        "\\bgitu+(?:nya|an)?\\b"
+      ],
+      "filler_signals": {
+        "pause_before_sec": 0.25,
+        "pause_after_sec": 0.25,
+        "adjacent_to_other_filler": true,
+        "clause_trailing_filler": true
+      },
+      "safe_patterns": [
+        "\\bbegitu\\b",
+        "\\bseperti\\s+itu\\b"
+      ],
+      "notes": "Filler bila menggantung di akhir klausa, berulang, atau disertai jeda ragu."
+    },
+    {
+      "id": "lex_tuh",
+      "canonical": "tuh",
+      "variants": ["tuh"],
+      "category": "lexical",
+      "severity": "low",
+      "context_mode": "context_aware",
+      "regex_patterns": [
+        "\\btu+h+\\b"
+      ],
+      "filler_signals": {
+        "pause_before_sec": 0.25,
+        "adjacent_to_other_filler": true
+      },
+      "safe_patterns": [
+        "\\bitu\\b"
+      ],
+      "notes": "Partikel percakapan; tandai hanya jika muncul dengan keraguan/jeda."
+    },
+    {
+      "id": "lex_terus",
+      "canonical": "terus",
+      "variants": ["terus"],
+      "category": "lexical",
+      "severity": "medium",
+      "context_mode": "context_aware",
+      "regex_patterns": [
+        "\\bteru+s+\\b"
+      ],
+      "filler_signals": {
+        "pause_before_sec": 0.25,
+        "pause_after_sec": 0.25,
+        "adjacent_to_other_filler": true,
+        "repeated_in_window_sec": 4.0
+      },
+      "safe_patterns": [
+        "\\bterus\\s+menerus\\b",
+        "\\bterus\\s+terang\\b"
+      ],
+      "notes": "Filler bila dipakai berulang sebagai penyambung kalimat ragu."
+    },
+    {
+      "id": "lex_apa_namanya",
+      "canonical": "apa namanya",
+      "variants": ["apa namanya", "apa tuh", "apaan tuh"],
+      "category": "lexical",
+      "severity": "high",
+      "context_mode": "high_likelihood_filler",
+      "multi_word": true,
+      "regex_patterns": [
+        "\\bapa\\s+namanya\\b",
+        "\\bapa(?:an)?\\s+tuh\\b"
+      ],
+      "filler_signals": {
+        "pause_before_sec": 0.15,
+        "pause_after_sec": 0.15,
+        "adjacent_to_other_filler": true
+      },
+      "safe_patterns": [
+        "\\bapa\\s+namanya\\s+proyek\\b",
+        "\\bapa\\s+namanya\\s+aplikasi\\b"
+      ],
+      "notes": "Frasa filler klasik saat mencari istilah teknis."
+    },
+    {
+      "id": "lex_semacam",
+      "canonical": "semacam",
+      "variants": ["semacam", "semacamnya"],
+      "category": "lexical",
+      "severity": "low",
+      "context_mode": "context_aware",
+      "regex_patterns": [
+        "\\bsemacam(?:nya)?\\b"
+      ],
+      "filler_signals": {
+        "pause_before_sec": 0.3,
+        "pause_after_sec": 0.3,
+        "adjacent_to_other_filler": true
+      },
+      "safe_patterns": [],
+      "notes": "Tandai sebagai filler bila diikuti/didahului jeda ragu atau gumaman."
+    },
+    {
+      "id": "lex_jadi",
+      "canonical": "jadi",
+      "variants": ["jadi", "jadinya"],
+      "category": "lexical",
+      "severity": "medium",
+      "context_mode": "context_aware",
+      "regex_patterns": [
+        "\\bjadi+(?:nya)?\\b"
+      ],
+      "filler_signals": {
+        "pause_before_sec": 0.25,
+        "pause_after_sec": 0.25,
+        "adjacent_to_other_filler": true,
+        "repeated_in_window_sec": 4.0
+      },
+      "safe_patterns": [
+        "\\bjadi\\s+ketua\\b",
+        "\\bjadi\\s+kepala\\b",
+        "\\bjadi\\s+bagian\\b",
+        "\\bjadi\\s+engineer\\b",
+        "\\bjadi\\s+developer\\b",
+        "\\bjadi\\s+solusi\\b",
+        "\\bjadi\\s+anggota\\b", 
+        "\\bjadi\\s+lead\\b", 
+        "\\bjadi\\s+mentor\\b", 
+        "\\bjadi\\s+intern\\b"
+      ],
+      "notes": "Konteks peran/hasil ('jadi ketua HIMTI') dikecualikan selama tidak ada jeda/gumaman ragu."
+    }
+  ]
+}

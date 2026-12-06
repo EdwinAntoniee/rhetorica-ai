@@ -1,0 +1,13 @@
+{
+  "_meta": {
+    "owner_role": "Role 3 (Stream A & Aggregator)",
+    "purpose": "Kamus non_lexical dan lexical fillers bahasa Indonesia untuk deteksi filler pada aggregator.py.",
+    "input_output_contract": "Input: Dibaca saat inisialisasi Aggregator; Output: Daftar kata/frasa non_lexical dan lexical filler beserta metadata aturan konteks.",
+    "todo_checklist": [
+      "TODO: Isi daftar non_lexical fillers bahasa Indonesia (misal: eee, emm, hmm, aaa, uhh, anu)",
+      "TODO: Isi daftar lexical fillers bahasa Indonesia (misal: kayak, gitu, sih, tuh, sebenernya, apa ya, maksudnya)"
+    ]
+  },
+  "non_lexical": [],
+  "lexical": []
+}

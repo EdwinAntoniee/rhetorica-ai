@@ -1,0 +1,11 @@
+# Owner Role: Role 1 (Backend Core)
+# Purpose: Aturan file dan direktori yang diabaikan oleh Git (venv, node_modules, models_weights, file audio *.wav berukuran besar, dan .env).
+#
+# Input / Output Contract:
+# Input: Status working tree Git.
+Output: Mencegah file biner besar, kredensial lokal, dan dependensi ter-commit ke repository.
+#
+# TODO Checklist:
+# - [ ] Tambahkan aturan ignore untuk Python (venv/, __pycache__/, *.pyc, .pytest_cache/, .env).
+# - [ ] Tambahkan aturan ignore untuk Node/Frontend (frontend/node_modules/, frontend/dist/).
+# - [ ] Tambahkan aturan ignore untuk bobot model dan audio besar (backend/models_weights/*, !backend/models_weights/.gitkeep, *.wav, *.mp3, *.onnx).
