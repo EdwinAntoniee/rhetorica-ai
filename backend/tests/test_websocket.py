@@ -40,3 +40,14 @@ def test_full_flow_and_errors():
                 assert msgs[-1]["question_index"] == question
                 assert "rhetoric_score" in msgs[-1]["report"]
                 assert any(m["type"] == "rhetoric_update" for m in msgs)
+
+
+def test_empty_answer_has_no_score():
+    with TestClient(app) as client:
+        with client.websocket_connect("/ws/interview") as ws:
+            ws.send_json({"type": "start_session", "session_id": "kosong"})
+            assert ws.receive_json()["type"] == "session_ready"
+            ws.send_json({"type": "end_answer"})
+            report = until(ws, "final_report")[-1]["report"]
+            assert report["no_speech"] is True
+            assert report["rhetoric_score"] is None

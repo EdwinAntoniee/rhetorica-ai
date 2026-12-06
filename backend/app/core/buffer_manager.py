@@ -9,7 +9,7 @@ Output: AudioSegment untuk Stream B. is_final=False berarti transkrip masih pars
 from __future__ import annotations
 
 from dataclasses import dataclass
-from typing import List, Optional
+from typing import List
 
 import numpy as np
 

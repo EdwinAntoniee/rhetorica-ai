@@ -19,6 +19,7 @@ from typing import Any, Awaitable, Callable, Deque, List, Optional, Tuple
 from app.config import settings
 from app.core.asr_adapter import normalize_words
 from app.core.buffer_manager import AudioSegment, SlidingWindowBuffer
+from app.core.tempo import LiveTempo
 from app.core.transcript import TranscriptCommitter
 from app.schemas.ws_payload import (
     ErrorMessage,
@@ -53,7 +54,9 @@ class InterviewSession:
             pre_roll_sec=settings.pre_roll_sec,
         )
         self.transcript = TranscriptCommitter()
+        self.tempo = LiveTempo()
         self._samples = 0
+        self._now = 0.0
         self._latency_ms: Optional[float] = None
         self._stream_a_ms = 0.0
         self._queue: Deque[Optional[Tuple[AudioSegment, float]]] = deque()
@@ -69,6 +72,7 @@ class InterviewSession:
             return
         self._samples += samples.size
         now = self._samples / settings.sample_rate
+        self._now = now
 
         # Stream A
         frame = await asyncio.to_thread(self.analyzer.process_chunk, samples, now)
@@ -91,6 +95,11 @@ class InterviewSession:
         await self._worker
         async with self._agg_lock:
             report = await asyncio.to_thread(self.aggregator.build_final_report)
+        if report.get("total_words", 0) == 0:
+            # Tanpa ucapan, skor 100 menyesatkan: tandai agar frontend tampilkan pesan khusus
+            report["no_speech"] = True
+            report["rhetoric_score"] = None
+            report["rhetoric_score_interpretation"] = "Tidak ada ucapan terdeteksi. Coba jawab lagi dengan suara lebih jelas."
         await self.send(
             FinalReport(
                 session_id=self.config.session_id,
@@ -152,6 +161,11 @@ class InterviewSession:
 
     def _payload(self, update: Any, window: List[float], is_final: bool) -> dict:
         std = update.f0_std_5s_hz
+        ends = [w["end"] for w in self.transcript.committed] + [w["end"] for w in self.transcript.partial]
+        wpm, too_fast = self.tempo.update(self._now, ends)
+        warnings = [w for w in update.active_warnings if not w.startswith("Tempo Bicara Terlalu Cepat")]
+        if too_fast:
+            warnings.insert(0, "Tempo Bicara Terlalu Cepat (>165 WPM selama >=3s)")
         pitch = "unknown" if std is None else ("monotone" if update.is_monotone else "dynamic")
         return LiveUpdate(
             session_id=self.config.session_id,
@@ -162,8 +176,8 @@ class InterviewSession:
             partial_transcript=self.transcript.partial_text,
             words=update.transcript_words,
             metrics=Metrics(
-                rolling_wpm=round(update.rolling_wpm, 1),
-                cadence_status="too_fast" if update.is_fast_wpm else "normal",
+                rolling_wpm=round(wpm, 1),
+                cadence_status="too_fast" if too_fast else "normal",
                 pitch_std_hz=None if std is None else round(std, 2),
                 pitch_status=pitch,
                 latency_ms=None if self._latency_ms is None else round(self._latency_ms, 1),
@@ -181,5 +195,5 @@ class InterviewSession:
                 )
                 for p in update.recent_pauses
             ],
-            active_warnings=update.active_warnings,
+            active_warnings=warnings,
         ).model_dump()
