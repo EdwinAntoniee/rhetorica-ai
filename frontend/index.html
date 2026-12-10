@@ -1,12 +1,22 @@
-<!--
-Owner Role: Role 2 (Frontend & AudioWorklet)
-Purpose: Dokumen HTML root untuk aplikasi web Rhetorica AI (Vite + React).
-
-Input / Output Contract:
-Input: Dimuat oleh Vite dev server / browser.
-Output: Menyediakan container #root dan memuat /src/main.jsx.
-
-TODO Checklist:
-- [ ] Tambahkan struktur dasar HTML5, meta viewport, dan judul 'Rhetorica AI'.
-- [ ] Sertakan elemen div id='root' dan script module menuju /src/main.jsx.
--->
+<!doctype html>
+<html lang="id" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rhetorica AI — Real-Time AI Speech &amp; Delivery Coach</title>
+    <meta
+      name="description"
+      content="Latih simulasi wawancara HR &amp; Tech berbahasa Indonesia tanpa login. Transkrip verbatim, sorotan kata pengisi, jeda ragu, dan analisis tempo secara langsung."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-[#5B91A3] text-[#131B2B] antialiased selection:bg-[#131B2B]/20 selection:text-[#131B2B] overflow-x-hidden">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

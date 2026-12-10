@@ -4,10 +4,252 @@
     "purpose": "Bank 40 soal simulasi interview bahasa Indonesia (20 HR Behavioral dan 20 Tech Interview).",
     "input_output_contract": "Input: Dibaca oleh Frontend SetupPanel / Backend; Output: Array objek soal per kategori (id, category, question_text, tips).",
     "todo_checklist": [
-      "TODO: Lengkapi 20 soal kategori hr_behavioral dalam bahasa Indonesia",
-      "TODO: Lengkapi 20 soal kategori tech_interview dalam bahasa Indonesia"
+      "DONE: Lengkapi 20 soal kategori hr_behavioral dalam bahasa Indonesia",
+      "DONE: Lengkapi 20 soal kategori tech_interview dalam bahasa Indonesia"
     ]
   },
-  "hr_behavioral": [],
-  "tech_interview": []
+  "hr_behavioral": [
+    {
+      "id": "hr_01",
+      "category": "hr_behavioral",
+      "question_text": "Ceritakan tentang diri Anda dan latar belakang pendidikan atau proyek yang paling relevan dengan posisi ini!",
+      "tips": "Gunakan struktur Masa Kini -> Pengalaman Utama -> Tujuan Masa Depan dalam 60-90 detik."
+    },
+    {
+      "id": "hr_02",
+      "category": "hr_behavioral",
+      "question_text": "Ceritakan pengalaman ketika Anda harus bekerja dalam tim yang memiliki perbedaan pendapat cukup tajam. Bagaimana Anda menyelesaikannya?",
+      "tips": "Gunakan metode STAR (Situation, Task, Action, Result) dan fokus pada solusi kolaboratif."
+    },
+    {
+      "id": "hr_03",
+      "category": "hr_behavioral",
+      "question_text": "Apa pencapaian terbesar yang paling Anda banggakan selama kuliah, organisasi, atau pengalaman kerja sebelumnya?",
+      "tips": "Sertakan dampak terukur (angka, efisiensi waktu, atau hasil konkret) dari kontribusi Anda."
+    },
+    {
+      "id": "hr_04",
+      "category": "hr_behavioral",
+      "question_text": "Ceritakan situasi saat Anda menghadapi kegagalan atau kesalahan besar dalam sebuah proyek. Apa pelajaran yang Anda ambil?",
+      "tips": "Tunjukkan akuntabilitas tanpa menyalahkan pihak lain, lalu tekankan langkah perbaikan yang dilakukan."
+    },
+    {
+      "id": "hr_05",
+      "category": "hr_behavioral",
+      "question_text": "Bagaimana cara Anda mengelola waktu dan memprioritaskan tugas ketika dihadapkan pada beberapa tenggat waktu yang bersamaan?",
+      "tips": "Berikan contoh nyata teknik prioritas (misalnya matriks urgensi-dampak) dan komunikasi ekspektasi."
+    },
+    {
+      "id": "hr_06",
+      "category": "hr_behavioral",
+      "question_text": "Ceritakan momen ketika Anda harus mengambil inisiatif memimpin tim atau menyelesaikan masalah tanpa diminta terlebih dahulu.",
+      "tips": "Jelaskan celah yang Anda identifikasi, tindakan proaktif Anda, dan dampaknya terhadap tim."
+    },
+    {
+      "id": "hr_07",
+      "category": "hr_behavioral",
+      "question_text": "Bagaimana Anda merespons kritik atau masukan yang cukup keras dari atasan, dosen, atau rekan satu tim?",
+      "tips": "Tunjukkan keterbukaan belajar, cara memproses feedback secara objektif, dan bukti perubahan."
+    },
+    {
+      "id": "hr_08",
+      "category": "hr_behavioral",
+      "question_text": "Ceritakan pengalaman saat Anda harus beradaptasi cepat dengan perubahan kebutuhan atau kondisi yang tidak terduga.",
+      "tips": "Soroti fleksibilitas, ketenangan di bawah tekanan, dan langkah konkret menjaga target tetap tercapai."
+    },
+    {
+      "id": "hr_09",
+      "category": "hr_behavioral",
+      "question_text": "Apa kekuatan utama Anda yang membedakan Anda dari kandidat lain, dan bagaimana kekuatan itu membantu pekerjaan Anda?",
+      "tips": "Pilih 2 kekuatan yang relevan dengan posisi dan buktikan masing-masing dengan satu contoh singkat."
+    },
+    {
+      "id": "hr_10",
+      "category": "hr_behavioral",
+      "question_text": "Apa kelemahan terbesar Anda saat ini, dan langkah konkret apa yang sedang Anda lakukan untuk mengatasinya?",
+      "tips": "Hindari jawaban klise seperti 'terlalu perfeksionis'; sebutkan area perbaikan nyata beserta progresnya."
+    },
+    {
+      "id": "hr_11",
+      "category": "hr_behavioral",
+      "question_text": "Ceritakan pengalaman ketika salah satu anggota tim tidak menjalankan tanggung jawabnya menjelang deadline.",
+      "tips": "Fokus pada komunikasi empatik, pembagian ulang tugas yang realistis, dan penyelesaian tepat waktu."
+    },
+    {
+      "id": "hr_12",
+      "category": "hr_behavioral",
+      "question_text": "Mengapa Anda tertarik melamar posisi ini dan apa yang membuat Anda ingin bergabung dengan perusahaan kami?",
+      "tips": "Hubungkan nilai/produk perusahaan dengan keterampilan serta aspirasi karier jangka menengah Anda."
+    },
+    {
+      "id": "hr_13",
+      "category": "hr_behavioral",
+      "question_text": "Ceritakan situasi saat Anda harus menjelaskan konsep yang rumit kepada orang yang tidak memiliki latar belakang teknis.",
+      "tips": "Jelaskan analogi atau visualisasi yang Anda pakai dan bagaimana Anda memastikan audiens paham."
+    },
+    {
+      "id": "hr_14",
+      "category": "hr_behavioral",
+      "question_text": "Bagaimana Anda menjaga motivasi dan fokus ketika mengerjakan tugas yang berulang atau terasa monoton?",
+      "tips": "Tekankan disiplin, pencarian peluang otomasi/perbaikan proses, dan keterkaitan tugas dengan tujuan besar."
+    },
+    {
+      "id": "hr_15",
+      "category": "hr_behavioral",
+      "question_text": "Ceritakan keputusan sulit yang pernah Anda ambil dengan informasi yang terbatas. Bagaimana hasilnya?",
+      "tips": "Uraikan asumsi yang Anda validasi, mitigasi risiko yang disiapkan, dan evaluasi setelah keputusan diambil."
+    },
+    {
+      "id": "hr_16",
+      "category": "hr_behavioral",
+      "question_text": "Bagaimana Anda biasanya bekerja di lingkungan dengan tekanan tinggi dan target yang ketat?",
+      "tips": "Gunakan contoh nyata bagaimana Anda memecah masalah besar menjadi langkah terukur tanpa panik."
+    },
+    {
+      "id": "hr_17",
+      "category": "hr_behavioral",
+      "question_text": "Ceritakan pengalaman ketika Anda berhasil meyakinkan tim atau stakeholder untuk menyetujui ide yang Anda ajukan.",
+      "tips": "Tunjukkan bagaimana Anda menyiapkan data, memahami sudut pandang lawan bicara, dan mencapai kesepakatan."
+    },
+    {
+      "id": "hr_18",
+      "category": "hr_behavioral",
+      "question_text": "Bagaimana cara Anda mempelajari keterampilan atau teknologi baru dalam waktu singkat untuk kebutuhan proyek?",
+      "tips": "Jelaskan alur belajar Anda (dokumentasi, prototipe kecil, validasi) dengan contoh studi kasus nyata."
+    },
+    {
+      "id": "hr_19",
+      "category": "hr_behavioral",
+      "question_text": "Lingkungan kerja dan gaya kepemimpinan seperti apa yang paling membuat Anda berkembang secara optimal?",
+      "tips": "Jawab dengan jujur namun adaptif; tekankan komunikasi yang jelas, rasa kepemilikan, dan ruang bertumbuh."
+    },
+    {
+      "id": "hr_20",
+      "category": "hr_behavioral",
+      "question_text": "Bagaimana Anda melihat perkembangan karier dan kontribusi Anda dalam tiga hingga lima tahun ke depan?",
+      "tips": "Tunjukkan ambisi yang realistis, keinginan memperdalam keahlian, dan keselarasan dengan pertumbuhan tim."
+    }
+  ],
+  "tech_interview": [
+    {
+      "id": "tech_01",
+      "category": "tech_interview",
+      "question_text": "Ceritakan proyek perangkat lunak paling kompleks yang pernah Anda bangun, termasuk arsitektur dan tantangan teknis utamanya!",
+      "tips": "Jelaskan konteks masalah, diagram alur komponen utama, trade-off keputusan desain, dan hasil akhirnya."
+    },
+    {
+      "id": "tech_02",
+      "category": "tech_interview",
+      "question_text": "Jelaskan perbedaan antara komunikasi REST API, GraphQL, dan WebSocket, serta kapan Anda memilih masing-masing teknologi tersebut.",
+      "tips": "Bandingkan pola request-response vs real-time full-duplex serta pertimbangan latensi dan fleksibilitas payload."
+    },
+    {
+      "id": "tech_03",
+      "category": "tech_interview",
+      "question_text": "Bagaimana Anda mendiagnosis dan mengatasi bug performa atau memory leak pada aplikasi web yang sudah berjalan di produksi?",
+      "tips": "Sebutkan langkah sistematis: reproduksi, profiling (DevTools/profiler), isolasi bottleneck, perbaikan, dan verifikasi."
+    },
+    {
+      "id": "tech_04",
+      "category": "tech_interview",
+      "question_text": "Jelaskan perbedaan database relasional (SQL) dan NoSQL. Kapan Anda memilih PostgreSQL dibanding MongoDB atau Redis?",
+      "tips": "Bahas struktur skema, konsistensi ACID, pola query relasional, skalabilitas horizontal, dan kasus caching."
+    },
+    {
+      "id": "tech_05",
+      "category": "tech_interview",
+      "question_text": "Bagaimana cara kerja indexing pada database dan apa dampak negatifnya jika kita menambahkan terlalu banyak index?",
+      "tips": "Jelaskan B-Tree lookup untuk mempercepat READ vs overhead storage dan perlambatan operasi WRITE (INSERT/UPDATE)."
+    },
+    {
+      "id": "tech_06",
+      "category": "tech_interview",
+      "question_text": "Jelaskan konsep asynchronous programming, concurrency, dan parallelism. Bagaimana contoh penerapannya di backend atau frontend?",
+      "tips": "Bedakan I/O-bound (async/event loop) dengan CPU-bound (multiprocessing/worker threads) secara jelas."
+    },
+    {
+      "id": "tech_07",
+      "category": "tech_interview",
+      "question_text": "Jika sebuah endpoint API tiba-tiba mengalami lonjakan trafik sepuluh kali lipat dan latensi meningkat tajam, langkah apa yang Anda lakukan?",
+      "tips": "Urutkan dari observabilitas (log/metrics), mitigasi cepat (rate limit, cache, scaling), hingga perbaikan akar masalah."
+    },
+    {
+      "id": "tech_08",
+      "category": "tech_interview",
+      "question_text": "Jelaskan cara Anda merancang sistem autentikasi dan otorisasi yang aman pada aplikasi web modern (JWT, Session, OAuth2).",
+      "tips": "Bahas penyimpanan token yang aman (HttpOnly cookie), refresh token rotation, proteksi CSRF/XSS, dan RBAC."
+    },
+    {
+      "id": "tech_09",
+      "category": "tech_interview",
+      "question_text": "Apa itu prinsip SOLID dalam rekayasa perangkat lunak, dan berikan contoh nyata bagaimana Anda menerapkannya tanpa over-engineering?",
+      "tips": "Pilih 2-3 prinsip yang paling sering dipakai (misal Single Responsibility & Dependency Inversion) dengan contoh konkret."
+    },
+    {
+      "id": "tech_10",
+      "category": "tech_interview",
+      "question_text": "Bagaimana strategi caching yang baik (seperti Cache-Aside atau Write-Through) dan bagaimana Anda menangani cache invalidation?",
+      "tips": "Sertakan pembahasan TTL, event-driven invalidation, dan pencegahan cache stampede."
+    },
+    {
+      "id": "tech_11",
+      "category": "tech_interview",
+      "question_text": "Ceritakan pengalaman Anda melakukan code review. Hal apa saja yang menjadi prioritas utama Anda saat meninjau pull request rekan tim?",
+      "tips": "Tekankan kebenaran logika, edge cases, keamanan, keterbacaan kode, dan penyampaian komentar yang konstruktif."
+    },
+    {
+      "id": "tech_12",
+      "category": "tech_interview",
+      "question_text": "Bagaimana pendekatan Anda dalam menulis automated testing (unit test, integration test, dan end-to-end test) pada proyek dengan deadline ketat?",
+      "tips": "Jelaskan piramida testing dan prioritas menguji jalur kritis (business logic & contract boundaries)."
+    },
+    {
+      "id": "tech_13",
+      "category": "tech_interview",
+      "question_text": "Jelaskan perbedaan arsitektur Monolith dan Microservices. Kapan sebuah tim sebaiknya tetap bertahan di Modular Monolith?",
+      "tips": "Bandingkan kompleksitas operasional, network latency, deployment independen, serta ukuran dan kematangan tim."
+    },
+    {
+      "id": "tech_14",
+      "category": "tech_interview",
+      "question_text": "Apa saja celah keamanan web paling umum seperti SQL Injection, XSS, dan CSRF, serta bagaimana cara mencegahnya di level kode?",
+      "tips": "Sebutkan parameterized queries, output escaping/CSP, SameSite cookies, dan validasi input di server."
+    },
+    {
+      "id": "tech_15",
+      "category": "tech_interview",
+      "question_text": "Bagaimana proses yang terjadi di balik layar sejak pengguna mengetik URL di browser hingga halaman web tampil sempurna?",
+      "tips": "Uraikan DNS lookup, TCP/TLS handshake, HTTP request-response, parsing HTML/CSS/JS, hingga rendering DOM."
+    },
+    {
+      "id": "tech_16",
+      "category": "tech_interview",
+      "question_text": "Bagaimana Anda merancang pipeline pemrosesan data atau audio secara real-time dengan target latensi di bawah satu detik?",
+      "tips": "Bahas streaming chunk kecil, pemisahan jalur cepat vs berat (async/dual-stream), buffering, dan backpressure."
+    },
+    {
+      "id": "tech_17",
+      "category": "tech_interview",
+      "question_text": "Jelaskan peran containerization seperti Docker dan pipeline CI/CD dalam menjaga konsistensi pengembangan hingga rilis produksi.",
+      "tips": "Bahas reproduktibilitas environment, automated build-test-deploy, serta strategi rollback yang aman."
+    },
+    {
+      "id": "tech_18",
+      "category": "tech_interview",
+      "question_text": "Ceritakan situasi ketika Anda harus mengelola technical debt di sebuah repositori sambil tetap merilis fitur baru tepat waktu.",
+      "tips": "Jelaskan cara mengukur dampak tech debt, negosiasi prioritas, dan refactoring bertahap agar tidak menghambat rilis."
+    },
+    {
+      "id": "tech_19",
+      "category": "tech_interview",
+      "question_text": "Bagaimana cara Anda memilih struktur data yang tepat (Array, Hash Map, Tree, Graph, Queue) saat menyelesaikan masalah pemrosesan data?",
+      "tips": "Kaitkan dengan kompleksitas waktu dan ruang (Big-O) untuk pola operasi baca, tulis, dan pencarian."
+    },
+    {
+      "id": "tech_20",
+      "category": "tech_interview",
+      "question_text": "Jika Anda diminta merancang ulang bagian frontend sebuah aplikasi agar tetap responsif saat menerima update data frekuensi tinggi, apa strategi Anda?",
+      "tips": "Bahas pemisahan audio/worker thread, throttling/batching state render, Canvas API untuk visualisasi, dan memoization."
+    }
+  ]
 }

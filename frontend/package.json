@@ -1,21 +1,26 @@
 {
-  "_meta": {
-    "owner_role": "Role 2 (Frontend & AudioWorklet)",
-    "purpose": "Manifest dependensi dan script npm/Vite untuk frontend Rhetorica AI.",
-    "input_output_contract": "Input: Dibaca oleh npm/pnpm/yarn; Output: Instalasi React, Vite, dan library visualisasi grafik (Chart.js / Recharts).",
-    "todo_checklist": [
-      "TODO: Tambahkan dependencies react, react-dom, chart.js / recharts",
-      "TODO: Tambahkan devDependencies vite, @vitejs/plugin-react",
-      "TODO: Lengkapi scripts dev, build, dan preview"
-    ]
-  },
   "name": "rhetorica-ai-frontend",
   "private": true,
+  "version": "1.0.0",
+  "type": "module",
   "scripts": {
-    "dev": "TODO",
-    "build": "TODO",
-    "preview": "TODO"
+    "dev": "vite --port 5173",
+    "build": "vite build",
+    "preview": "vite preview --port 4173",
+    "check:contracts": "node scripts/verify-contracts.mjs"
   },
-  "dependencies": {},
-  "devDependencies": {}
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "lucide-react": "^0.475.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "recharts": "^2.15.3",
+    "tailwind-merge": "^3.0.2"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.14",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tailwindcss": "^4.0.14",
+    "vite": "^6.2.2"
+  }
 }

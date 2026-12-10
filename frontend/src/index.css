@@ -1,0 +1,167 @@
+@import "tailwindcss";
+
+@theme {
+  /* Strict Stitch 3-Color Palette + Semantic Accents */
+  --color-deep-navy: #131b2b;
+  --color-cerulean-accent: #5b91a3;
+  --color-ice-mint: #cfeae0;
+  --color-warm-cream: #fff4de;
+
+  --color-background: #5b91a3;
+  --color-on-background: #131b2b;
+  --color-surface: #cfeae0;
+  --color-on-surface: #131b2b;
+  --color-surface-container: #cfeae0;
+  --color-on-surface-container: #131b2b;
+  --color-surface-variant: #cfeae0;
+  --color-on-surface-variant: #131b2b;
+
+  --color-primary: #131b2b;
+  --color-on-primary: #cfeae0;
+  --color-secondary: #cfeae0;
+  --color-on-secondary: #131b2b;
+  --color-outline: #131b2b;
+  --color-outline-variant: #131b2b;
+
+  --color-accent-crimson: #9b221b;
+  --color-on-accent-crimson: #fff7f5;
+  --color-accent-amber: #7c3f00;
+  --color-on-accent-amber: #fffbf2;
+  --color-accent-emerald: #0e4d42;
+  --color-on-accent-emerald: #f2fffc;
+
+  /* Typography: Libre Baskerville consistently across display, body, label, and metrics */
+  --font-display: "Libre Baskerville", Georgia, "Times New Roman", serif;
+  --font-headline: "Libre Baskerville", Georgia, "Times New Roman", serif;
+  --font-body: "Libre Baskerville", Georgia, "Times New Roman", serif;
+  --font-label: "Libre Baskerville", Georgia, "Times New Roman", serif;
+  --font-mono: "Libre Baskerville", Georgia, "Times New Roman", serif;
+
+  /* Motion */
+  --ease-state-change: cubic-bezier(0.2, 0, 0, 1);
+  --ease-surface-enter: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@layer base {
+  html {
+    font-family: var(--font-body);
+    background-color: #5b91a3;
+    color: #131b2b;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    background-color: #5b91a3;
+    color: #131b2b;
+  }
+}
+
+.font-display,
+.font-headline,
+.font-body,
+.font-label,
+.font-mono {
+  font-family: var(--font-body);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Native <details> accordion icon toggles */
+details > summary {
+  list-style: none;
+}
+details > summary::-webkit-details-marker {
+  display: none;
+}
+details[open] .icon-plus {
+  display: none;
+}
+details:not([open]) .icon-close {
+  display: none;
+}
+details[open] .accordion-chevron {
+  transform: rotate(180deg);
+}
+
+/* Floating mic pulse ring (Live Interview dock) */
+@keyframes pulseRing {
+  0% {
+    transform: scale(1);
+    opacity: 0.72;
+  }
+  70% {
+    transform: scale(1.42);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.42);
+    opacity: 0;
+  }
+}
+
+.mic-ring {
+  animation: pulseRing 1.8s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mic-ring {
+    animation: none;
+    opacity: 0;
+  }
+}
+
+/* Custom scrollbar matching Cerulean + Deep Navy palette */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(19, 27, 43, 0.12);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(19, 27, 43, 0.38);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(19, 27, 43, 0.58);
+}
+
+/* Crisp PDF print stylesheet */
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 14mm;
+  }
+
+  html,
+  body {
+    background: #ffffff !important;
+    color: #131b2b !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-surface {
+    background: #ffffff !important;
+    color: #131b2b !important;
+    border: 1px solid rgba(19, 27, 43, 0.3) !important;
+    box-shadow: none !important;
+  }
+
+  .print-break-avoid {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .print-expand {
+    display: block !important;
+  }
+}
