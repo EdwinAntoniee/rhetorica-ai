@@ -107,19 +107,36 @@ class SherpaOnnxEngine(BaseASREngine):
     ) -> List[ASRWord]:
         if not tokens or len(tokens) != len(stamps):
             return []
-        if not any(self.WORD_MARK in t for t in tokens):
+
+        has_boundary = any(
+            self.WORD_MARK in t or t.startswith(" ") for t in tokens
+        )
+        if not has_boundary:
             return []
 
         groups: List[Dict[str, Any]] = []
         cur: Optional[Dict[str, Any]] = None
+        force_new = True
+
         for tok, ts in zip(tokens, stamps):
-            if cur is None or tok.startswith(self.WORD_MARK):
+            starts_word = tok.startswith(self.WORD_MARK) or tok.startswith(" ")
+            piece = tok.replace(self.WORD_MARK, "").strip()
+            if not piece:
                 if cur is not None:
                     groups.append(cur)
-                cur = {"word": tok.replace(self.WORD_MARK, ""), "start": ts, "last": ts}
+                    cur = None
+                force_new = True
+                continue
+
+            if cur is None or starts_word or force_new:
+                if cur is not None:
+                    groups.append(cur)
+                cur = {"word": piece, "start": ts, "last": ts}
+                force_new = False
             else:
-                cur["word"] += tok
+                cur["word"] += piece
                 cur["last"] = ts
+
         if cur is not None:
             groups.append(cur)
         groups = [g for g in groups if g["word"].strip()]

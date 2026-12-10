@@ -208,6 +208,14 @@ def test_stream_b2_engines_integrated_in_package():
     assert [w["word"] for w in out["words"]] == ["saya", "pernah"]
     assert set(out) == {"text", "words", "latency_ms", "inference_time_ms"}
 
+    # Verify sherpa-onnx v2.0 leading-space & standalone-space boundary tokens
+    space_words = sherpa._words_from_tokens(
+        [" PER", "KAN", " ", "Y", "O", " SAYA"],
+        [0.1, 0.2, 0.3, 0.34, 0.4, 0.7],
+        1.0,
+    )
+    assert [w["word"] for w in space_words] == ["perkan", "yo", "saya"]
+
 
 def test_factory_caches_and_releases_on_switch(monkeypatch):
     monkeypatch.setitem(factory._ENGINES, "dummy", ("dummy_mod", "_DummyEngine"))
