@@ -1,12 +1,6 @@
 # AI Usage Log - COMP6822001
 
-- **Owner Role:** Semua Role
-- **Purpose:** Tabel pencatatan penggunaan AI (AI Usage Log) wajib sesuai rubrik penilaian mata kuliah COMP6822001 (bobot 10%).
-
-## Input / Output Contract
-Input: Catatan prompt, tools AI yang digunakan, bagian kode/dokumen yang dibantu, serta verifikasi manual oleh setiap anggota.
-Output: Tabel log transparan dan terstruktur untuk audit penilaian.
-
-## TODO Checklist
-- [ ] Buat tabel Markdown dengan kolom: Tanggal, Nama/Role, AI Tool, Tujuan/Prompt Ringkas, Output yang Digunakan, Verifikasi/Modifikasi Manual.
-- [ ] Catat setiap penggunaan AI secara berkala sebelum membuat Pull Request.
+| Tanggal | Nama/Role | AI Tool | Tujuan/Prompt Ringkas | Output yang Digunakan | Verifikasi/Modifikasi Manual |
+|---|---|---|---|---|---|
+| 2026-12-03 | Vincent / Role 1 | Claude | Membantu mengerjakan modul Role 1 (backend WebSocket dan sliding window buffer) berdasarkan PRD, panduan tim, dan repo | `.gitignore`, `backend/` (config, audio_utils, buffer_manager, transcript, asr_adapter, stream_a_bridge, session, main, ws_payload, tests, requirements, .env.example, pytest.ini) | Menjalankan pytest (8 passed), menjalankan server dan cek_server.py end-to-end di laptop sendiri, membaca buffer_manager.py dan session.py. Tidak ada modifikasi kode manual. |
+| 2026-12-06 | Vincent / Role 1 | Claude | Memperbaiki bug: skor 100 pada jawaban kosong, WPM terlambat muncul, dan import tidak terpakai | `tempo.py`, `session.py`, `buffer_manager.py`, `test_tempo.py`, `test_websocket.py` | Menjalankan pytest (13 passed) dan cek_server.py di laptop sendiri. Tidak ada modifikasi kode manual. |
