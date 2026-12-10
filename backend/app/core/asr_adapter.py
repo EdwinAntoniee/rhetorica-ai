@@ -65,7 +65,7 @@ class ASRRegistry:
         try:
             from app.services.stream_b import factory
 
-            create = getattr(factory, "create_engine", None)
+            create = getattr(factory, "create_engine", None) or getattr(factory, "get_asr_engine", None)
             if create is None:
                 raise NotImplementedError("factory.create_engine belum dibuat (Role 4/5)")
             engine = create(name)

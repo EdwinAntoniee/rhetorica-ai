@@ -86,6 +86,8 @@ class WhisperEngine(BaseASREngine):
         self._warm_up()
 
     def load_model(self) -> None:
+        if self.model is not None:
+            return
         device = self._resolve_device()
         try:
             self._load_on(device)
@@ -131,7 +133,8 @@ class WhisperEngine(BaseASREngine):
 
         words: List[ASRWord] = []
         if not self._is_silent(samples):
-            words = self._recognize(samples, self.build_prompt(initial_prompt))
+            question = initial_prompt or getattr(self, "_context_prompt", "")
+            words = self._recognize(samples, self.build_prompt(question))
             if self._is_prompt_echo(words):
                 words = []
         return self.make_result(words, started_at)

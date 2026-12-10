@@ -80,3 +80,7 @@ def release_active_engine() -> None:
         if _active_engine is not None:
             _active_engine.release()
         _active_engine, _active_key = None, None
+
+
+# Alias kontrak untuk Role 1 (`backend/app/core/asr_adapter.py`)
+create_engine = get_asr_engine

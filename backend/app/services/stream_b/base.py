@@ -50,6 +50,9 @@ class BaseASREngine(ABC):
     def load_model(self) -> None:
         pass
 
+    def set_context(self, question_text: str = "") -> None:
+        self._context_prompt = (question_text or "").strip()
+
     @abstractmethod
     def transcribe(
         self,
