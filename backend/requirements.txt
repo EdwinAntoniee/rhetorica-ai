@@ -13,7 +13,16 @@ silero-vad>=5.1
 praat-parselmouth>=0.4.3
 soundfile>=0.12.1
 
-# Role 4/5 (Stream B): faster-whisper, vosk, transformers, torch, jiwer - tambahkan saat engine dibuat
+# Role 4 (Stream B1 - Primary ASR Engine)
+faster-whisper>=1.0.3
+
+# Role 5 (Stream B2 - Optional Benchmark/Alternative ASR Engines)
+# Aktifkan jika menjalankan Wav2Vec2 / Sherpa-ONNX atau skrip benchmark di mesin ini:
+# transformers>=4.38.0
+# sherpa-onnx>=1.10.0
+# librosa>=0.10.0
+# jiwer>=3.0.3
+# pandas>=2.0.0
 
 # Testing
 pytest>=8.0.0

@@ -143,9 +143,70 @@ class _DummyEngine(BaseASREngine):
 def test_factory_unknown_and_unimplemented_names():
     with pytest.raises(ValueError, match="tidak dikenal"):
         factory.get_asr_engine("gpt-asr")
-    with pytest.raises(NotImplementedError, match="Wav2Vec2Engine"):
-        factory.get_asr_engine("wav2vec2")
+    with pytest.raises(NotImplementedError, match="VoskEngine"):
+        factory.get_asr_engine("vosk")
     factory.release_active_engine()
+
+
+def test_role1_asr_adapter_and_set_context_wiring(monkeypatch):
+    from app.core.asr_adapter import ASRRegistry
+
+    fake = FakeModel()
+    engine = WhisperEngine(model=fake)
+    assert factory.create_engine is factory.get_asr_engine
+
+    monkeypatch.setattr(factory, "create_engine", lambda name: engine)
+    registry = ASRRegistry(allow_mock=False)
+    loaded, _lock = registry.get("faster-whisper")
+    assert loaded is engine
+
+    # Idempotent load_model + Role 1 set_context() forwarded into initial_prompt
+    loaded.load_model()
+    loaded.set_context("Ceritakan proyek terbesar Anda")
+    res = loaded.transcribe(tone())
+    assert res["text"] == "ehm, saya"
+    assert "proyek terbesar" in fake.calls[0]["initial_prompt"]
+
+
+def test_stream_b2_engines_integrated_in_package():
+    from app.services.stream_b.sherpa_engine import SherpaOnnxEngine
+    from app.services.stream_b.wav2vec2_engine import Wav2Vec2Engine
+
+    assert issubclass(Wav2Vec2Engine, BaseASREngine)
+    assert issubclass(SherpaOnnxEngine, BaseASREngine)
+
+    # Verify SherpaOnnxEngine token grouping & ASRResult contract with fake recognizer
+    class _FakeSherpaRecognizer:
+        def create_stream(self):
+            return object()
+
+        def is_ready(self, stream):
+            return False
+
+        def decode_stream(self, stream):
+            pass
+
+        def get_result_all(self, stream):
+            return SimpleNamespace(
+                text="saya pernah",
+                tokens=["\u2581sa", "ya", "\u2581per", "nah"],
+                timestamps=[0.1, 0.2, 0.5, 0.6],
+            )
+
+    class _Stream:
+        def accept_waveform(self, sr, samples):
+            pass
+
+        def input_finished(self):
+            pass
+
+    rec = _FakeSherpaRecognizer()
+    rec.create_stream = lambda: _Stream()
+    sherpa = SherpaOnnxEngine(recognizer=rec)
+    out = sherpa.transcribe(tone())
+    assert out["text"] == "saya pernah"
+    assert [w["word"] for w in out["words"]] == ["saya", "pernah"]
+    assert set(out) == {"text", "words", "latency_ms", "inference_time_ms"}
 
 
 def test_factory_caches_and_releases_on_switch(monkeypatch):

@@ -15,7 +15,7 @@ class StartSession(BaseModel):
     session_id: str = Field(min_length=1, max_length=100)
     question_index: int = Field(default=1, ge=0)
     question_text: str = Field(default="", max_length=2000)
-    asr_model: Optional[Literal["faster-whisper", "wav2vec2", "vosk"]] = None
+    asr_model: Optional[Literal["faster-whisper", "wav2vec2", "sherpa", "sherpa-onnx", "vosk"]] = None
 
 
 class EndAnswer(BaseModel):
