@@ -1,0 +1,8 @@
+# Dependensi Stream B1 (Faster-Whisper + skrip eksperimen). Colab: !pip install -q -r requirements_b1.txt
+faster-whisper>=1.0.3
+numpy
+pandas
+jiwer
+librosa
+soundfile
+pytest
