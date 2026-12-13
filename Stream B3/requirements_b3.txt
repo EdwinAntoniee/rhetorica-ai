@@ -1,0 +1,9 @@
+# Dependensi Stream B3 (Faster-Whisper Large-v3-Turbo & Evaluasi Head-to-Head)
+faster-whisper>=1.0.3
+numpy>=1.24.0
+soundfile>=0.12.1
+pytest>=8.0.0
+
+# Opsional akselerasi GPU NVIDIA (Windows / Linux CUDA 12):
+# nvidia-cublas-cu12
+# nvidia-cudnn-cu12
