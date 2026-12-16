@@ -1,0 +1,1372 @@
+{
+  "sherpa-onnx": {
+    "hardware": "cpu/onnx-int8 (2T)",
+    "load_time_s": 4.3,
+    "clips": {
+      "D1_baseline/d1_01.wav": {
+        "category": "D1_baseline",
+        "ground_truth": "halo perkenalkan nama saya hasan mahasiswa semester lima jurusan ilmu komputer yang memiliki minat kuat pada pengembangan perangkat lunak dan pemrosesan suara selama kuliah saya aktif mengerjakan berbagai proyek berbasis python serta javascript mulai dari aplikasi web hingga sistem analisis data sederhana salah satu pengalaman yang paling berkesan adalah saat membangun aplikasi manajemen tugas bersama empat rekan tim untuk lomba tingkat kampus ke depan saya ingin memperdalam kemampuan rekayasa sistem real time agar dapat berkontribusi secara nyata pada produk teknologi yang bermanfaat luas bagi masyarakat",
+        "gt_fillers_nonlex": [],
+        "gt_fillers_lex": [],
+        "full_pred": "hallo berkenalkan nama saya hasan mahasiswa semester lima jurusan ilmu komputer yang memiliki minat kuat pada pengembangan perangkat lunak dan pemrosesan suara selama kuliah saya aktif mengerjakan berbagai proyek berbasis paython serta javascrip mulai dari aplikasi web hingga sistem analisis zat data sederhana salah satu pengalaman yang paling berkesan adalah saat membangun aplikasi manajemen tugas bersama empat rekan tim untuk lomba tingkat kampus ke depan saya ingin memperdalam kemampuan rekayasa sistem real time agar dapat berkontribusi secara nyata pada produk teknologi yang bermanfaat luas bagi masyarakat",
+        "full_pred_nonlex": [],
+        "full_pred_lex": [],
+        "stream_pred": "hallo berkenalkan nama saya hasan mahasiswa semester lima jurusan ilmu komputer yang memiliki iki minat kuat pada pengembangan perangkat lunak dan pemrosesan suara selama kuliah saya aktif mengerjakan berbagai proyek berbasis paythwn serta javascript mulai dari aplikasi web hingga sistem analis zat di atas sederhana salah satu pengalaman yang paling berkesan adalah saat membangun dikasih manajemen tugas bersama empat rekan untuk lomba tingkat kampus ke depan saya ingin memperdalam pun rekayasa sistem real agar dapat berkontribusi secara tapi pada produk teknologi ia bermanfaat luas bagi masyarakat",
+        "stream_pred_nonlex": [],
+        "stream_pred_lex": []
+      },
+      "D1_baseline/d1_02.wav": {
+        "category": "D1_baseline",
+        "ground_truth": "pada semester lalu saya membangun layanan backend untuk sistem pemantauan jadwal kuliah otomatis menggunakan fastapi dan postgresql tantangan terbesar saat pengembangan adalah menjaga konsistensi data aa ketika ratusan pengguna mengakses jadwal secara bersamaan pada masa pengisian rencana studi untuk mengatasinya saya menerapkan mekanisme aa antrean permintaan serta caching menggunakan redis agar beban database tetap stabil selain itu saya menulis pengujian otomatis pada setiap endpoint utama sebelum code digabungkan ke cabang utama hasilnya waktu respon aplikasi turun drastis dan sistem mampu berjalan lancar tanpa gangguan selama masa pendaftaran berlangsung",
+        "gt_fillers_nonlex": [
+          "aa",
+          "aa"
+        ],
+        "gt_fillers_lex": [],
+        "full_pred": "pada semester lalu saya membangun laynebec and untuk sistem penonton jadwal kuliah otomatis menggunakan festivi dan posturie sql tantangan terbesar saat pengembangan adalah menjaga konsistensi data ketika ratusan pengguna mengakses jadwal secara persamaan pada masa pengisian rencana studi untuk mengatasinya saya menerapkan mekanisme antrian permintaan serta cacing menggunakan redy agar beban database tetap stabil selain itu saya menulis pengujian otomatis pada setiap and poin utama sebelum chord digabungkan ke cabang utama hasilnya waktu respon aplikasi turun drastis dan sistem mampu berjalan lancar tanpa gangguan selama masa pendaftaran berlangsu",
+        "full_pred_nonlex": [],
+        "full_pred_lex": [],
+        "stream_pred": "pada semester lalu saya membangun laynebec ken untuk sistem pengetahuan jadwal kuliah otomatis gunakan festivi dan postury skill tantangan terbesar saat pengembangan adalah menjaga distensi data tiga ratusan pengguna mengakses jadwal secara persamaan and pada masa pengisian rencana d untuk mengatasinya saya menerapkan mekanisme antrean permintaan serta cacing menggunakan redy agar beban database tetap stabil selain itu saya menulis pengujian otomatis kepada setiap inpoint utama sebelum chord digabungkan ke cabang utama hasilnya waktu respon aplikasi turun drastis dan sistem mampu berjalan lancar tanpa ungguan selama masa pendaftaran berlangsung",
+        "stream_pred_nonlex": [],
+        "stream_pred_lex": []
+      },
+      "D1_baseline/d1_03.wav": {
+        "category": "D1_baseline",
+        "ground_truth": "ketika menghadapi beberapa tenggat waktu dalam pekan yang sama langkah pertama saya adalah mencatat seluruh daftar pekerjaan beserta tingkat urgensi dan dampaknya saya biasa membagi tugas besar ke dalam beberapa bagian kecil yang dapat diselesaikan harian menggunakan papan kerja digital pekerjaan dengan risiko keterlambatan tertinggi selalu saya kerjakan lebih awal saat konsi konsentrasi masih penuh di pagi hari jika ada perubahan kebutuhan dari dosen atau rekan satu kelompok saya segera mengomunikasikannya secara terbuka agar pembagian peran tetap realistis dengan pola kerja terstruktur tersebut seluruh target biasanya selesai tepat waktu tanpa mengorbankan kualitas",
+        "gt_fillers_nonlex": [],
+        "gt_fillers_lex": [],
+        "full_pred": "ketika menghadapi beberapa tongkat waktu dalam pekan yang sama langkah pertama saya adalah mencatat seluruh daftar pekerjaan beserta tingkat urgensi dan dampaknya saya biasa membagi tugas besar ke dalam beberapa bagian kecil yang dapat diselesaikan harian menggunakan papan kerja digital pekerjaan dengan risiko keterlambatan tertinggi selalu saya kerjakan lebih awal saat konsentrasi masih perlu di pagi hari jika ada perubahan kebutuhan dari dosen atau rekan satu kelompok saya segera mengumunikasikannya secara terbuka agar pembagian peran tetap realistis dengan pola kerja terstruktur tersebut seluruh target biasanya selesai tepat waktu tanpa mengorbankan kualitas",
+        "full_pred_nonlex": [],
+        "full_pred_lex": [],
+        "stream_pred": "ketika menghadapi beberapa anggap waktu dalam pekan yang sama langkah pertama aya adalah mencatat seluruh daftar pekerjaan peserta tingkat urgensi dan nya saya biasa membagi tugas besar ke dalam beberapa bagian kecil yang dapat diselesaikan kan harian menggunakan papan sejadi type pekerjaan dengan resiko aku terlambatan tertinggi selalu saya kerjakan lebih awal saat konsep konsentrasi meski penuh di pagi hari jika ada perubahan kebutuhan dari dosen atau akan satu kelompok saya segera ngomoni ini kasihkannya secara terbuka agar pembagian peran tetap realistis dengan pola kerja atur tersebut seluruh target saatnya selesai tepat waktu tanpa mengorbankan kualitas",
+        "stream_pred_nonlex": [],
+        "stream_pred_lex": []
+      },
+      "D1_baseline/d1_04.wav": {
+        "category": "D1_baseline",
+        "ground_truth": "database relasional seperti postgresql menyimpan data dalam bentuk table terstruktur dengan aa relasi ketat serta menjamin konsistensi transaksi sesuai prinsip acid pendekatan tersebut sangat cocok untuk sistem keuangan pemesanan tiket atau data akademik yang tidak boleh mengalami ketidaksinkronan antar table sebaliknya database nosql seperti mongodb menawarkan skema dokumen yang jauh lebih fleksibel sehingga memudahkan penyimpanan data bervariasi dalam skala besar sementara itu redis sering saya pilih sebagai penyimpanan sementara di memori untuk mempercepat akses data yang sering dibaca yang sering dibaca pemilihan teknologi penyimpanan selalu saya sesuaikan dengan pola query serta kebutuhan skalabilitas aplikasi",
+        "gt_fillers_nonlex": [
+          "aa"
+        ],
+        "gt_fillers_lex": [],
+        "full_pred": "database relasional seperti petersi sql menyimpan data dalam bentuk table terstruktur dengan relasi ketat serta menjamin konsistensi transaksi sesuai prinsip edgit pendekatan tersebut sangat cocok untuk sistem keuangan pemesanan tiket atau data academy yang tidak boleh mengalami ketidaksinkron antartable sebaliknya database noise yul seperti menghudp menawarkan skema dokumen yang jauh lebih fleksibel sehingga memudahkan penyimpanan data bervariasi dalam skala besar sementara itu ready sering saya pilih sebagai penyimpanan sementara di memori untuk mempercepat akses data yang sering dibaca yang sering dibaca pemilihan teknologi penyimpanan selalu saya sesuaikan dengan pola query serta kebutuhan skalabilitas aplikasi",
+        "full_pred_nonlex": [],
+        "full_pred_lex": [],
+        "stream_pred": "database relasional seperti petersi sql menyimpan data dalam bentuk table terstruktur dengan relasi ketat serta menjamin konsistensi transaksi sesuai prinsip edgit pendekatan tersebut sangat cocok untuk sistem keuangan pesan tiket atau data academy yang tidak boleh mengalami ketidaksinkron antartable sebel sebaliknya database nol seperti menggodiv menawarkan yama dokumen yang jauh lebih fleksibel sehingga yang memudahkan penyimpanan data bervariasi dalam skala besar sementara itu di sering saya pilih sebagai di penyimpanan sementara di memori untuk percepat akses data yang sering dibaca yang sering dibaca pemilihan teknologi penyimpanan selalu saya sesuaikan dengan pola query serta kebutuhan labilitas isasi",
+        "stream_pred_nonlex": [],
+        "stream_pred_lex": []
+      },
+      "D2_fast_anxious/d2_01.wav": {
+        "category": "D2_fast_anxious",
+        "ground_truth": "jadi hmm aa waktu semester empat kemarin saya pernah jadi ketua proyek aplikasi web kampus terus ehm hmm kayak kita sempat hmm beda pendapat cukup tajam soal pembagian fitur antara tim frontend sama backend gitu nah hmm terus terang awalnya suasana diskusi agak tegang soalnya hmm masing masing pihak ngerasa jadwalnya mepet banget akhirnya saya coba apa namanya kumpulin aa semua anggota buat duduk bareng dan bikin daftar prioritas fitur wajib dulu terus kita sepakat anu hmm potong fitur tambahan yang belum penting dari situ komunikasi tim balik lancar lagi dan proyek proyeknya bisa selesai sebelum presentasi",
+        "gt_fillers_nonlex": [
+          "hmm",
+          "aa",
+          "ehm",
+          "hmm",
+          "hmm",
+          "hmm",
+          "hmm",
+          "aa",
+          "hmm"
+        ],
+        "gt_fillers_lex": [
+          "jadi",
+          "terus",
+          "kayak",
+          "gitu",
+          "apa namanya",
+          "terus",
+          "anu"
+        ],
+        "full_pred": "jadi waktu semester empat kemarin saya pernah jadi ketua proyek aplikasi web kampus terus kayak kita sempet beda pendapat cukup tajam soal pembagian fitur antara tim front sama backn gitu nah terus terang awalnya suasana diskusi agak tegang soalnya masing masing pihak ngerasa jadwalnya mepet banget akhirnya saya coba apa namanya kumpulin semua anggota buat duduk bareng dan bikin daftar prioritas fitur wajib dulu terus kita sepakat anu potong fitur tambahan yang belum penting dari situ komunikasi tim balik lancar lagi dan proyek proyeknya bisa selesai sebelum presentasi",
+        "full_pred_nonlex": [],
+        "full_pred_lex": [
+          "apa namanya",
+          "jadi",
+          "terus",
+          "kayak",
+          "gitu",
+          "terus",
+          "anu"
+        ],
+        "stream_pred": "jadi waktu r kemarin saya pernah jadi ketua proyek aplikasi web kampus terus kayak kita sempat beda a cukup tajam soal pembagian orang antara tim front sama bm gitu nah terus yang awalnya suasana diskusi gang soalnya masing masing pihak ngerasa jadwalnya mepet ngat akhirnya saya coba apa namanya kumpulin semua anggota buat duduk barang dan bikin daftar prioritas fitur wajib dulu terus kita paket anu potong fitur aneh belum penting dari situ monikasi tim balik lancar lagi dan proyek proyeknya bisa selesai sebelum presentasi",
+        "stream_pred_nonlex": [],
+        "stream_pred_lex": [
+          "apa namanya",
+          "jadi",
+          "terus",
+          "kayak",
+          "gitu",
+          "terus",
+          "terus",
+          "anu"
+        ]
+      },
+      "D2_fast_anxious/d2_02.wav": {
+        "category": "D2_fast_anxious",
+        "ground_truth": "hmm pengalaman itu kejadian pas saya jadi bagian dari kepanitiaan seminar teknologi kampus terus hmm mendekati hari acara tiba tiba sistem registrasi aa peserta bermasalah gitu waktu itu hmm panitia lain pada bingung karena penanggung jawab utamanya lagi sakit hmm jadi saya langsung inisiatif ambil alih koordinasi biar masalahnya cepat selesai saya kayak bikin formulir cadangan pakai google sheets yang nyambung ke apa namanya aa skrip aa skrip kirim tiket otomatis gitu terus anu saya tes bareng aa bareng dua teman lain sampai malam hasilnya aa sistem darurat itu jadi solusi utama saat hari acara dan antrean peserta tetap berjalan rapi",
+        "gt_fillers_nonlex": [
+          "hmm",
+          "hmm",
+          "aa",
+          "hmm",
+          "hmm",
+          "aa",
+          "aa",
+          "aa",
+          "aa"
+        ],
+        "gt_fillers_lex": [
+          "terus",
+          "gitu",
+          "jadi",
+          "kayak",
+          "apa namanya",
+          "gitu",
+          "terus",
+          "anu"
+        ],
+        "full_pred": "pengalaman itu kejadian pas saya jadi bagian dari kepanitiaan seminar teknologi kampus terus mendekati hari acara tiba tiba sistem registrasi permasalah gitu waktu itu panitia lain pada bingung karena penanggung jawab utamanya lagi sakit jadi saya langsung nesiatif ambil alih koordinasi biar masalahnya cepet selesai saya kayak bikin formulir cadangan pakai google shid yang nyambung ke apa namanya scrip skrip kirim tiket otomatis gitu terus ano saya tes bareng barang dua teman lain sampai malam hasilnya sistem darurat itu jadi solusi utama saat hari acara dan antrean peserta tetap berjalanan rapi",
+        "full_pred_nonlex": [],
+        "full_pred_lex": [
+          "apa namanya",
+          "terus",
+          "gitu",
+          "jadi",
+          "kayak",
+          "gitu",
+          "terus"
+        ],
+        "stream_pred": "pengalaman itu kejadian ento saya jadi bagian dari kepanitiaan seminar air teknologi kampus terus mendekati hari secara tiba tiba sistem registrasi peserta permasalah gitu waktu itu panitia lain pada bingung karena penanggung jawab utamanya lagi sakit jadi saya langsung nesiatif sambil alih koordinasi biar masalahnya setelah selesai saya bikin nir cadangan pakai google sit yang nyambung apa namanya skript kirim tiket otomatis gitu terus ano saya tes bareng barang dua teman lain sampai malam hasilnya esystem darurat itu jadi solusi utama saat arya cara dan antrean peserta tetap perjalanan rapi",
+        "stream_pred_nonlex": [],
+        "stream_pred_lex": [
+          "apa namanya",
+          "terus",
+          "gitu",
+          "jadi",
+          "gitu",
+          "terus"
+        ]
+      },
+      "D2_fast_anxious/d2_03.wav": {
+        "category": "D2_fast_anxious",
+        "ground_truth": "hmm kalau kerja di bawah tekanan ketat hmm saya biasanya nggak langsung panik meskipun deadline nya mepet banget gitu waktu ikut waktu ikut aa hackathon dua puluh empat jam kemarin terus hmm server demo kami sempat error terus menerus tiga jam sebelum penilaian jadi kayak suasana tim langsung tegang banget tegang banget nah hmm saya coba tenang dulu seperti kayak biasanya terus saya bagi masalahnya ke hal paling krusial sambil cek log error satu per satu akhirnya ketemu bug di bagian apa namanya aa koneksi jaringan aa ketemu salah gitu untungnya sebelum presentasi aplikasi berhasil jalan normal lagi gitu",
+        "gt_fillers_nonlex": [
+          "hmm",
+          "hmm",
+          "aa",
+          "hmm",
+          "hmm",
+          "aa",
+          "aa"
+        ],
+        "gt_fillers_lex": [
+          "gitu",
+          "terus",
+          "jadi",
+          "kayak",
+          "terus",
+          "apa namanya",
+          "gitu",
+          "gitu"
+        ],
+        "full_pred": "kalau kerja di bawah tekan ketat saya biasanya nggak langsung panik meskipun dilainnya mepet banget gitu waktu ikut waktu ikut tahun dua jam kemarin terus server demo kami sempat error terus menerus tiga jam sebelum penilaian jadi kayak suasana tim langsung tegak banget tegang banget nah saya coba tenang dulu seperti kayak biasanya terus saya bagi masalahnya ke hal paling krusial sambil cek logi error satu persatu akhirnya ketemu buck di bagian apa namanya koneksi jaringan ketan ketemu salah gitu untungnya sebelum presentasi aplikasi berhasil jalan normal lagi gitu",
+        "full_pred_nonlex": [],
+        "full_pred_lex": [
+          "apa namanya",
+          "gitu",
+          "terus",
+          "jadi",
+          "kayak",
+          "terus",
+          "gitu",
+          "gitu"
+        ],
+        "stream_pred": "kalau kerja di bawah tekan ketat m saya biasanya nggak langsung panik meskipun dilainnya epet banget gitu waktu ikut waktu oikoton ekaton dua puluh empat jam kemarin terus server demo kami sempat error terus menerus tiga jam sebelum penilaian di kayak suasana tim langsung membegang banget nah m saya coba yang dulu seperti kayak biasanya saya bagi masalahnya ke alpha paling krusial sambil cek logi error satu persatu oh akhirnya ketemu bak di bagian apa namanya koneksi ijaringan ketan ketemu salah itu untungnya sebelum presentasi aplikasi ilmu jalan normal lagi gitu",
+        "stream_pred_nonlex": [],
+        "stream_pred_lex": [
+          "apa namanya",
+          "gitu",
+          "terus",
+          "kayak",
+          "gitu"
+        ]
+      },
+      "D2_fast_anxious/d2_04.wav": {
+        "category": "D2_fast_anxious",
+        "ground_truth": "jadi hmm sejak mulai belajar jadi developer backend saya sering banget nemui perbedaan antara aa konkurensi dan paralel dan ya gitulah pokoknya banyak itu kayak sistem inti prosesor yang gantian ngerjain beberapa tugas cepat barengan terus hmm cocok buat hmm pekerjaan yang nunggu jaringan atau database beberapa proses secara bersamaan di banyak core cpu biasanya buat komputasi berat kayak apa namanya pengolahan audio atau inferensi model buat saya pengen jadi engineer handal paham beda dua konsep ini penting banget supaya server nggak gampang macet gitu",
+        "gt_fillers_nonlex": [
+          "hmm",
+          "aa",
+          "hmm",
+          "hmm"
+        ],
+        "gt_fillers_lex": [
+          "jadi",
+          "kayak",
+          "terus",
+          "kayak",
+          "apa namanya",
+          "gitu"
+        ],
+        "full_pred": "jadi sejak mulai belajar jadi developer packn saya sering banget nemui perbedaan antara concreensi dan paralel dan ya gitulah bukannya banyak itu kayak sistem intip prosesor yang gantian ngerjain beberapa tugas cepat barengan terus cocok buat pekerjaan yang menunggu jaringan atau database beberapa proses secara persamaan di banyak korsibio biasanya buat komputasi berat kayak apa namanya olahan audio atau inferensi model buat saya pingin jadi enginer andal paham bd dua konsep ini penting banget supaya server nggak gampang macet gitu",
+        "full_pred_nonlex": [],
+        "full_pred_lex": [
+          "apa namanya",
+          "jadi",
+          "kayak",
+          "terus",
+          "kayak",
+          "jadi",
+          "gitu"
+        ],
+        "stream_pred": "jadi sejak a mulai belajar jadi developer back n saya sering banget nemui perbedaan antara koncreensi dan oral dan ya gitulah lah bukannya banyak itu kayak sistem inti processor reang gantian ngerjain beberapa tugas cepat barengan terus m cocok buat pekerjaan yang menunggu jaringan atau habis beberapa bahwa proses secara bersamaan di banyak cb biasanya buat komputasi berat kayak apa namanya polaan audio atau infansi model buat saya pingin dyner andalpaham bd kedua konsep ini penting banget supaya server nggak gampang macet gitu",
+        "stream_pred_nonlex": [],
+        "stream_pred_lex": [
+          "apa namanya",
+          "jadi",
+          "kayak",
+          "terus",
+          "kayak",
+          "gitu"
+        ]
+      },
+      "D3_noisy/d3_01.wav": {
+        "category": "D3_noisy",
+        "ground_truth": "hmm untuk merancang pipeline pemrosesan audio real time dengan target latency di bawah satu detik kami memecah arsitektur backend menjadi dua jalur paralel pertama browser mengirim streaming chunk audio berukuran dua ratus lima puluh milidetik lewat koneksi websocket menuju server fastapi jalur cepat menangani voice activity detection dan analisis pitch secara langsung terus jalur berat menjalankan model speech recognition memakai sliding window buffer secara async dengan pemisahan worker dan mekanisme backpressure seperti ini sistem tetap responsif tanpa membuat antrean memori menumpuk saat pengguna berbicara panjang gitu",
+        "gt_fillers_nonlex": [
+          "hmm"
+        ],
+        "gt_fillers_lex": [
+          "terus",
+          "gitu"
+        ],
+        "full_pred": "untuk merancang ke berlain pemosion audio real time dengan target litensi di bawah satu detik kami memecah dekem menjadi dua galuar paralel terutama brows mengirim streaming audio berukuran dua ratus lima puluh milli detik lewat koneksi website menuju service jarang cepat naik menangani yon dan analiski secara langsung terus jalur berat untuk angkat model nation memakai swing indobofer secara sig dengan pemisahan worker dan mekanisme kesu seperti ini sistem tetap responsif tanpa membuatkan tren memori belum saat pengguna berbicara panjang",
+        "full_pred_nonlex": [],
+        "full_pred_lex": [
+          "terus"
+        ],
+        "stream_pred": "untuk merancang itu selain pembuluh sosial real time dengan target livinsi di bawah satu detik kami yang besar kita cerdan menjadi dua galuar keluar paralel terutama browser mengirim muncul audio berukuran dua ratus lima puluh untuk menu detik lewat koneksi episoke menuju service jarang cepat menangani voice ftv wifi detection dan analis bis secara langsung terus jalur berat untuk angkat model spesifik markai swing induver secara sig dengan pemisahan worker dan mekanisme tuh seperti ini sistem tetap konsis tanpa pembuatan trend memori menyentuh pengguna berbicara panjang",
+        "stream_pred_nonlex": [],
+        "stream_pred_lex": [
+          "terus",
+          "tuh"
+        ]
+      },
+      "D3_noisy/d3_02.wav": {
+        "category": "D3_noisy",
+        "ground_truth": "dalam pengembangan aplikasi modern rest api paling sering dipakai untuk operasi standar request response yang memanfaatkan http caching dan struktur endpoint sederhana namun kalau frontend membutuhkan data kompleks dari banyak relasi dalam satu kali panggilan hmm saya lebih memilih graphql supaya tidak terjadi overfetching payload sementara itu untuk fitur live chat notifikasi instan atau streaming audio dua arah websocket jelas jauh lebih unggul karena koneksinya full duplex dengan overhead latency rendah jadi pemilihan protokol komunikasi selalu bergantung pada pola lalu lintas data serta kebutuhan real time di sisi client",
+        "gt_fillers_nonlex": [
+          "hmm"
+        ],
+        "gt_fillers_lex": [
+          "jadi"
+        ],
+        "full_pred": "dalam pengembangan aplikasi modern cti paling sering dipacu untuk berasi standar request respons yang akan di cacing dan struktur androns sederhana namun kalau kalian membutuhkan data kompleks dari banyak relasi dalam satu kali panggilan saya lebih supaya tidak terjadi overpating peroleh sementara itu untuk fitur led chat dikasi instal atau streaming audio dua arah gosok ke gelas jauh lebih unggul karena kondisinya full tleks inovarikf rendah itu di pemilihan protokol kasih selalu bergantung pada pola lalu lintas data serta kebutuhan rental divisi lain",
+        "full_pred_nonlex": [],
+        "full_pred_lex": [],
+        "stream_pred": "dalam pengembangan aplikasi ini udah respti paling sering dipakai untuk itu standar request vespos yang pakai terus di cacing dan ukuran bon sederhana namun kalau kalian membutuhkan mendapatkan flas dari banyak fellasi dalam satu kali panggilan saya lebih tapi l supaya tidak menjadi over pt peroleh sementara itu untuk tutoristan atau streaming audio dua arah buat sebelas jauh lebih unggul karena kondisinya paling impleks innovari bergengsi rendah itu pemilihan protokonitasi selalu bergantung pada pola lalu lintas data serta kerenteng di sisi lain",
+        "stream_pred_nonlex": [],
+        "stream_pred_lex": [
+          "terus"
+        ]
+      },
+      "D3_noisy/d3_03.wav": {
+        "category": "D3_noisy",
+        "ground_truth": "jika sebuah endpoint api mendadak menerima lonjakan trafik sepuluh kali lipat dan latency naik tajam langkah pertama saya adalah mengecek dashboard monitoring log error serta metrik cpu dan memory untuk mitigasi cepat hmm saya mengaktifkan rate limiting menambah layer caching di redis melakukan horizontal scaling pada container backend lewat load balancer setelah layanan kembali stabil saya melakukan profiling database untuk mencari slow query atau missing index yang menjadi bottleneck utama dengan begitu perbaikan tidak hanya bersifat sementara melainkan juga meningkatkan daya tahan microservices menghadapi trafik tinggi ke depannya",
+        "gt_fillers_nonlex": [
+          "hmm"
+        ],
+        "gt_fillers_lex": [],
+        "full_pred": "jika sebuah poin opin mendadak menerima luntukan praktik sepuluh kali lipat elevensino tajam langkah pertama saya adalah mengecek dashboard motoring blog errorstrichidio dan memori untuk aplikasi cepat ini saya mengaktifkan red limitting menambah layar tertinggi ready melakukan horizontal scaling pada contelbeg m lewat love lancer setelah lele kembali stabil saya melakukan rocking tetapi untuk mencari slot query atau musim indeks yang menjadi boardlamp utama dan begitu berbaikan tidak hanya bersifat inter melakukan juga meningkatkan daya tahan microservis menghadapi praktik tinggi kedepannya",
+        "full_pred_nonlex": [],
+        "full_pred_lex": [],
+        "stream_pred": "jika sebuah poin opin yang menerima luntukan sepuluh kali dipen sulit tajam langkah pertama menurut saya adalah mengecek dashboard motoring blok harus kita metro dan memori untuk dikasih cepat ini saya ikan red limitting menambah layar setinggi lebih senangkan horizontal steling pada sampai lgm lewat love setelah lele kembali stabil yang melakukan browsing tetapis untuk mencari fquery atau musim indeks yang menjadi iklan utama yang begitu berbaikan itu bahaya bersifat sementar melahirkan juga ikan daya tahan micro service menghadapi traffictinggi ke depannya",
+        "stream_pred_nonlex": [],
+        "stream_pred_lex": []
+      },
+      "D3_noisy/d3_04.wav": {
+        "category": "D3_noisy",
+        "ground_truth": "containerization dengan docker sangat membantu menjaga konsistensi environment antara laptop developer server staging hingga lingkungan produksi sehingga masalah klasik perbedaan versi library bisa dihindari hmm semua dependensi aplikasi runtime dan konfigurasi dikemas dalam satu aa image ringan yang mudah dijalankan di mana saja saat digabungkan dengan pipeline ci cd di github actions setiap pull request otomatis melewati tahap linting unit test dan build image sebelum proses deployment hmm jika ternyata rilis terbaru memicu bug kritis di produksi tim dapat langsung melakukan rollback ke versi container sebelumnya dalam hitungan detik saja",
+        "gt_fillers_nonlex": [
+          "hmm",
+          "aa",
+          "hmm"
+        ],
+        "gt_fillers_lex": [],
+        "full_pred": "kontainer rezation dengan dokter sangat membantu menjaga konsistensi empat inpaiment antara laptop dever server staying hingga lingkungan produksi sehingga masalah pelatih perbedaan versi lagu bisa dihindari semua di indonesia berpacaran dan konfirsi dikemas dalam satu imistringan yang mudah dijalankan dimana saja saat digabungkan dengan cicide digital action setiap powerpose otomatis melewati tahapting unites dan lebih ini sebelum proses deploiment jika ternyata rilis terbaru memicu mbak kritis diproduksi pun dapat langsung melakukan robek pembersih tantangan sebelumnya dalam hitungan detik saja",
+        "full_pred_nonlex": [],
+        "full_pred_lex": [],
+        "stream_pred": "kontainer rezation dengan dokter sangat itu menjaga konsistensi empat inpaiment men antara laptop lover server harus pagi hingga lingkungan uc sehingga masalah pasti perbedaan versi lagu ini bisa dihindari semua di indonesia berpacaran dan penting terusi dikemas dalam satu ini sering mudah enakan gimana saja saat digabungkan dengan siddin baction setiap orgas otomatis melewati tahap lampung unites es dan ini sebelum proses pelayan jika ternyata windows terbaru melu coba kritis diproduksi pun dapat langsung melakukan roll kita bersih tantangan sebelumnya adalah hitungan misalnya",
+        "stream_pred_nonlex": [],
+        "stream_pred_lex": []
+      }
+    }
+  },
+  "wav2vec2": {
+    "hardware": "cpu/ctc-fp32",
+    "load_time_s": 46.86,
+    "clips": {
+      "D1_baseline/d1_01.wav": {
+        "category": "D1_baseline",
+        "ground_truth": "halo perkenalkan nama saya hasan mahasiswa semester lima jurusan ilmu komputer yang memiliki minat kuat pada pengembangan perangkat lunak dan pemrosesan suara selama kuliah saya aktif mengerjakan berbagai proyek berbasis python serta javascript mulai dari aplikasi web hingga sistem analisis data sederhana salah satu pengalaman yang paling berkesan adalah saat membangun aplikasi manajemen tugas bersama empat rekan tim untuk lomba tingkat kampus ke depan saya ingin memperdalam kemampuan rekayasa sistem real time agar dapat berkontribusi secara nyata pada produk teknologi yang bermanfaat luas bagi masyarakat",
+        "gt_fillers_nonlex": [],
+        "gt_fillers_lex": [],
+        "full_pred": "lalo berkenalkan nama saya hasan mahasiswa smesar lima jerusan lin mu kembyutar yang memiliki minat kuat pada pengembangan perangkat lunak dan pemprosesan suara selama klia saya aktif mengerjakan perbagi proyek perbasis paiton serta javas krip mulai diri aplikasi webe hingga sistem manalisat datas derhanak salah satu pengalaman yam paling perkesan adalah saat membangun aplikasi menejemen tugas bersama empat rkantim untuk lomba tingkat kampus kedepan saya ingin memperdalam kemampuan rekayasa sistem realitam agar dapat berkontribusi secaranya ta pada produk teknologi yang bermanfaat luas bagi masarakat",
+        "full_pred_nonlex": [],
+        "full_pred_lex": [],
+        "stream_pred": "halo berkenalkan nama saya hasan siswa smester lima jadusan ilmo kombyuter yang memiliki kiminat kuat pada pengembangan perangkat lunak dan pemperosisan suara selama kuliah saya aktif mengerjakan berbagi proyek basis paiton serta di ava s krim mulai dari aplika siuwab hingga sistem manulisjat datas derhanak salah satu pengalaman yang paling perkesan adalah saat membangun ikasih mana jemen tugas bersama empat dekantim m untuk lomba tingkat kampus kedepan saya ingin momperdalam kemampuan won erekayasya sistem realitai ang agar dapat berkontribusi secaranyata a pada produk teknologi i am permonfaat luas bagi masarakat",
+        "stream_pred_nonlex": [],
+        "stream_pred_lex": []
+      },
+      "D1_baseline/d1_02.wav": {
+        "category": "D1_baseline",
+        "ground_truth": "pada semester lalu saya membangun layanan backend untuk sistem pemantauan jadwal kuliah otomatis menggunakan fastapi dan postgresql tantangan terbesar saat pengembangan adalah menjaga konsistensi data aa ketika ratusan pengguna mengakses jadwal secara bersamaan pada masa pengisian rencana studi untuk mengatasinya saya menerapkan mekanisme aa antrean permintaan serta caching menggunakan redis agar beban database tetap stabil selain itu saya menulis pengujian otomatis pada setiap endpoint utama sebelum code digabungkan ke cabang utama hasilnya waktu respon aplikasi turun drastis dan sistem mampu berjalan lancar tanpa gangguan selama masa pendaftaran berlangsung",
+        "gt_fillers_nonlex": [
+          "aa",
+          "aa"
+        ],
+        "gt_fillers_lex": [],
+        "full_pred": "pada semesterlalu saya membangun lendeken untuk sistem pemontuhanjadual kuliah otomatis meggunakan festibai den postoris kyoel tantangan terbesar saat pengembangan adalah menjaga konsistensi data a ketika ratusan pengguna menghaksai jadal secara persamaan pada masa pongisian rencana studi untuk mengatasinya saya menarapkan mekanismel kaantraan permitaan serta kaci menggunakan redis agar beban data bis tetap stabil selahian itu saya menulis pengujian otomatis pada setiap enpoin utama sebelum kor diga bungkan keca bangutama hasilnya waktu respon aplikasi torun derastis dan sistem mampu berjalan lancar tanpa gangguan selamamasa pendaftaran berlangsung",
+        "full_pred_nonlex": [],
+        "full_pred_lex": [],
+        "stream_pred": "pada semester lalu saya membangun lainbagen ken untuk sistem pemoton jadal kuliah utomatis gunakan festibai dan posturis kyoel tantangan terbesar saat pengembangan adalah menjaga istensi data aa ketika karatusan bengguna mahaksi jedwal secara persamaan anpa damasa pengisian rencana studi di untuk mengatasinya saya menarapkan mekan ismel ah antrean permintaan serta taci menggunakan redis gar beban data bis tetup stabil selain itu saya menulis pengujian otomatis pada setiap poin utama sebelum kor digabungkan a bangu tama hasilnya waktu respon plikasi toron derastis dan sistem mampu berjalan lancar tanpa ngguan selama masak pendaftaran berlangsung",
+        "stream_pred_nonlex": [
+          "aa",
+          "ah"
+        ],
+        "stream_pred_lex": []
+      },
+      "D1_baseline/d1_03.wav": {
+        "category": "D1_baseline",
+        "ground_truth": "ketika menghadapi beberapa tenggat waktu dalam pekan yang sama langkah pertama saya adalah mencatat seluruh daftar pekerjaan beserta tingkat urgensi dan dampaknya saya biasa membagi tugas besar ke dalam beberapa bagian kecil yang dapat diselesaikan harian menggunakan papan kerja digital pekerjaan dengan risiko keterlambatan tertinggi selalu saya kerjakan lebih awal saat konsi konsentrasi masih penuh di pagi hari jika ada perubahan kebutuhan dari dosen atau rekan satu kelompok saya segera mengomunikasikannya secara terbuka agar pembagian peran tetap realistis dengan pola kerja terstruktur tersebut seluruh target biasanya selesai tepat waktu tanpa mengorbankan kualitas",
+        "gt_fillers_nonlex": [],
+        "gt_fillers_lex": [],
+        "full_pred": "ketika menghadabi beberapa tenggat waktu dalam bakan yang sama langka pertama saya adalah mencata tululu daftar bekerjaan pesar tatingkat urgensi dan dampaknya saya biasa membagi tugas besar ke dalam beberapebag yang kecil yang dapat diselesaikan harian menggunakan papan kerja di jital pekerjaan dengan risiku ke terla mbatan tertinggi selalu saya kerjakan lebih awal saat konskonsentrasi masih penuh di pagi hari jika ada perubahan kebutuhan dari dosen ataurkan satu klompok saya segera mengunsik mengun mengumunnikasikannya secara terbuka agar pembagian peran tetap realistis dengan bolakerja terstruktur tersebut selurut tharga biasanya selesai tepat waktu tanpa mengurbankan kualitas",
+        "full_pred_nonlex": [],
+        "full_pred_lex": [],
+        "stream_pred": "ketika menghadapi beberapa nggat waktu dalam perkan yang sama langka pertama a saya adalah mencatat sululu daftar pekerjaan besar tertingkeat urgensi dan dampaknya nya saya biasa membagi tuga s besar e dalam beberapa bagian kecil yang dapat diselesaikan ken harian menggunakan papan rja di hital pekerjaan dengan risiku keterlambatan tertinggi selalu aya kerjakan lebih awal saat konkonsentrasi masih penuh di pagi hari jika ada perubahan kebutuhan dari dosen ataurkan kan satu klompok saya segera ngmsik mengun mengumun inikasikannya secara terbuka gar pembagian peran tetap realistis dengan bola kerja terstruktur tur tersebut selulu targi sainya selesai tepat waktu tanpa mengurbankan kualitas",
+        "stream_pred_nonlex": [],
+        "stream_pred_lex": []
+      },
+      "D1_baseline/d1_04.wav": {
+        "category": "D1_baseline",
+        "ground_truth": "database relasional seperti postgresql menyimpan data dalam bentuk table terstruktur dengan aa relasi ketat serta menjamin konsistensi transaksi sesuai prinsip acid pendekatan tersebut sangat cocok untuk sistem keuangan pemesanan tiket atau data akademik yang tidak boleh mengalami ketidaksinkronan antar table sebaliknya database nosql seperti mongodb menawarkan skema dokumen yang jauh lebih fleksibel sehingga memudahkan penyimpanan data bervariasi dalam skala besar sementara itu redis sering saya pilih sebagai penyimpanan sementara di memori untuk mempercepat akses data yang sering dibaca yang sering dibaca pemilihan teknologi penyimpanan selalu saya sesuaikan dengan pola query serta kebutuhan skalabilitas aplikasi",
+        "gt_fillers_nonlex": [
+          "aa"
+        ],
+        "gt_fillers_lex": [],
+        "full_pred": "data besrelasional seperti putursikyoel menimpendata dalam pentuk terpelterbstruktur dengan arelasi ketat tertamenjamin konsistensi transaksi sesuai prinsip acitpendekatan tersebut sangat cocok untuk sistem keuangan pemsangan tiket atau datakademik yang tidak boleh mmengalami ke tidak singkron an tartebel sebaliknya datau basnoi skyoel seperti monggodp menawarkan skemar dokumen yang jauh lebih fleksibel sehingga memudakan penimpenan data bervaryashi dalam sekalau besar sementara itu loreh dsering saya pilih sebagai penimpanan sementara di memori untuk mempercepatakses data yang sering dibaca yang sering dibaca pemilihan teknologi penimpanan selalu saya sesuaikan dengan pola kueri serta kebuturan ka labilitas aplikasi",
+        "full_pred_nonlex": [],
+        "full_pred_lex": [],
+        "stream_pred": "data beserelasional seperti putursikyoel menimpan data dalam pentuk tebel terstruktur dengan arelasi ketat serta menjamin konsistensi trans saksi esuai prinsip achit pendekatan tersebut sangat cocok untuk sistem keuangan sanan tiket atau data ke demik yang tidak boleh mengalami ke tidak singkuron antertebol bal sebaliknya datau basenoi kyoel seperti munggud be menawarkan ema dokumen yang jauh lebih fleksibel sehingga a memudakan penimpanan data bervaryashi dalam sekalau besar sementara itu orai di sering saya pilih sebagai i pengimpanan sementara di memori untuk percepat akses data yang ring dibaca yang sering dibaca pemilihan teknologi penimpanan selalu saya suaikan dengan pola kueri serta kebuturan ke labilitas ikasi",
+        "stream_pred_nonlex": [],
+        "stream_pred_lex": []
+      },
+      "D2_fast_anxious/d2_01.wav": {
+        "category": "D2_fast_anxious",
+        "ground_truth": "jadi hmm aa waktu semester empat kemarin saya pernah jadi ketua proyek aplikasi web kampus terus ehm hmm kayak kita sempat hmm beda pendapat cukup tajam soal pembagian fitur antara tim frontend sama backend gitu nah hmm terus terang awalnya suasana diskusi agak tegang soalnya hmm masing masing pihak ngerasa jadwalnya mepet banget akhirnya saya coba apa namanya kumpulin aa semua anggota buat duduk bareng dan bikin daftar prioritas fitur wajib dulu terus kita sepakat anu hmm potong fitur tambahan yang belum penting dari situ komunikasi tim balik lancar lagi dan proyek proyeknya bisa selesai sebelum presentasi",
+        "gt_fillers_nonlex": [
+          "hmm",
+          "aa",
+          "ehm",
+          "hmm",
+          "hmm",
+          "hmm",
+          "hmm",
+          "aa",
+          "hmm"
+        ],
+        "gt_fillers_lex": [
+          "jadi",
+          "terus",
+          "kayak",
+          "gitu",
+          "apa namanya",
+          "terus",
+          "anu"
+        ],
+        "full_pred": "jadi ewaktusmesta rempat kemarin saya pernah jadi ketua proli keplika sihwekampus terus omkaya kita sempat mnpeda pendapat cukup taja memsual pembagain vitur rantara timfron encama baik engi truna trus terang awalnya suasanya diskusi agak tegang soalnya masing masingpihak ngrasa jadualnya mebet bangat akhirnya saya coba apanamannya kumpulia semua nggota buat duduk barang dan bikin daftar preolitas vitoruaju dulu terus kita sepakat anu mpotong vitortambahan yang belum penting dari situ kemenikasitim balikelancara lagi dan proikiproyeknya bisa selesai sebelum peresentasi",
+        "full_pred_nonlex": [],
+        "full_pred_lex": [
+          "jadi",
+          "terus",
+          "terus",
+          "anu"
+        ],
+        "stream_pred": "jadi al wakturus lestarempat kemarin saya pernah jadi ketua pergai kebelinga buap kampus terus am kaya kita sempat mmpeda pendapat at cukup tajam mesual pembagain urantara timfronen cama baik engi turna mterus ang awalnya suasan didiskusi agak tegang soalnya masingmasingpihak yagrasa jadwalnya mebek nget akhirnya saya coba apa namanya kumpulina a semua nggota buat duduk barang dan bikin daftar preolitas vitorua ruajum dulu terus kita pakat amu mpotong vit pertambahan han yang belum penting dari situ moenikasitim bali lancar lagi dan proyekiproik proyeknya bisa selesai sebelum presentasi",
+        "stream_pred_nonlex": [],
+        "stream_pred_lex": [
+          "apa namanya",
+          "jadi",
+          "terus",
+          "terus"
+        ]
+      },
+      "D2_fast_anxious/d2_02.wav": {
+        "category": "D2_fast_anxious",
+        "ground_truth": "hmm pengalaman itu kejadian pas saya jadi bagian dari kepanitiaan seminar teknologi kampus terus hmm mendekati hari acara tiba tiba sistem registrasi aa peserta bermasalah gitu waktu itu hmm panitia lain pada bingung karena penanggung jawab utamanya lagi sakit hmm jadi saya langsung inisiatif ambil alih koordinasi biar masalahnya cepat selesai saya kayak bikin formulir cadangan pakai google sheets yang nyambung ke apa namanya aa skrip aa skrip kirim tiket otomatis gitu terus anu saya tes bareng aa bareng dua teman lain sampai malam hasilnya aa sistem darurat itu jadi solusi utama saat hari acara dan antrean peserta tetap berjalan rapi",
+        "gt_fillers_nonlex": [
+          "hmm",
+          "hmm",
+          "aa",
+          "hmm",
+          "hmm",
+          "aa",
+          "aa",
+          "aa",
+          "aa"
+        ],
+        "gt_fillers_lex": [
+          "terus",
+          "gitu",
+          "jadi",
+          "kayak",
+          "apa namanya",
+          "gitu",
+          "terus",
+          "anu"
+        ],
+        "full_pred": "mpengalaman itu kejadian pesai jadi bagian jari kepanitian seminar teknologi kampus trus mendekati hari acara tibatiba sistem merlistrasi pespesarta permasalah gitu waktu itu ngpanitia lain pada bingum karena pena unjawa putamannya lagi sakit menjadi saya langsungisiatif ambil ali koordinasibir masalanya cepaselesai sai kayabikin formulir ja dengan pagi gugalshit yang nyambung kekapa namanya a skrib askrip kirim tiket otomatis itu terus ano saya tes barang abarang dua teman lain sampai malam hasilnya asistem darurat itu jadi sulusiu tama saat hari acara dan antraian pesarttperjalanrapi",
+        "full_pred_nonlex": [],
+        "full_pred_lex": [
+          "gitu",
+          "terus",
+          "jadi"
+        ],
+        "stream_pred": "mpengalaman itu kejadian an pesai jadi bagian dari kepanitian seminar r teknologi kampus terus mu mendekati hari cara tibatiba sistem merhlistrasi pesaa a beserta permasalah gitu waktu itu eg panitia lain pada bingung karena penah nungjaab patamanni gi sakit menjadi saya langsung nisyatif ambil ali kordinasibir masalanya cebat selesai saya kaya bikin formulir lir cadangan pagi gugal shit yang nyambung ke apa namanya a skrit a skrip irim tiket otematis itu terusanmu ano saya tes barang a barang dua teman lain sampai malem asilnya sistem darurat itu jadi sulusiu tamasaat ria cara dan antrean besartertetep perjangan rapi",
+        "stream_pred_nonlex": [],
+        "stream_pred_lex": [
+          "apa namanya",
+          "terus",
+          "gitu",
+          "jadi"
+        ]
+      },
+      "D2_fast_anxious/d2_03.wav": {
+        "category": "D2_fast_anxious",
+        "ground_truth": "hmm kalau kerja di bawah tekanan ketat hmm saya biasanya nggak langsung panik meskipun deadline nya mepet banget gitu waktu ikut waktu ikut aa hackathon dua puluh empat jam kemarin terus hmm server demo kami sempat error terus menerus tiga jam sebelum penilaian jadi kayak suasana tim langsung tegang banget tegang banget nah hmm saya coba tenang dulu seperti kayak biasanya terus saya bagi masalahnya ke hal paling krusial sambil cek log error satu per satu akhirnya ketemu bug di bagian apa namanya aa koneksi jaringan aa ketemu salah gitu untungnya sebelum presentasi aplikasi berhasil jalan normal lagi gitu",
+        "gt_fillers_nonlex": [
+          "hmm",
+          "hmm",
+          "aa",
+          "hmm",
+          "hmm",
+          "aa",
+          "aa"
+        ],
+        "gt_fillers_lex": [
+          "gitu",
+          "terus",
+          "jadi",
+          "kayak",
+          "terus",
+          "apa namanya",
+          "gitu",
+          "gitu"
+        ],
+        "full_pred": "gkalau kerja di bawah tekanan ketat msaya baasan enggak lang sumpainik meski bun di laina menepebanget gitu waktu ikut waktu ikut ahekaton dua pulum pat jam kemarin terus meng servar demu kami sempat eror terus menorus tiga jamsebelum pernilayan jadi kaya suasan atim mangsung tenggangbang tenggang bangat nahng saya coba tenang dulu superti ka baasannya terus saya bagi masalahnya kehal paling krusial sambil ceklogi eror satu persatu akhirnya ketemubag di bagian apa namanya akoneksi jaringan aketnketemu salah ito untuknya sebelum persemtasi a belikasi berhasil jalan normal lagi itu",
+        "full_pred_nonlex": [],
+        "full_pred_lex": [
+          "apa namanya",
+          "gitu",
+          "terus",
+          "terus",
+          "jadi",
+          "terus"
+        ],
+        "stream_pred": "m kalau kerja di bawah tekanan ketat saya beasen nggak lagsumpanik meskibun didlainya empat banget gitu waktu ikut waktu u ikut a hekaton dua pulumpat jam kemarin erus mung sarvar dmu kami sempat eror terus menurus tiga jam sebelum penilayan jadi ikaya suasan atim langsung mbangtergang bangat nah saya coba ng dulu supertike biasannya terus saya pagi masalahnya kehal paling kurusial sambil cek logi eror satupersatu uu akhirnya ketumu bag dibagian apa namanya a koneksi i ceringan a ketan kate mu salah ito untuknya sebelum peresentasi aplikasi berhasil il jalan normal lagi gitu",
+        "stream_pred_nonlex": [
+          "uu"
+        ],
+        "stream_pred_lex": [
+          "apa namanya",
+          "gitu",
+          "terus",
+          "jadi",
+          "terus",
+          "gitu"
+        ]
+      },
+      "D2_fast_anxious/d2_04.wav": {
+        "category": "D2_fast_anxious",
+        "ground_truth": "jadi hmm sejak mulai belajar jadi developer backend saya sering banget nemui perbedaan antara aa konkurensi dan paralel dan ya gitulah pokoknya banyak itu kayak sistem inti prosesor yang gantian ngerjain beberapa tugas cepat barengan terus hmm cocok buat hmm pekerjaan yang nunggu jaringan atau database beberapa proses secara bersamaan di banyak core cpu biasanya buat komputasi berat kayak apa namanya pengolahan audio atau inferensi model buat saya pengen jadi engineer handal paham beda dua konsep ini penting banget supaya server nggak gampang macet gitu",
+        "gt_fillers_nonlex": [
+          "hmm",
+          "aa",
+          "hmm",
+          "hmm"
+        ],
+        "gt_fillers_lex": [
+          "jadi",
+          "kayak",
+          "terus",
+          "kayak",
+          "apa namanya",
+          "gitu"
+        ],
+        "full_pred": "jadi sejak mulai belajar ja diri floberbaikain saya seringbangan nemui berbeda antara akonkronsensi dan paralel danagitulah bukannya banyak itu kak sistem intiprosesor yan gantian ngerjaan beberbatu gas cepat barengan terus ng cocok buat epekerjaan imnunggu ja dengan atau data bis beberawa proses keser persamaan di banyak kor sibio biasanya buat komputarsi berat kaya apa namanya penglahan audio atau infransi model buat saya penginjadi intiner andal pambeda dua konsep ini penting banget cubaya servare nggak gampang maced ditu",
+        "full_pred_nonlex": [],
+        "full_pred_lex": [
+          "apa namanya",
+          "jadi",
+          "terus"
+        ],
+        "stream_pred": "jadi me seja mulai belajar a diri floborbaikaen saya sering buaanget nemui berbedan antara a konkurn sensi dan paralel dania gitulah hwukannya banyak itu kahak sistem inti prosesor yang gantian ngerjaan beberapa tugas cepat barangan terus mu cocok buat e pekerjaani menunggu jaringan atau data ter bais beberapa awa proses esara persamaan di banyak kor subiu biasanya buat komputersi berat kaya apa namanya penglahan audio atau infransi model buat saya pengin di inciner anda lpambeda dua konser ini benting banget cubaya server nggak gampang macug itu",
+        "stream_pred_nonlex": [],
+        "stream_pred_lex": [
+          "apa namanya",
+          "jadi",
+          "terus"
+        ]
+      },
+      "D3_noisy/d3_01.wav": {
+        "category": "D3_noisy",
+        "ground_truth": "hmm untuk merancang pipeline pemrosesan audio real time dengan target latency di bawah satu detik kami memecah arsitektur backend menjadi dua jalur paralel pertama browser mengirim streaming chunk audio berukuran dua ratus lima puluh milidetik lewat koneksi websocket menuju server fastapi jalur cepat menangani voice activity detection dan analisis pitch secara langsung terus jalur berat menjalankan model speech recognition memakai sliding window buffer secara async dengan pemisahan worker dan mekanisme backpressure seperti ini sistem tetap responsif tanpa membuat antrean memori menumpuk saat pengguna berbicara panjang gitu",
+        "gt_fillers_nonlex": [
+          "hmm"
+        ],
+        "gt_fillers_lex": [
+          "terus",
+          "gitu"
+        ],
+        "full_pred": "aman untuk merancang kepelan deuasusla diluaraitain dengan tanket ditii di bawaatitikamimsaiedkimi tudi duaga tluar pararan ketam berutun menilimkrimimkipagi ukran duakusmakiua lugini ditik lawapausiua ekidisadektea tulu cepat mennhaa menangani asat ditigi tuuksandanani sedi scaa msuerus daluperaieankanedun signi sini mataisi dini lim dubupan secara isi engantebisan utkan dan dikai smu tisuutiigini istan uadasasitnuan aanpran a crin an esaa stigimatiikecarapanja",
+        "full_pred_nonlex": [],
+        "full_pred_lex": [],
+        "stream_pred": "no untuk merancang kekelain kembal sesuma dia rel then dengan targat i vinsi di bawas alupentik kami imecasi kirkidikin menjudi dua gal luarparara tertama berusun mengirim krimin ngin sunggai bill berakuran du ratus lima puluh u minggi deptik lewat pannasi luar sokta inu bisa dilesedai jaluh cepat menai i menangani pos ardi itty dituksin denan lisdi secara angsun terus jalan berat mempepgankan mobiliskuci di sikini semi makai siding dini lingu bahpur secara mistik jengan pemisan dolter dan mikan ismal ptusus tu seperti iini sestan tetap sulsi tanpar buat antrean memmor nuntuk saat dijana bergicara panjang",
+        "stream_pred_nonlex": [],
+        "stream_pred_lex": [
+          "terus"
+        ]
+      },
+      "D3_noisy/d3_02.wav": {
+        "category": "D3_noisy",
+        "ground_truth": "dalam pengembangan aplikasi modern rest api paling sering dipakai untuk operasi standar request response yang memanfaatkan http caching dan struktur endpoint sederhana namun kalau frontend membutuhkan data kompleks dari banyak relasi dalam satu kali panggilan hmm saya lebih memilih graphql supaya tidak terjadi overfetching payload sementara itu untuk fitur live chat notifikasi instan atau streaming audio dua arah websocket jelas jauh lebih unggul karena koneksinya full duplex dengan overhead latency rendah jadi pemilihan protokol komunikasi selalu bergantung pada pola lalu lintas data serta kebutuhan real time di sisi client",
+        "gt_fillers_nonlex": [
+          "hmm"
+        ],
+        "gt_fillers_lex": [
+          "jadi"
+        ],
+        "full_pred": "dalam pengembalaan diseaunelalateeatali aliidaeaaatiata ieesekantaiataiigi ai tameli pelanpmealalamialapalan e etanaeentatali talaalatdalaiatetaipan kila isaligi ili erat ltasepai tida tanagi epinpelasetarau ditsetuaacet ttptemtaa teditagiuaaran tetmtelan klegiingukarena tlisimi etiti daaita tetaateduglanppotmiatitl tiani ada pelalamdiaseaa saeediaian gisukain",
+        "full_pred_nonlex": [],
+        "full_pred_lex": [],
+        "stream_pred": "dalam pengembagan labikisi gi delam resti si ai paling saling di bagiman ro di antal dite sepesepon penntenti bisti gigi jadih dan tu enpoansi dengananami kelukalani memcutupkenda nda pa sampas dari tanas dalas dibalam satuka sa dipanggilan imin saya lebih migiligurat tkilan sangai tidak jandi aatukinteri sementara itu intu tilur marcet di tipa tmiskamatem totriii didua arah ntusuk sempilan jaa legi inggu karena pelisumu semih tlec mengopar dit ensiranta anki didingan potooinitasi selalu bergankun pedapemalam lintas data satati larinsan bisi ukain",
+        "stream_pred_nonlex": [],
+        "stream_pred_lex": []
+      },
+      "D3_noisy/d3_03.wav": {
+        "category": "D3_noisy",
+        "ground_truth": "jika sebuah endpoint api mendadak menerima lonjakan trafik sepuluh kali lipat dan latency naik tajam langkah pertama saya adalah mengecek dashboard monitoring log error serta metrik cpu dan memory untuk mitigasi cepat hmm saya mengaktifkan rate limiting menambah layer caching di redis melakukan horizontal scaling pada container backend lewat load balancer setelah layanan kembali stabil saya melakukan profiling database untuk mencari slow query atau missing index yang menjadi bottleneck utama dengan begitu perbaikan tidak hanya bersifat sementara melainkan juga meningkatkan daya tahan microservices menghadapi trafik tinggi ke depannya",
+        "gt_fillers_nonlex": [
+          "hmm"
+        ],
+        "gt_fillers_lex": [],
+        "full_pred": "bita sebuah epunain i ari kedali mala dsanapisiiiri sai dan aleiaat ma kemasaya lamintaometoinbakara seamitig dan demur situ eidaialian man adiilmianpalaaiinilaiiiitamiiantan sedadimpada staan dtan mawakilatenabian kekenal ayang smbaa disaminsan maikan diiaisiesaililstan bisinntesndinngi dolan pertama sam begitu menpaitan tida diisiaintalaaangdikin itatandaataman seslsai sdnladeisaingi i",
+        "full_pred_nonlex": [],
+        "full_pred_lex": [],
+        "stream_pred": "gita sebuah mpuin kepi ain mm pada a menarimalam bikan prakusutuuli kali dikan televin sini saja mankut tentan saya dalam mengijim paspor dontori utup erus us sama teci dii dan dimun utuk ketigasi tu pepatum saya menastirkan kan reti ii tini lampa layarkuntinggiraibis adi semamukan bermusintan seka ling pada dirantetkan dawasi elatu dedabesa sar sekelana anak kembali stabin saya ngemalukan totin pitopi smincari semapu mary tam misi i dak iijagi seling bertama man begitu berbaikkan didagi besepenta rentanti giga melitankan tem beaya tahan dikosertis menganda di panti ti di eppna",
+        "stream_pred_nonlex": [
+          "mm"
+        ],
+        "stream_pred_lex": []
+      },
+      "D3_noisy/d3_04.wav": {
+        "category": "D3_noisy",
+        "ground_truth": "containerization dengan docker sangat membantu menjaga konsistensi environment antara laptop developer server staging hingga lingkungan produksi sehingga masalah klasik perbedaan versi library bisa dihindari hmm semua dependensi aplikasi runtime dan konfigurasi dikemas dalam satu aa image ringan yang mudah dijalankan di mana saja saat digabungkan dengan pipeline ci cd di github actions setiap pull request otomatis melewati tahap linting unit test dan build image sebelum proses deployment hmm jika ternyata rilis terbaru memicu bug kritis di produksi tim dapat langsung melakukan rollback ke versi container sebelumnya dalam hitungan detik saja",
+        "gt_fillers_nonlex": [
+          "hmm",
+          "aa",
+          "hmm"
+        ],
+        "gt_fillers_lex": [],
+        "full_pred": "mantanlisa isin dengan dokter saanendan iitatiiiasiaipaaiaamn aalatidotansalpasieiida ditian apodsi tiga mael taidtdaasida diditidiitdidari imi diia iaaantan eaitidaldsisaddalasatu a inisiian dadda diahasaidaasadasaiadisadaianiiidididi itisa sia tummsiemisidama iadeniieidasidan ttiiipaasaa sdli iimikita tataridienaru idatididaditin da pdadaitaaiaesisaaiddiaklani tantkiaja",
+        "full_pred_nonlex": [],
+        "full_pred_lex": [],
+        "stream_pred": "pantai nlisa isim dengan dokter sangat membanti ti menjagakan sisinsi ampaasmmpaimanenta man intarenet tuku ke lepor saya nah setigi inggali teman produksi si sejak masa latasi de gedan tersidap dini disidiidii dari min cuman itunsia bisa celan kami lankagi gris di kemas dalam sabtu a ini sering han yang bida lakan di mamasa biha saat tiga bisan bangit nancy sisidi gigi kitupcan sia urtmasupemagis menwaki sangat minpintenistas as dan ligibeli sebelum tuasaan sejuk klagin mangii jika terngata gis terbarun idi cubak diti iloduk sidtim data masema kentompet sutusituayan sumpin dian dalam ditungan seyi",
+        "stream_pred_nonlex": [],
+        "stream_pred_lex": []
+      }
+    }
+  },
+  "faster-whisper": {
+    "hardware": "cuda/int8_float16 (beam=1)",
+    "load_time_s": 2.08,
+    "clips": {
+      "D1_baseline/d1_01.wav": {
+        "category": "D1_baseline",
+        "ground_truth": "halo perkenalkan nama saya hasan mahasiswa semester lima jurusan ilmu komputer yang memiliki minat kuat pada pengembangan perangkat lunak dan pemrosesan suara selama kuliah saya aktif mengerjakan berbagai proyek berbasis python serta javascript mulai dari aplikasi web hingga sistem analisis data sederhana salah satu pengalaman yang paling berkesan adalah saat membangun aplikasi manajemen tugas bersama empat rekan tim untuk lomba tingkat kampus ke depan saya ingin memperdalam kemampuan rekayasa sistem real time agar dapat berkontribusi secara nyata pada produk teknologi yang bermanfaat luas bagi masyarakat",
+        "gt_fillers_nonlex": [],
+        "gt_fillers_lex": [],
+        "full_pred": "Halo, berkenalkan nama saya Hasan, Mahasi Suas Mester 5, jeroesan ilmu computer yang memiliki minat kuat pada pengembangan perangkat lunak dan pemprosesan suara. Selama kuliah saya aktif mengarjakan berbagai proyek berbasis python serta javascript mulai dari aplikasi web hingga sistem analisi data sederhana. Salah satu pengalaman yang paling berkesan adalah saat membawang aplikasi management tugas bersama empat rekan tim untuk lomba tingkat kampus. Kedepan saya ingin memperdalam kemampuan rekaiasa sistem real time agar dapat berkontribusi secara nyata pada produk teknologi yang bermanfaat luas bagi masyarakat.",
+        "full_pred_nonlex": [],
+        "full_pred_lex": [],
+        "stream_pred": "Alo, berkenalkan nama saya, Hasan Mahasi Minkiminat kuat pada pengembangan perangkat Dan pemeriksaan suara selama kuliah saya aktif mengharjakan berbagai proyek Terus, saya akan mengambil basis python serta javascript mulai Dari aplikasi web hingga sistem anelis data Dada sederhana salah satu pengalaman yang Yang paling berkesan adalah saat membawang Terus aplikasi management tugas bersama 4 terkantin. Untuk lomba tingkat kampus. Kedepan saya ingin memperdalam kemampuan. One, reka ya saya sistem real time Agar dapat berkontribusi secara nyata, Pada produk teknologi Jadi yang bermanfaat luas bagi masyarakat.",
+        "stream_pred_nonlex": [],
+        "stream_pred_lex": [
+          "terus",
+          "terus",
+          "jadi"
+        ]
+      },
+      "D1_baseline/d1_02.wav": {
+        "category": "D1_baseline",
+        "ground_truth": "pada semester lalu saya membangun layanan backend untuk sistem pemantauan jadwal kuliah otomatis menggunakan fastapi dan postgresql tantangan terbesar saat pengembangan adalah menjaga konsistensi data aa ketika ratusan pengguna mengakses jadwal secara bersamaan pada masa pengisian rencana studi untuk mengatasinya saya menerapkan mekanisme aa antrean permintaan serta caching menggunakan redis agar beban database tetap stabil selain itu saya menulis pengujian otomatis pada setiap endpoint utama sebelum code digabungkan ke cabang utama hasilnya waktu respon aplikasi turun drastis dan sistem mampu berjalan lancar tanpa gangguan selama masa pendaftaran berlangsung",
+        "gt_fillers_nonlex": [
+          "aa",
+          "aa"
+        ],
+        "gt_fillers_lex": [],
+        "full_pred": "Pada semester lalu saya membangun Linenback End untuk sistem pemontuan jadwal kuliah otomatis menggunakan FSTPI dan posteri SQL. Tantangan terbesar saat pengembangan adalah menjaga konsistensi data ketika ratusan pengguna mengakses jadwal secara persamaan pada masa pengisian rencana studi. Untuk mengatasinya, saya menerapkan mekanisme, anterian permintaan serta kacin menggunakan redis agar beban database tetap stabil. Selain itu saya menulis pengujian otomatis pada setiap endpoint utama sebelum kode digabungkan ke cabang utama. Hasilnya waktu respon, aplikasi, torun drastis dan sistem mampu berjalan lancar tanpa gangguan selama masa pendaftaran berlangsung.",
+        "full_pred_nonlex": [],
+        "full_pred_lex": [],
+        "stream_pred": "Pada semester lalu saya membawa lineback Kayaknya, untuk sistem pemantuan jadwal kuliah, otomatis Menggunakan FaceTB dan posturis QL, tantangan Yang terbesar saat pengembangannya adalah menjaga konsisten. Sistensi data ketika 300an pengguna mengakses jadual secara persamaan Dan pada masa pengisian rencana Untuk mengatasinya, saya menerapkan Ini adalah sebuah mekanisme. Antara permintaan serta... Kacin menggunakan redis Agar beban, database tetap stabil. Selain itu, saya menulis pengujian otomatis pada setiap endpoint. Pinpoint utama sebelum kod digabungkan ke Jawaban utama hasilnya vaktor respon Di aplikasi torun drastis dan sistem mampu berjalan lancar tanpa Yang gue selama masa pendaftaran berlangsung.",
+        "stream_pred_nonlex": [],
+        "stream_pred_lex": [
+          "kayak"
+        ]
+      },
+      "D1_baseline/d1_03.wav": {
+        "category": "D1_baseline",
+        "ground_truth": "ketika menghadapi beberapa tenggat waktu dalam pekan yang sama langkah pertama saya adalah mencatat seluruh daftar pekerjaan beserta tingkat urgensi dan dampaknya saya biasa membagi tugas besar ke dalam beberapa bagian kecil yang dapat diselesaikan harian menggunakan papan kerja digital pekerjaan dengan risiko keterlambatan tertinggi selalu saya kerjakan lebih awal saat konsi konsentrasi masih penuh di pagi hari jika ada perubahan kebutuhan dari dosen atau rekan satu kelompok saya segera mengomunikasikannya secara terbuka agar pembagian peran tetap realistis dengan pola kerja terstruktur tersebut seluruh target biasanya selesai tepat waktu tanpa mengorbankan kualitas",
+        "gt_fillers_nonlex": [],
+        "gt_fillers_lex": [],
+        "full_pred": "Ketika menghadapi beberapa tenggat waktu dalam pekan yang sama, langkah pertama saya adalah mencatat seluruh daftar bekerjaan besar tatingkat urgenci dan dampaknya. Saya biasa membagi tugas besar ke dalam beberapa bagian kecil yang dapat diselesaikan harian menggunakan papan kerja digital. Bekerjaan dengan risiko keterlambatan tertinggi, selalu saya kerjakan lebih awal saat konsentrasi, masih penuh di pagi hari. Jadi jika ada perubahan kebutuhan dari dosen atau rekan satu kelompok, saya segera mengumunikasikannya secara terbuka agar pembagian peran tetap realistis. Dengan pola kerja terstruktur tersebut, seluruh target biasanya selesai tepat waktu tanpa mengorbankan kualitas.",
+        "full_pred_nonlex": [],
+        "full_pred_lex": [
+          "jadi"
+        ],
+        "stream_pred": "Ketika menghadapi beberapa Tunggat waktu itu dalam pekan yang sama, langkah pertama Yang saya adalah mencatat seluruh daftar bekerjaan Bersarata tingkat urgenci dan dampaknya. Saya biasa memberi tugas besar ke Kedalam beberapa bagian kecil yang dapat diselesaikan Saya tidak akan mengalami kejadian, saya akan mengalami kejadian, saya akan mengalami kejadian, saya akan mengalami kejadian, saya akan mengalami kejadian, saya akan mengalami kejadian, saya akan mengalami kejadian, saya akan mengalami kejadian, saya akan mengalami kejadian, saya akan mengalami kejadian, saya akan mengalami kejadian, saya akan mengalami kejadian, saya akan mengalami kejadian, saya akan mengalami kejadian, saya akan mengalami kejadian, saya akan mengalami kejadian, saya akan mengalami kejadian, saya akan mengalami kejadian, saya akan mengalami kejadian, saya akan mengalami kejadian, saya akan mengalami kejadian, saya akan mengalami kejadian, saya akan mengalami kejadian, Jadi saya harus jadi digital. Pekerjaan dengan resiko Kuketerlambatan tertinggi selalu Saya kerjakan lebih awal saat Koncentrasi masih Di penuh dipagi hari jika ada perubahan. kebutuhan dari dosen atau Kan satu kelompok, saya segera Nikasikannya secara terbuka agar Gara pembahagian peran tetap Realistis. Dengan pola kerja terstruktur. Doktor tersebut, seluruh target biasanya Kesannya selesai tepat waktu tanpa mengorbankan Saya tahu apa yang berlaku, tapi saya tahu apa yang berlaku. Saya tahu apa yang berlaku, tapi saya tahu apa yang berlaku. Saya tahu apa yang berlaku, tapi saya tahu apa yang berlaku. Saya tahu apa yang berlaku, tapi saya tahu apa yang berlaku.",
+        "stream_pred_nonlex": [],
+        "stream_pred_lex": [
+          "jadi",
+          "jadi"
+        ]
+      },
+      "D1_baseline/d1_04.wav": {
+        "category": "D1_baseline",
+        "ground_truth": "database relasional seperti postgresql menyimpan data dalam bentuk table terstruktur dengan aa relasi ketat serta menjamin konsistensi transaksi sesuai prinsip acid pendekatan tersebut sangat cocok untuk sistem keuangan pemesanan tiket atau data akademik yang tidak boleh mengalami ketidaksinkronan antar table sebaliknya database nosql seperti mongodb menawarkan skema dokumen yang jauh lebih fleksibel sehingga memudahkan penyimpanan data bervariasi dalam skala besar sementara itu redis sering saya pilih sebagai penyimpanan sementara di memori untuk mempercepat akses data yang sering dibaca yang sering dibaca pemilihan teknologi penyimpanan selalu saya sesuaikan dengan pola query serta kebutuhan skalabilitas aplikasi",
+        "gt_fillers_nonlex": [
+          "aa"
+        ],
+        "gt_fillers_lex": [],
+        "full_pred": "Database Relasional seperti putar SQL menimpan data dalam bentuk table terstruktur dengan relasi ketat serta menjamin konsistensi transaksi. Sesuai prinsip acid pendekatan tersebut sangat cocok untuk sistem keuangan, pemsanaan ticket atau data akademik yang tidak boleh mengalami ke tidak synchron entre tables. sebaliknya database noiseql seperti MongoDB menawarkan schema dokumen yang jauh lebih fleksibel sehingga mengudahkan penyimpanan data bervariasi dalam skala besar. Sementara itu, ready sering saya pilih sebagai penyimpanan sementara di memory untuk mempercepat akses data yang sering dibaca. Pemilihan teknologi penyimpanan selalu saya sesuaikan dengan pola query serta kebutuhan kelawabilitas aplikasi.",
+        "full_pred_nonlex": [],
+        "full_pred_lex": [],
+        "stream_pred": "Database Relasional seperti puterasi SQL menimpan data Dalam bentuk table terstruktur dengan, Relasi ketat serta menjamin Konsistensi transaksi sesuai Terus saya prinsip acid pendekatan tersebut sangat Cocok untuk sistem keuangan Tidak boleh mengalahkan. Mengalami ke tidak synchron, untar table. Baliknya, database NoSQL seperti... MongoDB menawarkan schema Saya mau dokumen yang jauh lebih fleksibel, sehingga Jadi, memudahkan penyimpanan data bervariasi Dalam skala besar, sementara itu Redis Jadi sering saya pilih sebagai Saya penyimpanan sementara di memory untuk Percepet Akses Data yang sering Yang sering dibaca, yang sering dibaca Pemilihan teknologi penimpanan selalu saya Terus waikan dengan pola query serta Kebutuhan Ska, \"Lahabilitas Terima kasih.",
+        "stream_pred_nonlex": [],
+        "stream_pred_lex": [
+          "terus",
+          "jadi",
+          "jadi",
+          "terus"
+        ]
+      },
+      "D2_fast_anxious/d2_01.wav": {
+        "category": "D2_fast_anxious",
+        "ground_truth": "jadi hmm aa waktu semester empat kemarin saya pernah jadi ketua proyek aplikasi web kampus terus ehm hmm kayak kita sempat hmm beda pendapat cukup tajam soal pembagian fitur antara tim frontend sama backend gitu nah hmm terus terang awalnya suasana diskusi agak tegang soalnya hmm masing masing pihak ngerasa jadwalnya mepet banget akhirnya saya coba apa namanya kumpulin aa semua anggota buat duduk bareng dan bikin daftar prioritas fitur wajib dulu terus kita sepakat anu hmm potong fitur tambahan yang belum penting dari situ komunikasi tim balik lancar lagi dan proyek proyeknya bisa selesai sebelum presentasi",
+        "gt_fillers_nonlex": [
+          "hmm",
+          "aa",
+          "ehm",
+          "hmm",
+          "hmm",
+          "hmm",
+          "hmm",
+          "aa",
+          "hmm"
+        ],
+        "gt_fillers_lex": [
+          "jadi",
+          "terus",
+          "kayak",
+          "gitu",
+          "apa namanya",
+          "terus",
+          "anu"
+        ],
+        "full_pred": "Jadi, hmm, waktu semester 4 kemarin saya pernah jadi ketua proyek aplikasi web kampus, terus, hmm, kayak kita sempat peda pendapat cukup tajam soal pembagian fitur antara tim front end sama back end, gitu. Nah, hmm, terus terang awalnya suasana diskusi agak tegang, soalnya, hmm, masing -masing pihak ngerasa jadualnya mepet banget. akhirnya saya coba kumpulin semua anggota buat duduk, bareng dan bikin daftar prioritas fitur wajib dulu, terus kita sepakatanu potong fitur tambahan yang belum penting. Dari situ komunikasi tim balik lancar lagi dan proyeknya bisa selesai sebelum presentasi.",
+        "full_pred_nonlex": [
+          "hmm",
+          "hmm",
+          "hmm",
+          "hmm"
+        ],
+        "full_pred_lex": [
+          "jadi",
+          "terus",
+          "kayak",
+          "gitu",
+          "terus"
+        ],
+        "stream_pred": "Jadi, hmm, waktu semester Masa R4 kemarin saya pernah jadi ketua proyek aplikasi Hmm, kayak Kita sempat peda pendapat Wad cukup tajam soal pembagian fitur Antara tim front end sama back end, gitu. Nah. Terus terang. Sekarang awalnya suasana diskusi agak Tak tegang soalnya masing -masing pihak ngerasa jadualnya mepet banget. Sangat akhirnya saya coba Apa namanya, kumpulin, eee, Semua saya buat duduk, Barang dan bikin daftar prioritas Vitor Wajib dulu, terus kita sepakatan. Paket anu, hmm, potong fitur tambahan Dan yang belum penting dari situ Komunikasi tim balik lancar lagi dan proik, Proyeknya bisa selesai sebelum presentasi.",
+        "stream_pred_nonlex": [
+          "hmm",
+          "hmm",
+          "ee",
+          "hmm"
+        ],
+        "stream_pred_lex": [
+          "apa namanya",
+          "jadi",
+          "kayak",
+          "gitu",
+          "terus",
+          "anu"
+        ]
+      },
+      "D2_fast_anxious/d2_02.wav": {
+        "category": "D2_fast_anxious",
+        "ground_truth": "hmm pengalaman itu kejadian pas saya jadi bagian dari kepanitiaan seminar teknologi kampus terus hmm mendekati hari acara tiba tiba sistem registrasi aa peserta bermasalah gitu waktu itu hmm panitia lain pada bingung karena penanggung jawab utamanya lagi sakit hmm jadi saya langsung inisiatif ambil alih koordinasi biar masalahnya cepat selesai saya kayak bikin formulir cadangan pakai google sheets yang nyambung ke apa namanya aa skrip aa skrip kirim tiket otomatis gitu terus anu saya tes bareng aa bareng dua teman lain sampai malam hasilnya aa sistem darurat itu jadi solusi utama saat hari acara dan antrean peserta tetap berjalan rapi",
+        "gt_fillers_nonlex": [
+          "hmm",
+          "hmm",
+          "aa",
+          "hmm",
+          "hmm",
+          "aa",
+          "aa",
+          "aa",
+          "aa"
+        ],
+        "gt_fillers_lex": [
+          "terus",
+          "gitu",
+          "jadi",
+          "kayak",
+          "apa namanya",
+          "gitu",
+          "terus",
+          "anu"
+        ],
+        "full_pred": "Hmm, pengalaman itu kejadian pas saya jadi bagian dari kepanitian seminar teknologi kampus, terus, hmm, mendekati hari acara, tiba -tiba sistem registrasi peserta permasalah gitu. Waktu itu, hmm, panitia, lain pada bingung karena penanggung jawab pertamanya lagi sakit. Hmm, jadi saya langsung inisiatif ambil alih koordinasi biar masalahnya cepat selesai. saya kayak bikin formulir, cedangan pake Google Sheet yang nyambung ke apa namanya script, script kirim, ticket otomatis gitu. Terus aku tes bareng dua teman lain sampe malam. Hasilnya sistem Darurat itu jadi solusi utama saat hari acara dan anterian peserta tetep perjalanan rapi.",
+        "full_pred_nonlex": [
+          "hmm",
+          "hmm",
+          "hmm",
+          "hmm"
+        ],
+        "full_pred_lex": [
+          "apa namanya",
+          "terus",
+          "gitu",
+          "jadi",
+          "kayak",
+          "gitu",
+          "terus"
+        ],
+        "stream_pred": "Hmm, pengalaman itu kejadian Dan pas saya jadi bagian dari kepanitian seminar, Ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, ya, Hmmmm. Mendekati hari Ajarah tiba -tiba sistem registrasi besar, Beserta permasalah gitu waktu itu. Hmm, panitia, la... Lain, pada bingung karena pernah menjawab pertamanya lagi Lagipun lagi sakit, hmm, jadi saya langsung inisiatif Ambil alih koordinasi biar masalahnya cepat Terus saya, saya kayak bikin formulir Saya beli rancangan pakai Google Sheet yang nyambung ke Apa namanya, eee, script. Irim diket otomatis gitu. Terus Anu, saya tes bareng. Eee, bareng dua teman lain sampai Malam asilnya, aa, Sistem darurat itu jadi solusi utama saat hari Dari acara dan antara yang peserta tetap Perjalanan rapi.",
+        "stream_pred_nonlex": [
+          "hmm",
+          "hmm",
+          "hmm",
+          "hmm",
+          "ee",
+          "ee",
+          "aa"
+        ],
+        "stream_pred_lex": [
+          "apa namanya",
+          "gitu",
+          "jadi",
+          "terus",
+          "kayak",
+          "gitu",
+          "terus",
+          "anu"
+        ]
+      },
+      "D2_fast_anxious/d2_03.wav": {
+        "category": "D2_fast_anxious",
+        "ground_truth": "hmm kalau kerja di bawah tekanan ketat hmm saya biasanya nggak langsung panik meskipun deadline nya mepet banget gitu waktu ikut waktu ikut aa hackathon dua puluh empat jam kemarin terus hmm server demo kami sempat error terus menerus tiga jam sebelum penilaian jadi kayak suasana tim langsung tegang banget tegang banget nah hmm saya coba tenang dulu seperti kayak biasanya terus saya bagi masalahnya ke hal paling krusial sambil cek log error satu per satu akhirnya ketemu bug di bagian apa namanya aa koneksi jaringan aa ketemu salah gitu untungnya sebelum presentasi aplikasi berhasil jalan normal lagi gitu",
+        "gt_fillers_nonlex": [
+          "hmm",
+          "hmm",
+          "aa",
+          "hmm",
+          "hmm",
+          "aa",
+          "aa"
+        ],
+        "gt_fillers_lex": [
+          "gitu",
+          "terus",
+          "jadi",
+          "kayak",
+          "terus",
+          "apa namanya",
+          "gitu",
+          "gitu"
+        ],
+        "full_pred": "Hmm, kalau kerja di bawah tekanan ketat, saya biasanya nggak langsung panik meskipun didelainya mapet banget gitu. Waktu ikut, waktu ikut, eee, hekatuan 24 jam kemarin, terus, hmm, server demo kami sempat error, terus menurut 3 jam sebelum penilaian jadi kayak Saya suasa na tim langsung tegang banget. Nah, saya coba tenang dulu seperti kayak biasa ini. Terus saya bagi masalahnya ke hal paling krusial sambil cek logi error satu persatu. Akhirnya ketemu bug di bagian apa namanya, koneksi jaringan ketemu salah. Untuknya sebelum presentasi aplikasi berhasil jalan normal lagi.",
+        "full_pred_nonlex": [
+          "hmm",
+          "ee",
+          "hmm"
+        ],
+        "full_pred_lex": [
+          "apa namanya",
+          "gitu",
+          "terus",
+          "terus",
+          "jadi",
+          "kayak",
+          "kayak",
+          "terus"
+        ],
+        "stream_pred": "Hmm, kalau kerja di bawah tekanan ketat, Hmm, saya biasanya nggak langsung panik meskipun didlinenya Pertanyaan saya, Pertanyaan saya, Pertanyaan saya, Pertanyaan saya, Pertanyaan saya, Pertanyaan saya, Pertanyaan saya, Pertanyaan saya, Pertanyaan saya, Pertanyaan saya, Pertanyaan saya, Pertanyaan saya, Pertanyaan saya, Pertanyaan saya, Pertanyaan saya, Pertanyaan saya, Pertanyaan saya, Pertanyaan saya, Pertanyaan saya, Pertanyaan saya, Pertanyaan saya, Pertanyaan saya, Pertanyaan saya, Pertanyaan saya, Pertanyaan saya, Pertanyaan saya, Pertanyaan saya, Pertanyaan saya, Pertanyaan saya, Pertanyaan saya, Pertanyaan saya, Pertanyaan saya, Pertanyaan saya, Itu ikut katon. Hekaton 24 jam kemarin, Terus, hmmm, Server demo kami sempat error terus Menerus 3 jam sebelum penilaian jadi Jadi kayak, suasana tim langsung tenggak Terus sangat, tegang banget. Nah, hmmmm. Hmm, saya coba tenang. Yang dulu seperti kayak biasannya terus. Saya bagi masalahnya ke hal paling. Kruci al sambil Cek logi error satu per satu Akhirnya ketemu bug di bagian apa namanya. Dan saya akan menghubungi koneksi jari. Jadi jaringan, eee, ketemu salah, Untuknya sebelum presentasi aplikasi berhasil Jalan normal lagi, gitu.",
+        "stream_pred_nonlex": [
+          "hmm",
+          "hmm",
+          "hmm",
+          "hmm",
+          "hmm",
+          "ee"
+        ],
+        "stream_pred_lex": [
+          "apa namanya",
+          "terus",
+          "jadi",
+          "jadi",
+          "kayak",
+          "terus",
+          "kayak",
+          "terus",
+          "jadi",
+          "gitu"
+        ]
+      },
+      "D2_fast_anxious/d2_04.wav": {
+        "category": "D2_fast_anxious",
+        "ground_truth": "jadi hmm sejak mulai belajar jadi developer backend saya sering banget nemui perbedaan antara aa konkurensi dan paralel dan ya gitulah pokoknya banyak itu kayak sistem inti prosesor yang gantian ngerjain beberapa tugas cepat barengan terus hmm cocok buat hmm pekerjaan yang nunggu jaringan atau database beberapa proses secara bersamaan di banyak core cpu biasanya buat komputasi berat kayak apa namanya pengolahan audio atau inferensi model buat saya pengen jadi engineer handal paham beda dua konsep ini penting banget supaya server nggak gampang macet gitu",
+        "gt_fillers_nonlex": [
+          "hmm",
+          "aa",
+          "hmm",
+          "hmm"
+        ],
+        "gt_fillers_lex": [
+          "jadi",
+          "kayak",
+          "terus",
+          "kayak",
+          "apa namanya",
+          "gitu"
+        ],
+        "full_pred": "Jadi, sejak mulai belajar jadi developer backend, saya sering banget memui berbeda antara, eee, konkreensi dan parallel, dan ya gitu lah, pokoknya banyak. Itu kayak sistem inti -processor yang gantian, ngerjain beberapa tugas cepat, barengan, terus, eee, cocok buat eee, bekerjaan yang menunggu jaringan atau database, beberapa proses secara persamaan di banyak core CPU, biasanya buat komputasi berat kayak apa namanya, pengolahan audio atau infranci model. Buat saya pingin jadi engineer, handle, paham beda dua konsep ini penting banget supaya server gak gampang macet gitu.",
+        "full_pred_nonlex": [
+          "ee",
+          "ee",
+          "ee"
+        ],
+        "full_pred_lex": [
+          "apa namanya",
+          "jadi",
+          "gitu",
+          "kayak",
+          "terus",
+          "kayak",
+          "gitu"
+        ],
+        "stream_pred": "Jadi, hmm, sejak Mula belajar jadi developer backend saya Terus sering banget memuai berbeda antara, Eee, concurrency dan parallelism. Parallel dan ya gitu lah, Wah, bukannya banyak. Itu kayak sistem inti prosesor Yang gantian, ngerejain beberapa tugas cepat. Barangan terus, hmmmm. Hmm, cocok buat, Eee, bekerjaan yang menunggu jaringan atau database. Tapi, beberapa Bagaimana proses secara persamaan di banyak core CBO biasanya buat komputasi Berat kayak apa namanya. Pengulahan audio atau Influenci model, bot typing, jadi. engineer, andal, paham beda Ada dua konsep, ini penting banget supaya server Gak gampang macet gitu.",
+        "stream_pred_nonlex": [
+          "hmm",
+          "ee",
+          "hmm",
+          "hmm",
+          "ee"
+        ],
+        "stream_pred_lex": [
+          "apa namanya",
+          "jadi",
+          "terus",
+          "gitu",
+          "kayak",
+          "terus",
+          "kayak",
+          "gitu"
+        ]
+      },
+      "D3_noisy/d3_01.wav": {
+        "category": "D3_noisy",
+        "ground_truth": "hmm untuk merancang pipeline pemrosesan audio real time dengan target latency di bawah satu detik kami memecah arsitektur backend menjadi dua jalur paralel pertama browser mengirim streaming chunk audio berukuran dua ratus lima puluh milidetik lewat koneksi websocket menuju server fastapi jalur cepat menangani voice activity detection dan analisis pitch secara langsung terus jalur berat menjalankan model speech recognition memakai sliding window buffer secara async dengan pemisahan worker dan mekanisme backpressure seperti ini sistem tetap responsif tanpa membuat antrean memori menumpuk saat pengguna berbicara panjang gitu",
+        "gt_fillers_nonlex": [
+          "hmm"
+        ],
+        "gt_fillers_lex": [
+          "terus",
+          "gitu"
+        ],
+        "full_pred": "Eee, untuk merancang pipeline pemrosesan audio real -time dengan target latensi di bawah satu detik, kami memercari kekerdekan menjadi dua jalur paralal. Pertama, berusaha mengiring streaming cung audio berukuran 250 milih detik lewat konisi web socket menuju service KDI jarul cepat menangani voice activity, detection dan alis -alis sekarang langsung. Terus jalan berat menyerangkan model switch recognition memakai leading windblower secara seek dengan pemisian work card dan mekanisme web -show seperti ini. Sistem tetap responsif kan membuatan train memory memembuk saat mingguan berbicara panjang.",
+        "full_pred_nonlex": [
+          "ee"
+        ],
+        "full_pred_lex": [
+          "terus"
+        ],
+        "stream_pred": "Eee, untuk merancang, Terus, kubilain pemrosesan audio real -time dengan target latensi di bawah satu detik, kami Saya mau merancang sekejap kembali menjadi dua jelur Loh, parah ga ya? Pertama, berusaha mengiring streaming Minkung audio berukuran 250 Jadi, melewati detik, lewat fungsi web Terus saya bisa kutip -kutip -kutip -kutip -kutip -kutip -kutip -kutip Menangani voice activity. Pertanyaan, Pertanyaan, Pertanyaan, Pertanyaan, Pertanyaan, Pertanyaan, Pertanyaan, Pertanyaan, Pertanyaan, Pertanyaan, Pertanyaan, Pertanyaan, Pertanyaan, Pertanyaan, Pertanyaan, Pertanyaan, Pertanyaan, Pertanyaan, Pertanyaan, Pertanyaan, Pertanyaan, Pertanyaan, Pertanyaan, Pertanyaan, Terus jalan berat untuk angkankan model Masukin kelas, maka itu bingung. Untuk buffer secara syik dengan pemisian worker dan mechanism of resource Enggona berbicara panjang gitu.",
+        "stream_pred_nonlex": [
+          "ee"
+        ],
+        "stream_pred_lex": [
+          "terus",
+          "jadi",
+          "terus",
+          "terus",
+          "gitu"
+        ]
+      },
+      "D3_noisy/d3_02.wav": {
+        "category": "D3_noisy",
+        "ground_truth": "dalam pengembangan aplikasi modern rest api paling sering dipakai untuk operasi standar request response yang memanfaatkan http caching dan struktur endpoint sederhana namun kalau frontend membutuhkan data kompleks dari banyak relasi dalam satu kali panggilan hmm saya lebih memilih graphql supaya tidak terjadi overfetching payload sementara itu untuk fitur live chat notifikasi instan atau streaming audio dua arah websocket jelas jauh lebih unggul karena koneksinya full duplex dengan overhead latency rendah jadi pemilihan protokol komunikasi selalu bergantung pada pola lalu lintas data serta kebutuhan real time di sisi client",
+        "gt_fillers_nonlex": [
+          "hmm"
+        ],
+        "gt_fillers_lex": [
+          "jadi"
+        ],
+        "full_pred": "Dalam pengembangan abil asim mudaran REST API, paling sering dibakit untuk REST Standard, request response yang pakean HTTP, caching, dan struktur endpoints beranamnya. Kalau foreign mendutukkan data complex dari banyak relasi dalam 1 kali panggilan, insya lebih menghidup drop to L, supaya tidak terjadi overfitting prolesi mentara itu untuk fitur live chat, mencukupi instan, atau streaming audio doara, WebSocket adalah jauh lebih unggul karena peniksinya full -de -blitz inovar hibernasi rendah jadi pemilihan protocol komunikasi selalu bergantung pada pola lalui data serta kebukaan retail di sisi klien",
+        "full_pred_nonlex": [],
+        "full_pred_lex": [
+          "jadi"
+        ],
+        "stream_pred": "Dalam pengembangannya berhasil Mujderan REST API paling sering dibakir untuk REST SPTB, jatuh, dan Kali panggilan, yang saya lebih memilih GraphQL semuanya tidak terjadi. Jadi, operating prolesi mingga itu, Interfktor LiveChat, maju kekasih install. Atau streaming audio doara WebSocket Mereka punya proper folk komunikasi selalu bergantung Pada pulalan lintas data serta kejualan Terus ceritain di sisi klien.",
+        "stream_pred_nonlex": [],
+        "stream_pred_lex": [
+          "jadi",
+          "terus"
+        ]
+      },
+      "D3_noisy/d3_03.wav": {
+        "category": "D3_noisy",
+        "ground_truth": "jika sebuah endpoint api mendadak menerima lonjakan trafik sepuluh kali lipat dan latency naik tajam langkah pertama saya adalah mengecek dashboard monitoring log error serta metrik cpu dan memory untuk mitigasi cepat hmm saya mengaktifkan rate limiting menambah layer caching di redis melakukan horizontal scaling pada container backend lewat load balancer setelah layanan kembali stabil saya melakukan profiling database untuk mencari slow query atau missing index yang menjadi bottleneck utama dengan begitu perbaikan tidak hanya bersifat sementara melainkan juga meningkatkan daya tahan microservices menghadapi trafik tinggi ke depannya",
+        "gt_fillers_nonlex": [
+          "hmm"
+        ],
+        "gt_fillers_lex": [],
+        "full_pred": "Jika sebuah endpoint API ndada menerima lonjakan trafik sepuluh kali lipat dan latensi meningkat tajam, langkah pertama saya adalah mengecek dashboard monitoring log error sekal metrik sibu dan memori untuk berkulit gasi cepat. Ini saya mengaktifkan red limiting menambah layar reds yang diredis melakukan horizontal scaling pada kontra backend lewat log balancer. Setelah lainnya kembali stabil, saya melakukan boving tetapi seum tercari slog query atau missing index yang menjadi botleng utama dan begitu berbaikkan tidak hanya bersifat sementara naikkan juga menindakkan daya tahan micro -service menghadapi praktik kemudian",
+        "full_pred_nonlex": [],
+        "full_pred_lex": [],
+        "stream_pred": "Jika sebuah endpoint API menggadah Saya sudah menerima lonjakan trafik sepuluh kali Lepas, ya, latensi meningkat dan langkah pertama Masaya dalam ulasik dashboard monitor ring lock Terus kita menyebutkan memori. Untuk... Jadi, apakah sih cepat, hmm, saya mengerti Kan red limiting menambah layar red tinggi, Untuk berbicara, saya tidak tahu apa yang saya lakukan. Saya, setelah lainnya kembali stabil, Saya melakukan benda perpisunan kemencari Wari, I'm missing index, saya menjadi Lengkah utama, dan begitu berbaikkan Bukan ada desif atau sementara naik, kan juga meningkatkan Saya akan daya tahan micro -service Ada bi -trafiknya di kedepannya?",
+        "stream_pred_nonlex": [
+          "hmm"
+        ],
+        "stream_pred_lex": [
+          "terus",
+          "jadi"
+        ]
+      },
+      "D3_noisy/d3_04.wav": {
+        "category": "D3_noisy",
+        "ground_truth": "containerization dengan docker sangat membantu menjaga konsistensi environment antara laptop developer server staging hingga lingkungan produksi sehingga masalah klasik perbedaan versi library bisa dihindari hmm semua dependensi aplikasi runtime dan konfigurasi dikemas dalam satu aa image ringan yang mudah dijalankan di mana saja saat digabungkan dengan pipeline ci cd di github actions setiap pull request otomatis melewati tahap linting unit test dan build image sebelum proses deployment hmm jika ternyata rilis terbaru memicu bug kritis di produksi tim dapat langsung melakukan rollback ke versi container sebelumnya dalam hitungan detik saja",
+        "gt_fillers_nonlex": [
+          "hmm",
+          "aa",
+          "hmm"
+        ],
+        "gt_fillers_lex": [],
+        "full_pred": "Containerization dengan Docker sangat membantu menjaga konsistensi environment antara laptop developer, server resetaging hingga lingkungan, produksi sehingga masalah plastik berbeda di versi library bisa dihindari. Hmm, semua diurasi aplikasi rentan dan kontribusi dikemas dalam satu eee, image ringan yang mudah digalankan di mana saja saat digabungkan dengan pipeline CI /CD di gigidekson. Setiap pilihan otomatis melawati tahap lenting, unit test, dan lead image sebelum proses deployment. Jika penyakit relis terbaru melicuba klites di produksi, team dapat langsung melakukan rollback ke versi konten yang sebelumnya dalam hitungan depth fix saja.",
+        "full_pred_nonlex": [
+          "hmm",
+          "ee"
+        ],
+        "full_pred_lex": [],
+        "stream_pred": "Containerization dengan Docker sangat membantu Menjaga konsistensi environment Ya, memang, entara laptop berloper server Persteging hingga lingkungan produksi. sehingga masalah plastik berbeda n Terus elaborate, beset, eee, enteri. Hmm, semua diuransi aplikasi rentan dan kontribusi dikemas dalam satu. Eee, image ringan yang mudah Aku rekmaus otomatis melawati tahap lenting, unit test, Terus lebih baik dari kecepatan yang belum terlalu terkejut. Eee, jika penyakit Rilis terbaru mencoba kritis Di produksi, team dapat langsung melakukan rollback So, persifkan terang sebelumnya dalam hitungan di fix Terus saya.",
+        "stream_pred_nonlex": [
+          "ee",
+          "hmm",
+          "ee",
+          "ee"
+        ],
+        "stream_pred_lex": [
+          "terus",
+          "terus",
+          "terus"
+        ]
+      }
+    }
+  },
+  "faster-whisper-turbo": {
+    "hardware": "cuda/int8_float16 (beam=1)",
+    "load_time_s": 4.08,
+    "clips": {
+      "D1_baseline/d1_01.wav": {
+        "category": "D1_baseline",
+        "ground_truth": "halo perkenalkan nama saya hasan mahasiswa semester lima jurusan ilmu komputer yang memiliki minat kuat pada pengembangan perangkat lunak dan pemrosesan suara selama kuliah saya aktif mengerjakan berbagai proyek berbasis python serta javascript mulai dari aplikasi web hingga sistem analisis data sederhana salah satu pengalaman yang paling berkesan adalah saat membangun aplikasi manajemen tugas bersama empat rekan tim untuk lomba tingkat kampus ke depan saya ingin memperdalam kemampuan rekayasa sistem real time agar dapat berkontribusi secara nyata pada produk teknologi yang bermanfaat luas bagi masyarakat",
+        "gt_fillers_nonlex": [],
+        "gt_fillers_lex": [],
+        "full_pred": "Halo, berkenalkan nama saya Hasan, mahasiswa semester 5 jurusan ilmu komputer yang memiliki minat kuat pada pengembangan perangkat lunak dan pemprosesan suara. Selama kuliah, saya aktif mengerjakan berbagai proyek berbasis python serta javascript, mulai dari aplikasi web hingga sistem analisis data sederhana. Salah satu pengalaman yang paling berkesan adalah saat membangun aplikasi manajemen tugas bersama empat rekan tim untuk lomba tingkat kampus. Kedepan saya ingin memperdalam kemampuan rekayasa sistem real -time agar dapat berkontribusi secara nyata pada produk teknologi yang bermanfaat luas bagi masyarakat.",
+        "full_pred_nonlex": [],
+        "full_pred_lex": [],
+        "stream_pred": "Halo, berkenalkan nama saya Hasan, Asiswa semester lima jurusan ilmu komputer yang memiliki Kepulauan: Mereka memiliki minat kuat pada pengembangan perangkat Dan pemprosesan suara. Selama kuliah, saya aktif mengerjakan berbagai proyek berbasis python serta javascript mulai dari aplikasi web hingga sistem analisis data sederhana, salah satu pengalaman yang Yang paling berkesan adalah saat membangun Sebagai aplikasi manajemen tugas bersama empat rekan tim, untuk lomba tingkat kampus. Kedepan saya ingin memperdalam kemampuan Pertanyaan, rekayasa sistem real -time Terima kasih. Terima kasih. Bagi yang bermanfaat luas bagi masyarakat.",
+        "stream_pred_nonlex": [],
+        "stream_pred_lex": []
+      },
+      "D1_baseline/d1_02.wav": {
+        "category": "D1_baseline",
+        "ground_truth": "pada semester lalu saya membangun layanan backend untuk sistem pemantauan jadwal kuliah otomatis menggunakan fastapi dan postgresql tantangan terbesar saat pengembangan adalah menjaga konsistensi data aa ketika ratusan pengguna mengakses jadwal secara bersamaan pada masa pengisian rencana studi untuk mengatasinya saya menerapkan mekanisme aa antrean permintaan serta caching menggunakan redis agar beban database tetap stabil selain itu saya menulis pengujian otomatis pada setiap endpoint utama sebelum code digabungkan ke cabang utama hasilnya waktu respon aplikasi turun drastis dan sistem mampu berjalan lancar tanpa gangguan selama masa pendaftaran berlangsung",
+        "gt_fillers_nonlex": [
+          "aa",
+          "aa"
+        ],
+        "gt_fillers_lex": [],
+        "full_pred": "Pada semester lalu, saya membangun layanan backend untuk sistem pemotuan jadwal kuliah otomatis menggunakan FaceTBI dan poster SQL. Tantangan terbesar saat pengembangan adalah menjaga konsistensi data ketika ratusan pengguna mengakses jadual secara persamaan pada masa pengisian rencana studi. Untuk mengatasinya, saya menerapkan mekanisme antrean permintaan serta cacing menggunakannya redis agar beban database tetap stabil. Selain itu, saya menulis pengujian otomatis pada setiap endpoint utama sebelum code digabungkan ke cabang utama. Hasilnya waktu respon, aplikasi turun drastis dan sistem mampu berjalan lancar tanpa gangguan selama masa pendaftaran berlangsung.",
+        "full_pred_nonlex": [],
+        "full_pred_lex": [],
+        "stream_pred": "Pada semester lalu saya membangun layanan backend Untuk sistem pemotuan jadwal kuliah otomatis Terima kasih. Pertanyaan terbesar saat pengembangan adalah menjaga konsisten. Asistensi data ketika 300an pengguna mengakses jadwal secara persamaan Pertanyaan, pada masa pengisian rencana Untuk mengatasinya, saya menerapkan mekanisme eh, anggota. Eee, antrean permintaan serta Kita cing menggunakan redis agar beban, database tetap stabil. Selain itu, saya menulis pengujian otomatis pada setiap end Pint -point utama sebelum code digabungkan ke Jabang Utama: Hasilnya waktu respon aplikasi torrent drastis dan sistem mampu berjalan lancar tanpa Terima kasih.",
+        "stream_pred_nonlex": [
+          "eh",
+          "ee"
+        ],
+        "stream_pred_lex": []
+      },
+      "D1_baseline/d1_03.wav": {
+        "category": "D1_baseline",
+        "ground_truth": "ketika menghadapi beberapa tenggat waktu dalam pekan yang sama langkah pertama saya adalah mencatat seluruh daftar pekerjaan beserta tingkat urgensi dan dampaknya saya biasa membagi tugas besar ke dalam beberapa bagian kecil yang dapat diselesaikan harian menggunakan papan kerja digital pekerjaan dengan risiko keterlambatan tertinggi selalu saya kerjakan lebih awal saat konsi konsentrasi masih penuh di pagi hari jika ada perubahan kebutuhan dari dosen atau rekan satu kelompok saya segera mengomunikasikannya secara terbuka agar pembagian peran tetap realistis dengan pola kerja terstruktur tersebut seluruh target biasanya selesai tepat waktu tanpa mengorbankan kualitas",
+        "gt_fillers_nonlex": [],
+        "gt_fillers_lex": [],
+        "full_pred": "Ketika menghadapi beberapa tenggat waktu dalam pekan yang sama, langkah pertama saya adalah mencatat seluruh daftar pekerjaan beserta tingkat urgensi dan dampaknya. Saya biasa membagi tugas besar ke dalam beberapa bagian kecil yang dapat diselesaikan harian menggunakan papan kerja digital. pekerjaan dengan risiko keterlambatan tertinggi selalu saya kerjakan lebih awal saat konsentrasi masih penuh di pagi hari jika ada perubahan kebutuhan dari dosen atau rekan satu kelompok saya segera mengumunikasikannya secara terbuka agar pembagian peran tetap realistis Dengan pola kerja terstruktur tersebut, seluruh target biasanya selesai tepat waktu tanpa mengorbankan kualitas.",
+        "full_pred_nonlex": [],
+        "full_pred_lex": [],
+        "stream_pred": "Ketika menghadapi beberapa Tenggat waktu dalam pekan yang sama, langkah pertama Pertanyaan saya adalah mencatat seluruh daftar pekerjaan beserta tingkat urgensi dan dampaknya. Saya biasa membagi tugas besar ke Kedalam beberapa bagian kecil yang dapat diselesaikan Pertanyaan, menggunakan papan, Pertanyaan, sehingga, Keterlambatan tertinggi selalu Saya kerjakan lebih awal saat Pertanyaan, kemudian, kemampuan yang terdapat, keempat konsentrasi masih Jika ada perubahan, kebutuhan dari dosen atau Saya membuatkan satu kelompok, saya segera Mengumunikasi. Mikasikannya secara terbuka agar pembagian peran tetap realistis dengan pola kerja terstruktur. seluruh target biasanya Rasanya selesai tepat waktu tanpa mengorbankan dan kualitas.",
+        "stream_pred_nonlex": [],
+        "stream_pred_lex": []
+      },
+      "D1_baseline/d1_04.wav": {
+        "category": "D1_baseline",
+        "ground_truth": "database relasional seperti postgresql menyimpan data dalam bentuk table terstruktur dengan aa relasi ketat serta menjamin konsistensi transaksi sesuai prinsip acid pendekatan tersebut sangat cocok untuk sistem keuangan pemesanan tiket atau data akademik yang tidak boleh mengalami ketidaksinkronan antar table sebaliknya database nosql seperti mongodb menawarkan skema dokumen yang jauh lebih fleksibel sehingga memudahkan penyimpanan data bervariasi dalam skala besar sementara itu redis sering saya pilih sebagai penyimpanan sementara di memori untuk mempercepat akses data yang sering dibaca yang sering dibaca pemilihan teknologi penyimpanan selalu saya sesuaikan dengan pola query serta kebutuhan skalabilitas aplikasi",
+        "gt_fillers_nonlex": [
+          "aa"
+        ],
+        "gt_fillers_lex": [],
+        "full_pred": "Database relasional seperti putar SQL menimpan data dalam bentuk table terstruktur dengan relasi ketat serta menjamin konsistensi transaksi. Sesuai prinsip exit, pendekatan tersebut sangat cocok untuk sistem keuangan, pemesanan tiket, atau data akademik yang tidak boleh mengalami ketidaksinkron antar table. Sebaliknya database NoSQL seperti MongoDB menawarkan skema dokumen yang jauh lebih fleksibel sehingga memudahkan penimpanan data bervariasi dalam skala besar. Sementara itu Redis sering saya pilih sebagai penimparan sementara di memori untuk mempercepat akses data yang sering dibaca. yang sering dibaca, pemilihan teknologi penimpanan selalu saya sesuaikan dengan pola query serta kebutuhan skalabilitas aplikasi.",
+        "full_pred_nonlex": [],
+        "full_pred_lex": [],
+        "stream_pred": "Database Relasional Seperti puter SQL menimpan data dalam bentuk table terstruktur dengan, Eh, relasi ketat serta menjamin konsistensi transaksi sesuai prinsip acit, pendekatan tersebut sangat yang cocok untuk sistem keuangan pemesanan Misalnya tiket atau data akademik yang Tidak boleh mengalami ketidaksinkron antar Sebaliknya, database NoiseQL seperti MongoDB menawarkan skema Ini adalah tema dokumen yang jauh lebih fleksibel sehingga juga memudahkan penimpanan data bervariasi Dalam skala besar, sementara itu Redis Jadi, sering saya pilih sebagai Kepala, saya memilih penimpanan sementara di memori untuk Mempercepat akses data yang sering yang sering dibaca, Pemilihan teknologi penyimpanan selalu saya sesuaikan dengan pola query serta Kebutuhan skalabilitas Eee, kasih.",
+        "stream_pred_nonlex": [
+          "eh",
+          "ee"
+        ],
+        "stream_pred_lex": [
+          "jadi"
+        ]
+      },
+      "D2_fast_anxious/d2_01.wav": {
+        "category": "D2_fast_anxious",
+        "ground_truth": "jadi hmm aa waktu semester empat kemarin saya pernah jadi ketua proyek aplikasi web kampus terus ehm hmm kayak kita sempat hmm beda pendapat cukup tajam soal pembagian fitur antara tim frontend sama backend gitu nah hmm terus terang awalnya suasana diskusi agak tegang soalnya hmm masing masing pihak ngerasa jadwalnya mepet banget akhirnya saya coba apa namanya kumpulin aa semua anggota buat duduk bareng dan bikin daftar prioritas fitur wajib dulu terus kita sepakat anu hmm potong fitur tambahan yang belum penting dari situ komunikasi tim balik lancar lagi dan proyek proyeknya bisa selesai sebelum presentasi",
+        "gt_fillers_nonlex": [
+          "hmm",
+          "aa",
+          "ehm",
+          "hmm",
+          "hmm",
+          "hmm",
+          "hmm",
+          "aa",
+          "hmm"
+        ],
+        "gt_fillers_lex": [
+          "jadi",
+          "terus",
+          "kayak",
+          "gitu",
+          "apa namanya",
+          "terus",
+          "anu"
+        ],
+        "full_pred": "Jadi, hmm, waktu semester 4 kemarin saya pernah jadi ketua proyek aplikasi web kampus terus, hmmm, kayak kita sempat, hmm... peda pendapat cukup tajam soal pembagian fitur antara tim front -end sama back -end gitu, nah, hmm terus terang awalnya suasana diskusi agak tegang soalnya, hmm masing -masing pihak ngerasa jadwalnya mepet banget. akhirnya saya coba apa namanya kumpulin semua anggota buat duduk bareng dan bikin daftar prioritas fitur wajib dulu terus kita sepakat anu potong fitur tambahan yang belum penting dari situ komunikasi tim balik lancar lagi dan proyek proyoknya bisa selesai sebelum presentasi",
+        "full_pred_nonlex": [
+          "hmm",
+          "hmm",
+          "hmm",
+          "hmm",
+          "hmm"
+        ],
+        "full_pred_lex": [
+          "apa namanya",
+          "jadi",
+          "terus",
+          "kayak",
+          "gitu",
+          "terus",
+          "anu"
+        ],
+        "stream_pred": "Jadi, hmm, eee, waktu semester 4 kemarin saya pernah jadi ketua proyek aplikasi Terus, ehm, hmm. Hmm, kayak Nah, kita sempat hmm, beda pendapat Pertanyaan wawancara: Pertanyakan pengalaman: Pembagian pengalaminya: PEMBACAAN: PENBACAN: FITUR Antara tim frontend sama backend, gitu. Hmm, terus terang. Sekarang, awalnya suasana diskusi agak Tidak tegang. Soalnya, hmm, Masing -masing pihak ngerasa jadwalnya mepet banget. Akhirnya saya coba apa namanya, kumpulin eee... semua anggota buat duduk. Barang dan bikin daftar prioritas fitur Terwajib dulu, terus kita sepakat Pakat anu, hmm, potong fitur tambahan Perbedaan yang belum penting. Dari situ Komunikasi tim balik lancar lagi dan proyek proyektif. Proyeknya bisa selesai sebelum presentasi.",
+        "stream_pred_nonlex": [
+          "hmm",
+          "ee",
+          "ehm",
+          "hmm",
+          "hmm",
+          "hmm",
+          "hmm",
+          "hmm",
+          "ee",
+          "hmm"
+        ],
+        "stream_pred_lex": [
+          "apa namanya",
+          "jadi",
+          "terus",
+          "kayak",
+          "gitu",
+          "terus",
+          "anu"
+        ]
+      },
+      "D2_fast_anxious/d2_02.wav": {
+        "category": "D2_fast_anxious",
+        "ground_truth": "hmm pengalaman itu kejadian pas saya jadi bagian dari kepanitiaan seminar teknologi kampus terus hmm mendekati hari acara tiba tiba sistem registrasi aa peserta bermasalah gitu waktu itu hmm panitia lain pada bingung karena penanggung jawab utamanya lagi sakit hmm jadi saya langsung inisiatif ambil alih koordinasi biar masalahnya cepat selesai saya kayak bikin formulir cadangan pakai google sheets yang nyambung ke apa namanya aa skrip aa skrip kirim tiket otomatis gitu terus anu saya tes bareng aa bareng dua teman lain sampai malam hasilnya aa sistem darurat itu jadi solusi utama saat hari acara dan antrean peserta tetap berjalan rapi",
+        "gt_fillers_nonlex": [
+          "hmm",
+          "hmm",
+          "aa",
+          "hmm",
+          "hmm",
+          "aa",
+          "aa",
+          "aa",
+          "aa"
+        ],
+        "gt_fillers_lex": [
+          "terus",
+          "gitu",
+          "jadi",
+          "kayak",
+          "apa namanya",
+          "gitu",
+          "terus",
+          "anu"
+        ],
+        "full_pred": "Hmm, pengalaman itu kejadian pas saya jadi bagian dari kepanitian seminar teknologi kampus terus, hmm, mendekati hari acara tiba -tiba sistem meregistrasi peserta permasalah, gitu. Waktu itu, hmm panitia lain pada bingung karena penanggung jawab utamanya lagi sakit. Hmm, jadi saya langsung inisiatif ambil alih koordinasi biar masalahnya cepat selesai. Saya kayak bikin formulir cadangan pakai Google Sheet yang nyambung ke skrip kirim tiket otomatis gitu Terus saya tes bareng dua teman lain sampai malam Hasilnya sistem darurat itu jadi solusi utama saat hari acara dan antrean peserta tetap berjalan rapi",
+        "full_pred_nonlex": [
+          "hmm",
+          "hmm",
+          "hmm",
+          "hmm"
+        ],
+        "full_pred_lex": [
+          "terus",
+          "gitu",
+          "jadi",
+          "kayak",
+          "gitu",
+          "terus"
+        ],
+        "stream_pred": "Hmm, pengalaman itu kejadian Kemudian pas saya jadi bagian dari kepanitian seminar. Teknologi Campus terus hmmm... Hmm... Mendekati hari Nah, cara tiba -tiba sistem meregistrasi peserta Peserta permasalah, gitu. Waktu itu... Hmm, panitia lainnya. Lain pada bingung karena penanggung jawab utamanya lagi Jadi, saya langsung inisiatif Ambil Ali koordinasi biar masalahnya cepat Saya kayak bikin formulir Jangan mulai tercadangan pakai Google Sheet yang nyambung ke Eee, apa namanya, eee, script. Eh, skrip kirim tiket otomatis gitu. Terus Anu, saya tes bareng... Eee, bareng dua teman lain sampai malem. Hasilnya, eee, Nah, sistem darurat itu jadi solusi utama saat hari acara dan antrean peserta tetap Perjalanan rapi.",
+        "stream_pred_nonlex": [
+          "hmm",
+          "hmm",
+          "hmm",
+          "hmm",
+          "ee",
+          "ee",
+          "eh",
+          "ee",
+          "ee"
+        ],
+        "stream_pred_lex": [
+          "apa namanya",
+          "terus",
+          "gitu",
+          "jadi",
+          "kayak",
+          "gitu",
+          "terus",
+          "anu"
+        ]
+      },
+      "D2_fast_anxious/d2_03.wav": {
+        "category": "D2_fast_anxious",
+        "ground_truth": "hmm kalau kerja di bawah tekanan ketat hmm saya biasanya nggak langsung panik meskipun deadline nya mepet banget gitu waktu ikut waktu ikut aa hackathon dua puluh empat jam kemarin terus hmm server demo kami sempat error terus menerus tiga jam sebelum penilaian jadi kayak suasana tim langsung tegang banget tegang banget nah hmm saya coba tenang dulu seperti kayak biasanya terus saya bagi masalahnya ke hal paling krusial sambil cek log error satu per satu akhirnya ketemu bug di bagian apa namanya aa koneksi jaringan aa ketemu salah gitu untungnya sebelum presentasi aplikasi berhasil jalan normal lagi gitu",
+        "gt_fillers_nonlex": [
+          "hmm",
+          "hmm",
+          "aa",
+          "hmm",
+          "hmm",
+          "aa",
+          "aa"
+        ],
+        "gt_fillers_lex": [
+          "gitu",
+          "terus",
+          "jadi",
+          "kayak",
+          "terus",
+          "apa namanya",
+          "gitu",
+          "gitu"
+        ],
+        "full_pred": "Hmm, kalau kerja di bawah tekanan ketat, hmm, saya biasanya nggak langsung panik meskipun deadline -nya mepet banget gitu. Waktu ikut, waktu ikut eee, eh, eh katuan 24 jam kemarin, terus, hmmm, server demo kami sempat error terus menerus 3 jam sebelum penilaian. Jadi kayak, suasana tim langsung tegang banget, tegang banget. Nah, hmmmm, saya coba tenang dulu seperti kayak biasanya. Terus saya bagi masalahnya ke hal paling krusial Sambil cek logik error satu persatu Akhirnya ketemu bug di bagian apa namanya Koneksi jaringan Ketemu salah gitu Untungnya sebelum presentasi aplikasi berhasil jalan normal lagi gitu",
+        "full_pred_nonlex": [
+          "hmm",
+          "hmm",
+          "ee",
+          "eh",
+          "eh",
+          "hmm",
+          "hmm"
+        ],
+        "full_pred_lex": [
+          "apa namanya",
+          "gitu",
+          "terus",
+          "jadi",
+          "kayak",
+          "terus",
+          "gitu",
+          "gitu"
+        ],
+        "stream_pred": "Hmm, kalau kerja di bawah tekanan ketat, Hmm, saya biasanya nggak langsung panik meskipun deadline -nya Waktu ikut, waktu Aku ikut, eee, Hekaton 24 jam kemarin terus hmmm Server demo kami sempat error terus Menerus tiga jam sebelum penilaian jadi Jadi kayak suasana tim langsung tegang Tegang banget, nah hmmm. Hmm, saya coba tenang. Terima kasih. Saya bagi masalahnya ke hal paling... Krusial sambil Cek logi error satu persatu Akhirnya ketemu bug di bagian apa namanya. Eee, koneksi jaringan. Di jaringan, eee, ketemu salah, Untungnya sebelum presentasi aplikasi berhasil Jalan normal lagi, gitu.",
+        "stream_pred_nonlex": [
+          "hmm",
+          "hmm",
+          "ee",
+          "hmm",
+          "hmm",
+          "hmm",
+          "ee",
+          "ee"
+        ],
+        "stream_pred_lex": [
+          "apa namanya",
+          "terus",
+          "jadi",
+          "jadi",
+          "kayak",
+          "gitu"
+        ]
+      },
+      "D2_fast_anxious/d2_04.wav": {
+        "category": "D2_fast_anxious",
+        "ground_truth": "jadi hmm sejak mulai belajar jadi developer backend saya sering banget nemui perbedaan antara aa konkurensi dan paralel dan ya gitulah pokoknya banyak itu kayak sistem inti prosesor yang gantian ngerjain beberapa tugas cepat barengan terus hmm cocok buat hmm pekerjaan yang nunggu jaringan atau database beberapa proses secara bersamaan di banyak core cpu biasanya buat komputasi berat kayak apa namanya pengolahan audio atau inferensi model buat saya pengen jadi engineer handal paham beda dua konsep ini penting banget supaya server nggak gampang macet gitu",
+        "gt_fillers_nonlex": [
+          "hmm",
+          "aa",
+          "hmm",
+          "hmm"
+        ],
+        "gt_fillers_lex": [
+          "jadi",
+          "kayak",
+          "terus",
+          "kayak",
+          "apa namanya",
+          "gitu"
+        ],
+        "full_pred": "Jadi, hmm, sejak mulai belajar jadi developer backend, saya sering banget nemui berbedaan antara, eee, konkursensi dan parallel, dan, ya gitu lah, pokoknya banyak. Itu kayak sistem inti prosesor yang gantian, ngerjain beberapa tugas cepat, barengan, terus, hmmm, cocok buat, ee, pekerjaan yang nunggu jaringan atau database. beberapa proses secara persamaan di banyak kursi bio biasanya buat komputasi berat kayak pengolahan audio atau inferensi model buat saya pengen jadi engineer, andal, paham beda dua konsep, ini penting banget supaya server gak gampang macet",
+        "full_pred_nonlex": [
+          "hmm",
+          "ee",
+          "hmm",
+          "ee"
+        ],
+        "full_pred_lex": [
+          "jadi",
+          "gitu",
+          "kayak",
+          "terus",
+          "kayak"
+        ],
+        "stream_pred": "Jadi, hmm, sejak Saya mulai belajar jadi developer backend, saya Sering banget nemui berbedaan antara eee, konkursensi dan Paralel dan ya gitulah, Wah, bukannya banyak. Itu kayak sistem inti prosesor yang gantian, ngerjain beberapa tugas cepat. Barengan terus hmmmm... Hmm, cocok buat, Eee, pekerjaan yang menunggu jaringan atau database. Beberapa Ada beberapa proses secara persamaan di banyak course Sebiu, biasanya buat komputasi Berat kayak, apa namanya. Pengolahan audio atau, Influensi model, buat saya pengen Jadi, engineer, andal, paham beda Ada dua konsep, ini penting banget supaya server Gak gampang macet gitu.",
+        "stream_pred_nonlex": [
+          "hmm",
+          "ee",
+          "hmm",
+          "hmm",
+          "ee"
+        ],
+        "stream_pred_lex": [
+          "apa namanya",
+          "jadi",
+          "kayak",
+          "terus",
+          "kayak",
+          "gitu"
+        ]
+      },
+      "D3_noisy/d3_01.wav": {
+        "category": "D3_noisy",
+        "ground_truth": "hmm untuk merancang pipeline pemrosesan audio real time dengan target latency di bawah satu detik kami memecah arsitektur backend menjadi dua jalur paralel pertama browser mengirim streaming chunk audio berukuran dua ratus lima puluh milidetik lewat koneksi websocket menuju server fastapi jalur cepat menangani voice activity detection dan analisis pitch secara langsung terus jalur berat menjalankan model speech recognition memakai sliding window buffer secara async dengan pemisahan worker dan mekanisme backpressure seperti ini sistem tetap responsif tanpa membuat antrean memori menumpuk saat pengguna berbicara panjang gitu",
+        "gt_fillers_nonlex": [
+          "hmm"
+        ],
+        "gt_fillers_lex": [
+          "terus",
+          "gitu"
+        ],
+        "full_pred": "Untuk merancang pipeline pemrosesan audio real -time dengan target latensi di bawah satu detik, kami memecar setektor back -end menjadi dua jalur paralel. Pertama, browser mengirim streaming cung audio berukuran 250 mili detik lewat koneksi web software menuju server -server SDI, jalur cepat menangani voice activity detection dan analisis secara langsung. Terus, jalurn berat mengerangkan model speech recognition memakai slidding window buffer secara sik dengan pemisahan worker dan mekanisme flexor seperti ini sistem tetap responsif tanpa pembuatan trend memory menempuk saat mengguna berbicara panjang",
+        "full_pred_nonlex": [],
+        "full_pred_lex": [
+          "terus"
+        ],
+        "stream_pred": "Eee, untuk merancang Pertanyaan pipeline pemrosesan audio real -time dengan target latensi di bawah satu detik, kami Pertanyaan mempercayai arsitektur backend menjadi dua jalur LOR PARALE, bertanggung browser mengirim streaming Terima kasih. So, militer take, lawat po ng CU Terima kasih. menangani voice activity. Pertanyaan, di sini, kita akan melakukan pengalaman yang terbaru Terus jalur berat mengerangkan model Windu buffer secara esik dengan pemisahan worker dan mekanisme web Terima Konsepkan pembuatan trial memory menumpuk saat menggunakan berbicara panjang nih.",
+        "stream_pred_nonlex": [
+          "ee"
+        ],
+        "stream_pred_lex": [
+          "terus"
+        ]
+      },
+      "D3_noisy/d3_02.wav": {
+        "category": "D3_noisy",
+        "ground_truth": "dalam pengembangan aplikasi modern rest api paling sering dipakai untuk operasi standar request response yang memanfaatkan http caching dan struktur endpoint sederhana namun kalau frontend membutuhkan data kompleks dari banyak relasi dalam satu kali panggilan hmm saya lebih memilih graphql supaya tidak terjadi overfetching payload sementara itu untuk fitur live chat notifikasi instan atau streaming audio dua arah websocket jelas jauh lebih unggul karena koneksinya full duplex dengan overhead latency rendah jadi pemilihan protokol komunikasi selalu bergantung pada pola lalu lintas data serta kebutuhan real time di sisi client",
+        "gt_fillers_nonlex": [
+          "hmm"
+        ],
+        "gt_fillers_lex": [
+          "jadi"
+        ],
+        "full_pred": "Dalam pengembangan aplikasi modern, REST API paling sering dibakil untuk operasi standar request response yang mempunyai HPTB, Chaching, dan struktur endpoint sederhana. Namun kalau Pro -end membutuhkan data kompleks dari banyak relasi dalam satu kali panggilan, ingin saya lebih mengguluh GraphQL supaya tidak terjadi overfacking pro -release. sementara itu untuk fitur live chat notifikasi instan atau streaming audio dua arah web software jelas jauh lebih unggul karena koneksinya full -duplex inoverheight defensi rendah jadi pemilihan protokol komunikasi selalu bergantung pada pola lalu lintas data serta kebutuhan real time di sisi klien",
+        "full_pred_nonlex": [],
+        "full_pred_lex": [
+          "jadi"
+        ],
+        "stream_pred": "Dalam pengembangan aplikasi Pertanyaan modern REST API paling sering dibakui untuk Sampai jumpa di video selanjutnya. HPTB, charging, dan Ketukur endpoint sederhana, namun kalau koin membutuhkan Terima kasih. Sekali panggilan, ini saya lebih menggila Untuk, supaya tidak terjadi. overfitting prolet sementara itu Pertanyaan wawancara: Jelaskan perbedaan antara atau streaming audio dua arah, WebSocket, Jelaskan perlahan jauh lebih unggul karena koneksinya, soalnya di Pertanyaan, pilihan, pula, punggungan, kaya, pukul, kata, panggung, kasi, kaki, kakak, kumul, Pertanyaan pemilihan protokol komunikasi selalu bergantung Pada pola lalu lintas data serta kebutuhan Kita real -time di sisi lain.",
+        "stream_pred_nonlex": [],
+        "stream_pred_lex": []
+      },
+      "D3_noisy/d3_03.wav": {
+        "category": "D3_noisy",
+        "ground_truth": "jika sebuah endpoint api mendadak menerima lonjakan trafik sepuluh kali lipat dan latency naik tajam langkah pertama saya adalah mengecek dashboard monitoring log error serta metrik cpu dan memory untuk mitigasi cepat hmm saya mengaktifkan rate limiting menambah layer caching di redis melakukan horizontal scaling pada container backend lewat load balancer setelah layanan kembali stabil saya melakukan profiling database untuk mencari slow query atau missing index yang menjadi bottleneck utama dengan begitu perbaikan tidak hanya bersifat sementara melainkan juga meningkatkan daya tahan microservices menghadapi trafik tinggi ke depannya",
+        "gt_fillers_nonlex": [
+          "hmm"
+        ],
+        "gt_fillers_lex": [],
+        "full_pred": "Jika sebuah endpoint API mendadak menerima lonjakan trafik sepuluh kali lipat dan latensi meningkat tajam, langkah pertama saya adalah mengecek dashboard monitoring, log error, setelah matrix 2 dan memori. Untuk mitigasi cepat ini, saya mengaktifkan rate limiting, menambah layar searching di redis, melakukan horizontal scaling pada kontrol backend lewat log balancer. setelah layanan kembali stabil saya melakukan browsing database untuk mencari slow query atau missing index yang menjadi bot length utama dan begitu berbaikan tidak hanya bersifat sementara, melayakan juga meningkatkan daya tahan microservice menghadapi trafik kembang di kedepannya",
+        "full_pred_nonlex": [],
+        "full_pred_lex": [],
+        "stream_pred": "Jika sebuah endpoint API mendadak at menerima lonjakan trafik sepuluh kali Pertanyaan wawancara: Ia juga, tapi, ya, ya. Pertama, nama saya adalah mengecek dashboard monitoring log Eros Terima kasih. Jadi, itu, ketika secepat ini saya mengaktifkan Sebelumnya, di sini, langkah apa yang horizontal, setelah, badah. Untuk ya, back -end lewat log balancer. Setelah layanan kembali stabil saya Saya melakukan browsing .com untuk mencari slow Query atau missing index yang menjadi Terima kasih. dan tidak hanya bersifat sementara, melayakan juga meningkatkan dan memperbaikan daya tahan mikroservis Yang ada di trafik sepuluh ke depannya.",
+        "stream_pred_nonlex": [],
+        "stream_pred_lex": [
+          "jadi"
+        ]
+      },
+      "D3_noisy/d3_04.wav": {
+        "category": "D3_noisy",
+        "ground_truth": "containerization dengan docker sangat membantu menjaga konsistensi environment antara laptop developer server staging hingga lingkungan produksi sehingga masalah klasik perbedaan versi library bisa dihindari hmm semua dependensi aplikasi runtime dan konfigurasi dikemas dalam satu aa image ringan yang mudah dijalankan di mana saja saat digabungkan dengan pipeline ci cd di github actions setiap pull request otomatis melewati tahap linting unit test dan build image sebelum proses deployment hmm jika ternyata rilis terbaru memicu bug kritis di produksi tim dapat langsung melakukan rollback ke versi container sebelumnya dalam hitungan detik saja",
+        "gt_fillers_nonlex": [
+          "hmm",
+          "aa",
+          "hmm"
+        ],
+        "gt_fillers_lex": [],
+        "full_pred": "Containerization dengan Docker sangat membantu menjaga konsistensi untuk environment antara laptop developer, server staging, hingga lingkungan produksi, sehingga masalah plastik perbedaan versi library bisa dihindari. Hmm, semua diuransi aplikasi rangkaian dan konfigurasi dikemas dalam satu image ringan yang mudah dijalankan dimana saja saat digabungkan dengan pipeline CI /CD digital action. Setiap pull request otomatis meluatkan tahap landing uniting dan klik image sebelum proses deployment. Hmm, jika ternyata rilis terbaru memiliki coba klitesh di produksi, tim dapat langsung melakukan rollback ke versi kontenon sebelumnya dalam hitungan detik saja.",
+        "full_pred_nonlex": [
+          "hmm",
+          "hmm"
+        ],
+        "full_pred_lex": [],
+        "stream_pred": "Pertanyaan kontainerization dengan dokter sangat membantu untuk menjaga konsistensi environment antara... Perstaging hingga lingkungan produksi. Sehingga masalah plastik berbeda Pertanyaan wawancara: Pertanyakan, percayaan, perusahaan, dan perusahan. Hmm, semua dengan aplikasi rantai dan konfigurasi dikemas dalam satu. Eee, image ringan yang mudah Jelaskan gimana saja saat digabungkan dengan pipeline Pertanyaan wawancara: CID, digit, adek, sen, setiap Request otomatis meluati tahap landing unit Test dan lead image sebelum proses deployment. Hmm, jika ternyata Terbaru ini coba kritis Di produksi tim dapat langsung melakukan rollback Pertanyaan sebelumnya dalam hitungan detik Sampai jumpa.",
+        "stream_pred_nonlex": [
+          "hmm",
+          "ee",
+          "hmm"
+        ],
+        "stream_pred_lex": []
+      }
+    }
+  }
+}
