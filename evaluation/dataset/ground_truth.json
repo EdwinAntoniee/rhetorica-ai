@@ -1,0 +1,110 @@
+[
+  {
+    "file": "D1_baseline/d1_01.wav",
+    "category": "D1_baseline",
+    "question_id": "hr_01",
+    "question": "Ceritakan tentang diri Anda dan latar belakang pendidikan atau proyek yang paling relevan dengan posisi ini!",
+    "transcript": "halo perkenalkan nama saya hasan mahasiswa semester lima jurusan ilmu komputer yang memiliki minat kuat pada pengembangan perangkat lunak dan pemrosesan suara selama kuliah saya aktif mengerjakan berbagai proyek berbasis python serta javascript mulai dari aplikasi web hingga sistem analisis data sederhana salah satu pengalaman yang paling berkesan adalah saat membangun aplikasi manajemen tugas bersama empat rekan tim untuk lomba tingkat kampus ke depan saya ingin memperdalam kemampuan rekayasa sistem real time agar dapat berkontribusi secara nyata pada produk teknologi yang bermanfaat luas bagi masyarakat",
+    "fillers": [],
+    "safe_phrases": []
+  },
+  {
+    "file": "D1_baseline/d1_02.wav",
+    "category": "D1_baseline",
+    "question_id": "tech_01",
+    "question": "Ceritakan proyek perangkat lunak paling kompleks yang pernah Anda bangun, termasuk arsitektur dan tantangan teknis utamanya!",
+    "transcript": "pada semester lalu saya membangun layanan backend untuk sistem pemantauan jadwal kuliah otomatis menggunakan fastapi dan postgresql tantangan terbesar saat pengembangan adalah menjaga konsistensi data aa ketika ratusan pengguna mengakses jadwal secara bersamaan pada masa pengisian rencana studi untuk mengatasinya saya menerapkan mekanisme aa antrean permintaan serta caching menggunakan redis agar beban database tetap stabil selain itu saya menulis pengujian otomatis pada setiap endpoint utama sebelum code digabungkan ke cabang utama hasilnya waktu respon aplikasi turun drastis dan sistem mampu berjalan lancar tanpa gangguan selama masa pendaftaran berlangsung",
+    "fillers": ["aa", "aa"],
+    "safe_phrases": []
+  },
+  {
+    "file": "D1_baseline/d1_03.wav",
+    "category": "D1_baseline",
+    "question_id": "hr_05",
+    "question": "Bagaimana cara Anda mengelola waktu dan memprioritaskan tugas ketika dihadapkan pada beberapa tenggat waktu yang bersamaan?",
+    "transcript": "ketika menghadapi beberapa tenggat waktu dalam pekan yang sama langkah pertama saya adalah mencatat seluruh daftar pekerjaan beserta tingkat urgensi dan dampaknya saya biasa membagi tugas besar ke dalam beberapa bagian kecil yang dapat diselesaikan harian menggunakan papan kerja digital pekerjaan dengan risiko keterlambatan tertinggi selalu saya kerjakan lebih awal saat konsi konsentrasi masih penuh di pagi hari jika ada perubahan kebutuhan dari dosen atau rekan satu kelompok saya segera mengomunikasikannya secara terbuka agar pembagian peran tetap realistis dengan pola kerja terstruktur tersebut seluruh target biasanya selesai tepat waktu tanpa mengorbankan kualitas",
+    "fillers": [],
+    "safe_phrases": []
+  },
+  {
+    "file": "D1_baseline/d1_04.wav",
+    "category": "D1_baseline",
+    "question_id": "tech_04",
+    "question": "Jelaskan perbedaan database relasional (SQL) dan NoSQL. Kapan Anda memilih PostgreSQL dibanding MongoDB atau Redis?",
+    "transcript": "database relasional seperti postgresql menyimpan data dalam bentuk table terstruktur dengan aa relasi ketat serta menjamin konsistensi transaksi sesuai prinsip acid pendekatan tersebut sangat cocok untuk sistem keuangan pemesanan tiket atau data akademik yang tidak boleh mengalami ketidaksinkronan antar table sebaliknya database nosql seperti mongodb menawarkan skema dokumen yang jauh lebih fleksibel sehingga memudahkan penyimpanan data bervariasi dalam skala besar sementara itu redis sering saya pilih sebagai penyimpanan sementara di memori untuk mempercepat akses data yang sering dibaca yang sering dibaca pemilihan teknologi penyimpanan selalu saya sesuaikan dengan pola query serta kebutuhan skalabilitas aplikasi",
+    "fillers": ["aa"],
+    "safe_phrases": []
+  },
+  {
+    "file": "D2_fast_anxious/d2_01.wav",
+    "category": "D2_fast_anxious",
+    "question_id": "hr_02",
+    "question": "Ceritakan pengalaman ketika Anda harus bekerja dalam tim yang memiliki perbedaan pendapat cukup tajam. Bagaimana Anda menyelesaikannya?",
+    "transcript": "jadi hmm aa waktu semester empat kemarin saya pernah jadi ketua proyek aplikasi web kampus terus ehm hmm kayak kita sempat hmm beda pendapat cukup tajam soal pembagian fitur antara tim frontend sama backend gitu nah hmm terus terang awalnya suasana diskusi agak tegang soalnya hmm masing masing pihak ngerasa jadwalnya mepet banget akhirnya saya coba apa namanya kumpulin aa semua anggota buat duduk bareng dan bikin daftar prioritas fitur wajib dulu terus kita sepakat anu hmm potong fitur tambahan yang belum penting dari situ komunikasi tim balik lancar lagi dan proyek proyeknya bisa selesai sebelum presentasi",
+    "fillers": ["jadi", "hmm", "aa", "terus", "ehm", "hmm", "kayak", "hmm", "gitu", "hmm", "hmm", "apa namanya", "aa", "terus", "anu", "hmm"],
+    "safe_phrases": ["jadi ketua", "terus terang"]
+  },
+  {
+    "file": "D2_fast_anxious/d2_02.wav",
+    "category": "D2_fast_anxious",
+    "question_id": "hr_06",
+    "question": "Ceritakan momen ketika Anda harus mengambil inisiatif memimpin tim atau menyelesaikan masalah tanpa diminta terlebih dahulu.",
+    "transcript": "hmm pengalaman itu kejadian pas saya jadi bagian dari kepanitiaan seminar teknologi kampus terus hmm mendekati hari acara tiba tiba sistem registrasi aa peserta bermasalah gitu waktu itu hmm panitia lain pada bingung karena penanggung jawab utamanya lagi sakit hmm jadi saya langsung inisiatif ambil alih koordinasi biar masalahnya cepat selesai saya kayak bikin formulir cadangan pakai google sheets yang nyambung ke apa namanya aa skrip aa skrip kirim tiket otomatis gitu terus anu saya tes bareng aa bareng dua teman lain sampai malam hasilnya aa sistem darurat itu jadi solusi utama saat hari acara dan antrean peserta tetap berjalan rapi",
+    "fillers": ["hmm", "terus", "hmm", "aa", "gitu", "hmm", "hmm", "jadi", "kayak", "apa namanya", "aa", "aa", "gitu", "terus", "anu", "aa", "aa"],
+    "safe_phrases": ["jadi bagian", "jadi solusi"]
+  },
+  {
+    "file": "D2_fast_anxious/d2_03.wav",
+    "category": "D2_fast_anxious",
+    "question_id": "hr_16",
+    "question": "Bagaimana Anda biasanya bekerja di lingkungan dengan tekanan tinggi dan target yang ketat?",
+    "transcript": "hmm kalau kerja di bawah tekanan ketat hmm saya biasanya nggak langsung panik meskipun deadline nya mepet banget gitu waktu ikut waktu ikut aa hackathon dua puluh empat jam kemarin terus hmm server demo kami sempat error terus menerus tiga jam sebelum penilaian jadi kayak suasana tim langsung tegang banget tegang banget nah hmm saya coba tenang dulu seperti kayak biasanya terus saya bagi masalahnya ke hal paling krusial sambil cek log error satu per satu akhirnya ketemu bug di bagian apa namanya aa koneksi jaringan aa ketemu salah gitu untungnya sebelum presentasi aplikasi berhasil jalan normal lagi gitu",
+    "fillers": ["hmm", "hmm", "gitu", "aa", "terus", "hmm", "jadi", "kayak", "hmm", "terus", "apa namanya", "aa", "aa", "gitu", "gitu"],
+    "safe_phrases": ["terus menerus", "kayak biasanya"]
+  },
+  {
+    "file": "D2_fast_anxious/d2_04.wav",
+    "category": "D2_fast_anxious",
+    "question_id": "tech_06",
+    "question": "Jelaskan konsep asynchronous programming, concurrency, dan parallelism. Bagaimana contoh penerapannya di backend atau frontend?",
+    "transcript": "jadi hmm sejak mulai belajar jadi developer backend saya sering banget nemui perbedaan antara aa konkurensi dan paralel dan ya gitulah pokoknya banyak itu kayak sistem inti prosesor yang gantian ngerjain beberapa tugas cepat barengan terus hmm cocok buat hmm pekerjaan yang nunggu jaringan atau database beberapa proses secara bersamaan di banyak core cpu biasanya buat komputasi berat kayak apa namanya pengolahan audio atau inferensi model buat saya pengen jadi engineer handal paham beda dua konsep ini penting banget supaya server nggak gampang macet gitu",
+    "fillers": ["jadi", "hmm", "aa", "kayak", "terus", "hmm", "hmm", "kayak", "apa namanya", "gitu"],
+    "safe_phrases": ["jadi developer", "jadi engineer"]
+  },
+  {
+    "file": "D3_noisy/d3_01.wav",
+    "category": "D3_noisy",
+    "question_id": "tech_16",
+    "question": "Bagaimana Anda merancang pipeline pemrosesan data atau audio secara real-time dengan target latensi di bawah satu detik?",
+    "transcript": "hmm untuk merancang pipeline pemrosesan audio real time dengan target latency di bawah satu detik kami memecah arsitektur backend menjadi dua jalur paralel pertama browser mengirim streaming chunk audio berukuran dua ratus lima puluh milidetik lewat koneksi websocket menuju server fastapi jalur cepat menangani voice activity detection dan analisis pitch secara langsung terus jalur berat menjalankan model speech recognition memakai sliding window buffer secara async dengan pemisahan worker dan mekanisme backpressure seperti ini sistem tetap responsif tanpa membuat antrean memori menumpuk saat pengguna berbicara panjang gitu",
+    "fillers": ["hmm", "terus", "gitu"],
+    "safe_phrases": []
+  },
+  {
+    "file": "D3_noisy/d3_02.wav",
+    "category": "D3_noisy",
+    "question_id": "tech_02",
+    "question": "Jelaskan perbedaan antara komunikasi REST API, GraphQL, dan WebSocket, serta kapan Anda memilih masing-masing teknologi tersebut.",
+    "transcript": "dalam pengembangan aplikasi modern rest api paling sering dipakai untuk operasi standar request response yang memanfaatkan http caching dan struktur endpoint sederhana namun kalau frontend membutuhkan data kompleks dari banyak relasi dalam satu kali panggilan hmm saya lebih memilih graphql supaya tidak terjadi overfetching payload sementara itu untuk fitur live chat notifikasi instan atau streaming audio dua arah websocket jelas jauh lebih unggul karena koneksinya full duplex dengan overhead latency rendah jadi pemilihan protokol komunikasi selalu bergantung pada pola lalu lintas data serta kebutuhan real time di sisi client",
+    "fillers": ["hmm", "jadi"],
+    "safe_phrases": []
+  },
+  {
+    "file": "D3_noisy/d3_03.wav",
+    "category": "D3_noisy",
+    "question_id": "tech_07",
+    "question": "Jika sebuah endpoint API tiba-tiba mengalami lonjakan trafik sepuluh kali lipat dan latensi meningkat tajam, langkah apa yang Anda lakukan?",
+    "transcript": "jika sebuah endpoint api mendadak menerima lonjakan trafik sepuluh kali lipat dan latency naik tajam langkah pertama saya adalah mengecek dashboard monitoring log error serta metrik cpu dan memory untuk mitigasi cepat hmm saya mengaktifkan rate limiting menambah layer caching di redis melakukan horizontal scaling pada container backend lewat load balancer setelah layanan kembali stabil saya melakukan profiling database untuk mencari slow query atau missing index yang menjadi bottleneck utama dengan begitu perbaikan tidak hanya bersifat sementara melainkan juga meningkatkan daya tahan microservices menghadapi trafik tinggi ke depannya",
+    "fillers": ["hmm"],
+    "safe_phrases": ["begitu"]
+  },
+  {
+    "file": "D3_noisy/d3_04.wav",
+    "category": "D3_noisy",
+    "question_id": "tech_17",
+    "question": "Jelaskan peran containerization seperti Docker dan pipeline CI/CD dalam menjaga konsistensi pengembangan hingga rilis produksi.",
+    "transcript": "containerization dengan docker sangat membantu menjaga konsistensi environment antara laptop developer server staging hingga lingkungan produksi sehingga masalah klasik perbedaan versi library bisa dihindari hmm semua dependensi aplikasi runtime dan konfigurasi dikemas dalam satu aa image ringan yang mudah dijalankan di mana saja saat digabungkan dengan pipeline ci cd di github actions setiap pull request otomatis melewati tahap linting unit test dan build image sebelum proses deployment hmm jika ternyata rilis terbaru memicu bug kritis di produksi tim dapat langsung melakukan rollback ke versi container sebelumnya dalam hitungan detik saja",
+    "fillers": ["hmm", "aa", "hmm"],
+    "safe_phrases": []
+  }
+]

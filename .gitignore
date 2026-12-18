@@ -14,5 +14,8 @@ frontend/dist/
 backend/models_weights/*
 !backend/models_weights/.gitkeep
 *.wav
+!evaluation/dataset/D1_baseline/*.wav
+!evaluation/dataset/D2_fast_anxious/*.wav
+!evaluation/dataset/D3_noisy/*.wav
 *.mp3
 *.onnx
