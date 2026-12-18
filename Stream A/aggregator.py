@@ -262,10 +262,13 @@ class RhetoricAggregator:
         recent_words = [
             w for w in self._words if w.end_sec >= window_start and w.start_sec <= now_sec
         ]
-        if not recent_words:
+        if len(recent_words) < 2:
             return 0.0
-        # Skala ke 60 detik (10 detik * 6) sesuai spesifikasi Rolling WPM
-        return float(len(recent_words)) * (60.0 / self.config.wpm_window_sec)
+
+        span_sec = recent_words[-1].end_sec - recent_words[0].start_sec
+        # Cegah lonjakan ekstrem pada rentang sangat pendek, namun tetap responsif saat bicara cepat
+        effective_span = max(3.0, min(self.config.wpm_window_sec, span_sec))
+        return (float(len(recent_words)) / effective_span) * 60.0
 
     def _pause_gap_around_word(self, idx: int) -> Tuple[float, float]:
         """Menghitung jeda sebelum dan sesudah kata ke-idx berdasarkan jarak antar kata & VAD pause."""
@@ -779,6 +782,12 @@ class RhetoricAggregator:
         duration_sec = max(self._latest_timestamp_sec, 1e-6)
         overall_wpm = (total_words / duration_sec) * 60.0
 
+        if len(self._words) >= 2:
+            active_speech_sec = max(1e-6, self._words[-1].end_sec - self._words[0].start_sec)
+            active_wpm = (total_words / active_speech_sec) * 60.0
+        else:
+            active_wpm = 0.0
+
         stumble_to_rhetorical_ratio = (
             round(len(stumble_pauses) / len(rhetorical_pauses), 2)
             if rhetorical_pauses
@@ -803,6 +812,7 @@ class RhetoricAggregator:
             "duration_sec": round(self._latest_timestamp_sec, 2),
             "total_words": total_words,
             "overall_wpm": round(overall_wpm, 1),
+            'active_wpm':round(active_wpm,1),
             "average_rolling_wpm": round(avg_wpm, 1),
             "wpm_interpretation": self._interpret_wpm(avg_wpm),
             "filler_summary": {
